@@ -8,16 +8,18 @@ export async function generateStaticParams() {
   return comparisons.map((comp: any) => ({ slug: comp.slug }))
 }
 
-export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
-  const comparison = await getComparisonBySlug(params.slug) as any
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params
+  const comparison = await getComparisonBySlug(slug) as any
   return {
     title: `${comparison.title} | JavaHatch`,
     description: comparison.seo_description,
   }
 }
 
-export default async function ComparisonPage({ params }: { params: { slug: string } }) {
-  const comparison = await getComparisonBySlug(params.slug) as any
+export default async function ComparisonPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params
+  const comparison = await getComparisonBySlug(slug) as any
   const leftDrink = await getDrinkBySlug(comparison.left_drink_slug) as any
   const rightDrink = await getDrinkBySlug(comparison.right_drink_slug) as any
 
