@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Thai Iced Tea: bright orange tea with creamy milk layer on top -->
+  
+  <!-- Creamy milk layer (top - evaporated or condensed milk) -->
+  <rect x="15" y="10" width="70" height="45" fill="#F5E6D3"/>
+  
+  <!-- JavaHatch Line (gradient transition) -->
+  <rect x="15" y="55" width="70" height="2" fill="#C6A46A"/>
+  
+  <!-- Thai Tea (bright orange from food coloring and spices) -->
+  <rect x="15" y="57" width="70" height="143" fill="#E67E22"/>
+  
+  <!-- Ice cubes throughout -->
+  <circle cx="30" cy="80" r="10" fill="#E3F2FD" opacity="0.5"/>
+  <circle cx="65" cy="110" r="10" fill="#E3F2FD" opacity="0.5"/>
+  <circle cx="45" cy="150" r="10" fill="#E3F2FD" opacity="0.5"/>
+  <circle cx="70" cy="175" r="9" fill="#E3F2FD" opacity="0.5"/>
+  
+  <!-- Glass outline (tall glass) -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

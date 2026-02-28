@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Vietnamese Iced Coffee: strong coffee with sweetened condensed milk over ice -->
+  
+  <!-- Strong Vietnamese Coffee (very dark top layer) -->
+  <rect x="15" y="10" width="70" height="95" fill="#2C1810"/>
+  
+  <!-- JavaHatch Line -->
+  <rect x="15" y="105" width="70" height="3" fill="#C6A46A"/>
+  
+  <!-- Sweetened Condensed Milk (thick creamy bottom layer) -->
+  <rect x="15" y="108" width="70" height="92" fill="#F5DEB3"/>
+  
+  <!-- Ice cubes throughout (inside border) -->
+  <circle cx="30" cy="50" r="9" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="60" cy="75" r="9" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="45" cy="140" r="9" fill="#FFFFFF" opacity="0.5"/>
+  <circle cx="65" cy="170" r="8" fill="#FFFFFF" opacity="0.5"/>
+  
+  <!-- Glass outline (rectangle) -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

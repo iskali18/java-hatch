@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Flat White: microfoam milk with stronger espresso ratio -->
+  
+  <!-- Microfoam (very thin, velvety) -->
+  <rect x="15" y="10" width="70" height="15" fill="#FEFDFB"/>
+  
+  <!-- JavaHatch Line -->
+  <rect x="15" y="25" width="70" height="2" fill="#C6A46A"/>
+  
+  <!-- Steamed Milk (less than latte) -->
+  <rect x="15" y="27" width="70" height="130" fill="#F5E6D3"/>
+  
+  <!-- JavaHatch Line -->
+  <rect x="15" y="157" width="70" height="2" fill="#C6A46A"/>
+  
+  <!-- Espresso (more than latte) -->
+  <rect x="15" y="159" width="70" height="41" fill="#5D4037"/>
+  
+  <!-- Cup outline -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

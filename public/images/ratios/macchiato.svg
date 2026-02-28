@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Macchiato: espresso "marked" with a small dollop of foam -->
+  
+  <!-- Milk Foam "mark" (small dollop on top) -->
+  <ellipse cx="50" cy="155" rx="20" ry="8" fill="#FEFDFB"/>
+  
+  <!-- JavaHatch Line -->
+  <rect x="15" y="162" width="70" height="2" fill="#C6A46A"/>
+  
+  <!-- Espresso (rich, concentrated) -->
+  <rect x="15" y="164" width="70" height="36" fill="#5D4037"/>
+  
+  <!-- Demitasse cup outline (small cup like espresso) -->
+  <path d="M 15 150 L 15 200 L 85 200 L 85 150 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+  
+  <!-- Handle -->
+  <path d="M 85 165 Q 95 175 85 185" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

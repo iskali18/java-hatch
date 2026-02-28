@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ristretto: very small, concentrated shot with thick crema -->
+  
+  <!-- Thick golden crema (more crema proportionally than regular espresso) -->
+  <rect x="15" y="165" width="70" height="10" fill="#C9A961"/>
+  
+  <!-- JavaHatch Line -->
+  <rect x="15" y="175" width="70" height="2" fill="#C6A46A"/>
+  
+  <!-- Ristretto shot (very small, very dark, syrupy) -->
+  <rect x="15" y="177" width="70" height="23" fill="#3D2817"/>
+  
+  <!-- Demitasse cup outline (tiny cup) -->
+  <path d="M 15 165 L 15 200 L 85 200 L 85 165 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+  
+  <!-- Handle -->
+  <path d="M 85 175 Q 95 182.5 85 190" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

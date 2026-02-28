@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: 18px;
+  @apply bg-stone-50 text-stone-900;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+/* Custom scrollbar for coffee aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f5f5f4; /* stone-100 */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #C6A46A; /* roasted-gold */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #4A2E22; /* espresso */
+}
+
+  /* JavaHatch editorial link style */
+a.link-jh {
+  color: #4A2E22;
+  text-decoration: none;   /* ← remove underline by default */
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+
+a.link-jh:hover {
+  text-decoration-line: underline;
+  text-decoration-color: #C6A46A;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
