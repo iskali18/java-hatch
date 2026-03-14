@@ -1,16 +1,15 @@
 <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Hot Chocolate: steamed milk with chocolate, topped with whipped cream -->
-  
-  <!-- Whipped Cream (top) -->
-  <ellipse cx="50" cy="20" rx="32" ry="15" fill="#FFFEF9"/>
-  <ellipse cx="50" cy="15" rx="28" ry="12" fill="#FEFDFB"/>
-  
+  <!-- Hot Chocolate: steamed milk with chocolate -->
+
+  <!-- Steamed Milk (~82%) -->
+  <rect x="15" y="10" width="70" height="155" fill="#F5E6D3"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="30" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Hot Chocolate (rich chocolate milk) -->
-  <rect x="15" y="32" width="70" height="168" fill="#6B4423"/>
-  
+  <rect x="15" y="165" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Chocolate (~18%) -->
+  <rect x="15" y="167" width="70" height="33" fill="#6B4423"/>
+
   <!-- Cup outline -->
   <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
 </svg>

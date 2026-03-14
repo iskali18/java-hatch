@@ -1,27 +1,27 @@
 <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Mocha: chocolate, milk, espresso -->
-  
+  <!-- Mocha: foam, steamed milk, chocolate, espresso -->
+
   <!-- Foam (thin top) -->
   <rect x="15" y="10" width="70" height="20" fill="#FBF7F0"/>
-  
+
   <!-- JavaHatch Line -->
   <rect x="15" y="30" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Steamed Milk (creamy) -->
-  <rect x="15" y="32" width="70" height="110" fill="#F5E6D3"/>
-  
+
+  <!-- Steamed Milk -->
+  <rect x="15" y="32" width="70" height="100" fill="#F5E6D3"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="142" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Chocolate (rich but appetizing) -->
-  <rect x="15" y="144" width="70" height="38" fill="#8B5A3C"/>
-  
+  <rect x="15" y="132" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Chocolate -->
+  <rect x="15" y="134" width="70" height="38" fill="#8B5A3C"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="182" width="70" height="2" fill="#C6A46A"/>
-  
+  <rect x="15" y="172" width="70" height="2" fill="#C6A46A"/>
+
   <!-- Espresso -->
-  <rect x="15" y="184" width="70" height="16" fill="#5D4037"/>
-  
+  <rect x="15" y="174" width="70" height="26" fill="#5D4037"/>
+
   <!-- Cup outline -->
   <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
 </svg>

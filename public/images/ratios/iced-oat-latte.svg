@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Iced Oat Latte: espresso and oat milk over ice -->
+
+  <!-- Oat milk fill (warmer, slightly more golden than dairy) -->
+  <rect x="15" y="10" width="70" height="164" fill="#EDD9B0"/>
+
+  <!-- JavaHatch Line -->
+  <rect x="15" y="174" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Espresso (bottom) -->
+  <rect x="15" y="176" width="70" height="24" fill="#5D4037"/>
+
+  <!-- Ice cubes (white fill, light blue-grey stroke) -->
+  <circle cx="32" cy="40" r="11" fill="white" stroke="#9BB8C9" stroke-width="1.5"/>
+  <circle cx="66" cy="65" r="11" fill="white" stroke="#9BB8C9" stroke-width="1.5"/>
+  <circle cx="42" cy="105" r="11" fill="white" stroke="#9BB8C9" stroke-width="1.5"/>
+  <circle cx="68" cy="140" r="10" fill="white" stroke="#9BB8C9" stroke-width="1.5"/>
+
+  <!-- Glass outline -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

@@ -1,18 +1,13 @@
 ---
 title: Mocha
 slug: mocha
-level: seeker
-strength: mild
-texture: creamy
-served: hot or iced
-base: Coffee
 hero_image: /images/drinks/mocha.jpg
-ratio_image: /images/ratios/mocha.svg
 ratio_image_alt: "Diagram showing mocha layers: espresso, chocolate, steamed milk, and foam"
 summary_one_liner: Espresso with chocolate, steamed milk, and foam—like a latte but sweeter and richer.
 seo_title: "What Is a Mocha? Chocolate, Espresso, and What to Expect"
 seo_description: Learn what a mocha is, how it differs from a latte, and what to expect when ordering one at a café.
 try_next: [latte, cappuccino]
+ratio_caption: "Mocha proportions (top to bottom: milk foam, milk, chocolate, espresso)"
 ---
 
 ## What It Tastes Like

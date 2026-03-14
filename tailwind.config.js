@@ -5,8 +5,24 @@ module.exports = {
     './components/**/*.{js,ts,jsx,tsx,mdx}',
     './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
+
   theme: {
     extend: {
+
+      /*
+       * FIX: Make Tailwind Typography (.prose)
+       * use the same base font size as the rest
+       * of the site (your 18px text-base).
+       */
+      typography: () => ({
+        DEFAULT: {
+          css: {
+            fontSize: '1rem',   // inherits global base size (18px)
+            lineHeight: '1.75',
+          },
+        },
+      }),
+
       colors: {
         // Coffee-inspired palette
         espresso: '#4A2E22',
@@ -15,6 +31,7 @@ module.exports = {
         foam: '#FBF7F0',
         chocolate: '#7A4A3A',
         'coffee-bean': '#3D2817',
+
         // Level colors
         seeker: {
           light: '#D1FAE5',
@@ -34,7 +51,6 @@ module.exports = {
       },
     },
   },
-  plugins: [
-    require('@tailwindcss/typography'),
-  ],
+
+  plugins: [require('@tailwindcss/typography')],
 }

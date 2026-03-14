@@ -1,47 +1,55 @@
 ---
 title: "Flat White vs Latte: What's the Difference?"
 slug: flat-white-vs-latte
-seo_description: A flat white and a latte look similar, but the flat white is smaller, stronger, and made with a different milk texture. Here's what to order.
+seo_description: |
+  A flat white and a latte use the same ingredients but in different ratios. Learn why the flat white is smaller, stronger, and more velvety than a latte.
 left_drink_slug: flat-white
 right_drink_slug: latte
-intro: The flat white arrived at global café menus relatively recently and quickly caused confusion — it looks like a small latte, costs the same, and contains the same ingredients. The difference is in the ratio and the milk texture, and once you taste it, you'll understand why flat white fans are loyal to it.
-prep_a: Two ristretto shots with a small pour of velvety microfoam milk. Typically 150–160ml.
-prep_b: One or two espresso shots with a large pour of steamed milk. Typically 200–300ml.
-flavor_a: Strong espresso-forward, velvety, intense, less milky
-flavor_b: Mild, creamy, milk-forward, smooth and approachable
-best_for_a: People who want a smaller, stronger espresso drink without switching to a cappuccino
-best_for_b: People who prefer a milder, larger drink they can sip over time
-key_difference: The flat white is smaller and uses ristretto shots — a shorter, sweeter espresso pull — with a higher coffee-to-milk ratio than a latte. The result is more intense and espresso-forward. A latte has more milk, a softer coffee flavor, and is generally larger.
+intro: |
+  The flat white and the latte are often confused because they both consist of espresso and steamed milk. The amount of milk used is what creates the biggest difference in flavor and strength.
+prep_a: |
+  Two shots of espresso, often ristretto, combined with steamed milk and a thin layer of microfoam (about a 1:2 ratio). Served in a 5–6oz cup.
+prep_b: "One or two shots of espresso with a large volume of steamed milk (1:3+ ratio). Served in an 8–12oz cup."
+flavor_a: Espresso-forward and creamy — the coffee flavor remains prominent
+flavor_b: Mild and creamy — milk softens the espresso flavor
+best_for_a: People who want a stronger coffee flavor with a small amount of milk
+best_for_b: People who prefer a larger, milder coffee drink
+key_difference: |
+  A flat white is smaller and uses a higher ratio of espresso to milk than a latte. Some cafés prepare it with ristretto shots, which use less water and create a shorter espresso extraction. A latte uses more milk, making it a larger and milder drink.
 choose_a:
-  - You like lattes but wish the coffee flavor came through more
-  - You prefer a smaller drink — quality over quantity
-  - You want something stronger without the foam of a cappuccino
-  - You enjoy the natural sweetness of ristretto shots
+  - "You want a stronger coffee flavor that isn't hidden by milk"
+  - "You prefer a smaller, more concentrated drink"
+  - "You enjoy a velvety, thin milk texture"
+  - "You like the naturally sweet profile of a ristretto shot"
 choose_b:
-  - You prefer a gentler, milk-forward taste
-  - You want a larger drink to sip slowly
-  - You're adding syrups or flavors — the larger volume suits customization
-  - You're newer to espresso drinks and prefer something approachable
+  - "You prefer a mild, creamy flavor"
+  - "You want a larger drink to enjoy slowly"
+  - "You enjoy a thicker layer of foam on top"
+  - "You are looking for a gentle introduction to espresso drinks"
 ---
 
-## The Origin Dispute Nobody Agrees On
+## Understanding the Proportions
 
-Australia and New Zealand both claim to have invented the flat white, and café culture in both countries takes this seriously. For your purposes, what matters is that the flat white has become a globally recognized espresso drink with a specific character that separates it from a latte.
+The main difference between a flat white and a latte is the amount of milk used.
 
-## The Key Ratio Difference
+A **Flat White** is typically served in a 5oz to 6oz (150–180ml) cup. It uses two shots of espresso, meaning the coffee makes up a significant portion of the drink. The milk is steamed into **microfoam** (very fine milk foam with tiny bubbles), creating a smooth, integrated texture.
 
-A flat white uses two **ristretto** shots — a shorter espresso pull that produces a sweeter, more concentrated shot with less volume. These are combined with a small pour of milk, creating a higher coffee-to-milk ratio than a latte.
+A **Latte** is a larger drink, usually starting at 8oz (240ml) and often going up to 12oz or more. Because it uses a much larger volume of milk for the same amount of espresso, the coffee flavor is softened. Lattes also typically have a slightly thicker layer of foam on top compared to the very thin layer found on a flat white.
 
-A latte uses standard espresso shots with a much larger milk pour, resulting in a gentler, creamier drink.
+### Good to Know: The Ristretto Shot
 
-## Microfoam vs Steamed Milk
+In many specialty cafés, a flat white is made with **ristretto** (*ree-STRET-oh*) shots instead of standard espresso. A ristretto is a shorter espresso extraction made with less water. This creates a more concentrated shot that highlights different flavor notes of the coffee bean.
 
-Both drinks use steamed milk, but the flat white is made with particularly fine microfoam — milk steamed to a silky, almost paint-like consistency with very small bubbles. This gives the flat white its characteristic velvety texture. You'll often see latte art on a flat white for exactly this reason.
+## Texture and Feel
 
-## Size Matters
+Texture is a defining characteristic of these two drinks.
 
-If you order a flat white expecting a latte-sized drink, you'll be surprised. A proper flat white is usually 150–160ml — roughly the size of a small cappuccino, not a standard latte. This is intentional: the smaller size concentrates the experience.
+In a **Flat White**, the microfoam is thin and fully integrated into the drink. This creates a smooth, uniform texture from the first sip to the last.
 
-## Who Should Try a Flat White
+A **Latte** feels lighter because it contains more milk and a more noticeable layer of foam on top.
 
-If you've been ordering lattes and finding them a bit too mild, or you want something stronger without switching to a cappuccino or straight espresso, the flat white is the natural next step. It's a drink for people who want to taste the coffee more clearly while still enjoying the smoothness of steamed milk.
+## Which to Order
+
+If you have been ordering lattes but find them a bit too mild, the **Flat White** is a common next option. It provides a similar milk texture with a higher concentration of coffee.
+
+If you want a warm drink that is easy to sip and milder on the palate, the **Latte** remains one of the most common espresso drinks.

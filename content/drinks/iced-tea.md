@@ -2,17 +2,12 @@
 title: Iced Tea
 seo_title: "What Is Iced Tea? Black Tea vs Green Tea at the Café"
 slug: iced-tea
-level: seeker
-strength: mild
-texture: light
-served: iced
-base: Tea
 hero_image: /images/drinks/iced-tea.jpg
-ratio_image: /images/ratios/iced-tea.svg
 ratio_alt: 'Diagram showing iced tea: brewed tea served cold in a tall glass with ice.'
 summary_one_liner: Chilled black or green tea served over ice — light, refreshing, and easy to customize.
 seo_description: Learn what iced tea is, the difference between black and green tea versions, and how to confidently order it at a café.
 try_next: [chai-latte, london-fog]
+ratio_caption: "Iced Tea proportions: tea; ice throughout"
 ---
 
 ## What It Tastes Like

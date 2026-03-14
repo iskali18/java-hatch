@@ -10,6 +10,7 @@ interface DrinkQuickFactsProps {
   served: string
   base: string
   ratioAlt?: string
+  ratioCaption?: string
 }
 
 export default function DrinkQuickFacts({ 
@@ -19,22 +20,43 @@ export default function DrinkQuickFacts({
   level, 
   served,
   base,
-  ratioAlt
+  ratioAlt,
+  ratioCaption
 }: DrinkQuickFactsProps) {
+
   const ladderInfo = getLadderLevel(level)
-  
+
+  const formatDrinkName = (slug: string) =>
+    slug
+      .split('-')
+      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(' ')
+
+  const drinkName = formatDrinkName(drinkSlug)
+
+  const caption =
+    ratioCaption ?? `${drinkName} proportions`
+
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-      {/* Ratio graphic */}
-      <div className="bg-white rounded-xl border border-stone-200 p-6 flex items-center justify-center">
-        <RatioGraphic drink={drinkSlug} alt={ratioAlt} size="md" />
-      </div>
       
+      {/* Ratio graphic */}
+      <div className="bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center self-start">
+        
+        <RatioGraphic drink={drinkSlug} alt={ratioAlt} size="md" />
+
+        <p className="mt-3 text-sm text-stone-500 italic text-center">
+          {caption}
+        </p>
+
+      </div>
+
       {/* Quick facts */}
       <div className="md:col-span-2 bg-stone-50 rounded-xl p-6 border border-stone-200">
         <h3 className="font-semibold text-espresso mb-4">Quick Facts</h3>
         
         <div className="grid grid-cols-2 gap-4">
+          
           <div>
             <span className="text-stone-600 text-sm block mb-1">Base</span>
             <span className="font-medium text-stone-900 capitalize">{base}</span>
@@ -59,6 +81,7 @@ export default function DrinkQuickFacts({
             <span className="text-stone-600 text-sm block mb-1">Level</span>
             <LevelBadge level={level} size="sm" />
           </div>
+
         </div>
         
         {ladderInfo && (
@@ -69,7 +92,9 @@ export default function DrinkQuickFacts({
             </div>
           </div>
         )}
+
       </div>
+
     </div>
   )
 }

@@ -2,17 +2,12 @@
 title: English Breakfast Tea
 seo_title: "What Is English Breakfast Tea? The Classic Black Tea Explained"
 slug: english-breakfast-tea
-level: seeker
-strength: medium
-texture: smooth
-served: hot
-base: Tea
 hero_image: /images/drinks/english-breakfast-tea.jpg
-ratio_image: /images/ratios/english-breakfast-tea.svg
 ratio_alt: 'Diagram showing English Breakfast Tea with the deep amber color typical of a properly steeped black tea.'
 summary_one_liner: A robust, full-bodied black tea — one of the most familiar and satisfying hot drinks at any café.
 seo_description: Learn what English Breakfast Tea is, how it tastes, and how to order it with milk, sugar, or plain at a café.
 try_next: [london-fog, chai-latte]
+ratio_caption: "English Breakfast Tea proportions: black tea"
 ---
 
 ## What It Tastes Like
@@ -29,7 +24,9 @@ If you enjoy the body of coffee but want something without roasted flavors, Engl
 
 English Breakfast Tea is a blend rather than a single-origin tea. Different producers combine black teas from Assam (malty and full-bodied), Ceylon (bright and slightly citrusy), and Kenya (strong and brisk) to create a consistent, bold cup.
 
-Different black teas sit at different points on the brewing spectrum. If you're curious how steep time changes flavor intensity, see the [Steep Spectrum](/images/tea/steep-spectrum).
+Different black teas sit at different points on the brewing spectrum. The graphic below shows how steep time relates to flavor intensity across common tea types:
+
+![The Steep Spectrum — from lightest green to boldest black](/images/tea/steep-spectrum.webp)
 
 In many ways, English Breakfast plays the same role in tea that drip coffee does in cafés — a reliable, everyday brewed drink designed for balance and consistency rather than experimentation.
 

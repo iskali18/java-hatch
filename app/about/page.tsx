@@ -1,8 +1,10 @@
 import Image from 'next/image'
+import Link from 'next/link'
 
 export const metadata = {
   title: 'About - JavaHatch',
-  description: 'JavaHatch helps people understand café drinks and order with confidence.',
+  description:
+    'JavaHatch explains café drinks with clear guides and visual ratios so you can decode coffee menus and order with confidence anywhere.',
 }
 
 export default function AboutPage() {
@@ -12,7 +14,7 @@ export default function AboutPage() {
       <section className="relative h-[340px] overflow-hidden">
         <Image
           src="/images/about-hero.jpg"
-          alt="A bright café interior with natural light"
+          alt="A professional espresso machine extracting a fresh shot of espresso into a glass demitasse cup"
           fill
           className="object-cover"
           priority
@@ -24,7 +26,7 @@ export default function AboutPage() {
               About JavaHatch
             </h1>
             <p className="text-lg text-stone-200 max-w-xl mx-auto">
-              Coffee doesn't have to be confusing.
+              Café menus shouldn’t feel confusing.
             </p>
           </div>
         </div>
@@ -32,48 +34,75 @@ export default function AboutPage() {
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="prose prose-stone prose-lg max-w-none">
+
           <h2>Our Mission</h2>
+
           <p>
-            JavaHatch helps people understand café drinks and order with confidence. We skip the coffee snobbery and focus on what actually matters: knowing what you're ordering and enjoying what you drink.
+            JavaHatch helps people understand <Link href="/cafe-journey" className="link-jh">café drinks</Link> so they can read menus clearly and order with confidence.
+            Instead of jargon or coffee industry language, we focus on simple explanations that make it easier to understand what’s actually in your cup.
+          </p>
+
+          <p>
+            The goal is simple: when you understand how café drinks are built — espresso, milk, water, or tea — the menu becomes much easier to navigate.
           </p>
 
           <h2>Who This Is For</h2>
-          <p>
-            Whether you're:
-          </p>
+
+          <p>JavaHatch is designed for anyone who has ever paused at a café menu wondering what something means.</p>
+
           <ul>
-            <li>Completely new to café drinks</li>
-            <li>Want to expand beyond your usual order</li>
-            <li>Curious about coffee but intimidated by the menu</li>
-            <li>Looking to understand what you're actually drinking</li>
+            <li>New to café drinks and looking for a simple starting point</li>
+            <li>Daily coffee drinkers who want to move beyond their usual order</li>
+            <li>Anyone who has felt unsure standing in front of a busy café menu</li>
+            <li>Curious learners who want to understand what’s actually in their cup</li>
           </ul>
+
           <p>
-            ...JavaHatch is here to help.
+            Ordering at a busy café can feel intimidating when the menu is unfamiliar. JavaHatch provides the context and language you need so that experience becomes easier.
           </p>
 
-          <h2>How We're Different</h2>
+          <h2>How JavaHatch Is Different</h2>
+
           <p>
-            We're not a recipe blog, gear review site, or coffee snob manifesto. We explain drinks in plain English, show you visual ratios, and give you practical ordering scripts.
+            JavaHatch is not a recipe blog, equipment review site, or barista training manual. The focus is on understanding the drinks themselves.
           </p>
+
           <p>
-            No judgment. No gatekeeping. Just clear information.
+            Instead of overwhelming detail, the site focuses on the practical information most people want to know: what the drink contains, how it tastes, and how to order it comfortably.
           </p>
 
           <h2>The JavaHatch Approach</h2>
+
           <p>
-            <strong>Visual learning:</strong> Our ratio graphics show you exactly what's in each drink—no confusing descriptions needed.
-          </p>
-          <p>
-            <strong>Progressive levels:</strong> Start with beginner-friendly drinks and explore more adventurous options when you're ready.
-          </p>
-          <p>
-            <strong>Customization guides:</strong> Learn how to make any drink your own with sweetness, milk, and finishing touches.
+            <strong>Visual drink ratios</strong><br />
+            Our <Link href="/compare" className="link-jh">visual ratio diagrams</Link> show how café drinks are constructed so you can quickly see the difference between drinks like a latte, cappuccino, or cortado.
           </p>
 
-          <h2>Contact</h2>
           <p>
-            Questions or suggestions? We'd love to hear from you. (Contact form coming soon)
+            <strong>Experience levels</strong><br />
+            Drinks are organized into three simple levels that make it easier to explore the café menu:
           </p>
+
+          <ul>
+            <li><strong>Seeker</strong> — approachable drinks that build confidence ordering</li>
+            <li><strong>Navigator</strong> — balanced drinks where ratios and texture become easier to recognize</li>
+            <li><strong>Adventurer</strong> — bold or distinctive drinks that highlight brewing methods and intensity</li>
+          </ul>
+
+          <p>
+            You can explore these levels in the <Link href="/cafe-journey" className="link-jh">Drink Library</Link>.
+          </p>
+
+          <p>
+            <strong>Practical ordering guidance</strong><br />
+            Each guide includes simple ordering examples so you know exactly what to say at the counter.
+          </p>
+
+          <p>
+            <strong>Customization guides</strong><br />
+            Learn how to adjust sweetness, milk, and finishing touches with our <Link href="/make-it-yours" className="link-jh">drink customization guides</Link>.
+          </p>
+
         </div>
       </div>
     </div>

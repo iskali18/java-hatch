@@ -1,78 +1,93 @@
 ---
 title: Yerba Mate
-seo_title: "What Is Yerba Mate? The South American Energy Drink Explained"
+seo_title: "What Is Yerba Mate? The Traditional South American Tea Explained"
 slug: yerba-mate
-level: adventurer
-strength: strong
-texture: light
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/yerba-mate.jpg
-ratio_image: /images/ratios/yerba-mate.svg
-ratio_alt: 'Diagram showing Yerba Mate: deep green liquid filling a tall glass.'
-summary_one_liner: A South American herbal drink with a strong, grassy, earthy flavor and a uniquely energizing caffeine kick.
-seo_description: Learn what yerba mate is, how it tastes, and what to expect when ordering it at a café.
-try_next: [cascara-tea, cold-brew]
+ratio_alt: 'Yerba mate leaves steeping in a traditional gourd, creating a green to olive-colored brew.'
+summary_one_liner: A traditional South American herbal drink brewed from yerba mate leaves, known for its steady caffeine boost and grassy flavor.
+seo_description: Learn what yerba mate is, how it tastes, how it’s traditionally prepared, and how to order it confidently at cafés around the world.
+try_next: [cascara-tea, matcha-latte]
+ratio_caption: "Yerba Mate proportions: yerba mate"
 ---
 
 ## What It Tastes Like
 
-Yerba mate (pronounced "YER-bah MAH-tay") is a traditional South American drink made from the dried leaves of the Ilex paraguariensis plant. It has been consumed for centuries in Argentina, Uruguay, Paraguay, and Brazil — often from a shared gourd with a metal straw called a bombilla. At a modern café, you'll typically find it brewed and served more like tea.
+Yerba mate *(YAIR-bah MAH-tay)* is a brewed herbal drink with a bold, earthy flavor and grassy character similar to strong green tea. The taste can feel intense at first but becomes smoother as you continue drinking.
 
-**Yerba mate has a bold, grassy, earthy, and slightly bitter flavor with a vegetal quality unlike any tea or coffee. It contains caffeine plus other compounds — theobromine and theophylline — that produce an energizing effect many people describe as cleaner and more sustained than coffee.**
+The texture is light and tea-like, with a noticeable dry finish that makes the flavor feel crisp rather than heavy or lingering. Many people describe the energy as steady and gradual compared to coffee.
 
-It's an acquired taste. The first sip often surprises people — it's more intensely green and herbaceous than they expect. But fans of yerba mate tend to become devoted to it, especially for its distinctive energy.
+The brew ranges from a vibrant green to a deeper olive color and may appear slightly cloudy due to fine leaf particles suspended in the drink.
+
+**Yerba mate sits between tea and coffee — stronger than most teas, but less roasted than coffee.**
 
 ### 💡 Behind the Cup
 
-Yerba mate contains three stimulant compounds: caffeine, theobromine (also found in chocolate), and theophylline (also found in tea). Together, these create an energizing effect that many people find smoother and longer-lasting than coffee — with less of a crash afterward. The caffeine content is significant — roughly similar to a strong cup of tea, though preparation methods vary.
+Yerba mate comes from the leaves of *Ilex paraguariensis*, a plant in the holly family native to South America. The dried leaves and stems are steeped in hot water to create a naturally caffeinated infusion enjoyed for generations in countries such as Argentina, Uruguay, Paraguay, and southern Brazil.
+
+Traditionally, yerba mate is prepared in a hollow cup called a **gourd** *(a small drinking vessel originally made from a dried squash)* and sipped through a **bombilla** *(bom-BEE-yah)* — a metal straw with a built-in filter that keeps the leaves out while drinking.
+
+Unlike most teas, the same leaves are refilled with water multiple times. The first pours tend to taste stronger, while later refills become smoother and softer in flavor. Repeated refilling is part of the experience rather than a sign the drink is weakening.
+
+Many people allow the drink to cool slightly before the first sip, as traditional mate is often served quite warm.
+
+Outside South America, cafés commonly prepare yerba mate like loose-leaf tea instead of using a traditional gourd, making the experience more familiar for new drinkers.
 
 ## How to Order
 
-**Simple version:**
-"Do you have yerba mate?"
+**Simple version:**  
+"Can I get a yerba mate?"
 
-Yerba mate is most common at cafés that emphasize wellness, natural energy, or South American culture. Bottled yerba mate drinks (like Guayakí) are also widely available at cafés and natural grocery stores.
+Depending on the café, it may be served loose-leaf, in a tea bag, chilled, or as a bottled drink.
 
-**Common preparations:**
-- **Brewed hot** — steeped like tea, served plain or with honey
-- **Iced** — chilled and served over ice, sometimes with citrus
-- **Mate latte** — brewed mate with steamed milk, softening the intensity
-- **Canned/bottled** — pre-made yerba mate drinks, often lightly sweetened
+**With customization:**
+- "Hot yerba mate, please"
+- "Iced yerba mate"
+- "Yerba mate with lemon"
+
+Some specialty cafés may offer traditional gourd service, though most prepare it like tea for convenience.
 
 ## Customize It
 
-**Sweetness**
-Yerba mate is bitter and grassy on its own. A small amount of honey or agave softens the edge without masking the character. Sugar works too.
+**Temperature**  
+Yerba mate works well both hot and iced. Iced versions often taste brighter and more refreshing.
 
-**Milk**
-A mate latte adds steamed milk, which significantly mellows the flavor and makes it more approachable. Oat milk is a common choice.
+**Sweetness**  
+Traditional mate is usually unsweetened, though cafés outside South America often offer sweetened or flavored versions.
 
-**Citrus**
-A squeeze of lemon or a slice of orange is a traditional addition that brightens the flavor and cuts through the bitterness.
+**Strength**  
+Longer steeping produces a stronger, more bitter flavor, while shorter brewing keeps it smoother.
 
-### ☕ Café Language
+## Café Language
 
-**Yerba mate**
-The dried leaves of Ilex paraguariensis, a South American plant. Used to brew a caffeinated drink by the same name. "Yerba" means herb in Spanish; "mate" refers to the gourd it's traditionally served in.
+**Yerba Mate**  
+A naturally caffeinated drink made from the leaves of a South American holly plant, known for its earthy flavor and refreshing dry finish.
 
-**Bombilla**
-A metal straw with a filtered tip used to drink yerba mate from a gourd. The filter keeps the loose leaf material from entering the straw.
+**Gourd**  
+The traditional drinking vessel for mate, originally made from a hollowed squash. Modern cafés may use ceramic or wood cups shaped similarly.
 
-**Theobromine**
-A mild stimulant found in yerba mate and chocolate. Contributes to the sustained energy feeling without the sharp spike of caffeine alone.
+**Bombilla**  
+A metal straw with a built-in filter that allows you to sip mate directly from loose leaves without a tea bag.
+
+**Cebador** *(seh-bah-DOR)*  
+The person who prepares and refills the mate in traditional settings, reflecting the drink’s shared social ritual.
+
+**Polvo** *(POL-voh)*  
+Fine leaf particles naturally present in yerba mate that contribute to its fuller body and characteristic dry finish.
+
+**Lavado** *(lah-VAH-doh)*  
+A term describing mate leaves after several refills, when the flavor becomes lighter and smoother.
 
 ## Common Confusion
 
-**"Is yerba mate a tea?"**
-It's brewed like tea and often called a tea, but it comes from a different plant entirely — not the Camellia sinensis tea plant. It's technically an herbal infusion.
+**"Is yerba mate tea or coffee?"**  
+It’s technically an herbal infusion, but its caffeine level and bold flavor place it somewhere between tea and coffee.
 
-**"Is it more caffeinated than coffee?"**
-It depends on preparation, but typically yerba mate has less caffeine than a shot of espresso. The difference is how the caffeine feels — the combination of stimulant compounds tends to produce a more gradual, sustained effect.
+**"Does it have a lot of caffeine?"**  
+Yerba mate usually contains more caffeine than standard tea but less than a strong cup of coffee.
 
-**"Why does it taste so different from other teas?"**
-Because it is a different plant. The Ilex paraguariensis plant has its own flavor compounds — greener, more vegetal, and more intensely herbaceous than Camellia sinensis teas. There's nothing quite like it.
+**"Why do people sometimes share the same cup?"**  
+In traditional settings, mate is often shared from one gourd as a social ritual. In cafés and international settings, it is usually served individually.
 
 ## Try Next
 
-If yerba mate's adventurous, plant-forward character appeals to you, **cascara tea** offers another unconventional caffeinated drink from outside the coffee and tea mainstream, while a **cold brew** shows how a very different plant — coffee — can also produce a smooth, strong, clean energy experience.
+If you enjoy the natural energy and herbal character of yerba mate, try **[cascara tea](/drinks/cascara-tea)** for a fruit-forward caffeinated infusion, or explore a **[matcha latte](/drinks/matcha-latte)** for a smoother green-tea experience.

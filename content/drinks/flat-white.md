@@ -1,19 +1,14 @@
 ---
 title: Flat White
 slug: flat-white
-level: navigator
-strength: medium
-texture: balanced
-served: hot or iced
-base: Coffee
 hero_image: /images/drinks/flat-white.jpg
-ratio_image: /images/ratios/flat-white.svg
 ratio_image_alt: "Diagram showing flat white layers: espresso blended with thin microfoam milk"
 summary_one_liner: Espresso with velvety microfoam milk—stronger coffee flavor than a latte, silkier than a cappuccino.
 seo_title: "What Is a Flat White? Smooth Texture and Stronger Espresso Flavor Explained"
 seo_description: Learn what a flat white is, how it differs from lattes and cappuccinos, and what to expect when ordering one.
 try_next: [cappuccino, latte]
 regional_notes: Originated in Australia/New Zealand. Some cafés outside these regions may not know the difference between a flat white and a latte.
+ratio_caption: "Flat White proportions (top to bottom: milk foam, milk, espresso)"
 ---
 
 ## What It Tastes Like

@@ -30,7 +30,7 @@ export default function DrinkCard({
       <div className="p-6">
         <div className="flex items-start justify-between mb-4">
           <div className="flex-1">
-            <h3 className="text-2xl font-semibold text-espresso group-hover:text-roasted-gold transition mb-2">
+            <h3 className="text-xl font-semibold text-espresso group-hover:text-roasted-gold transition mb-2">
               {title}
             </h3>
             <LevelBadge level={level} size="sm" />
@@ -48,7 +48,7 @@ export default function DrinkCard({
           {summary_one_liner}
         </p>
         
-        <div className="flex items-center gap-4 text-sm text-stone-500">
+        <div className="flex items-center gap-4 text-xs text-stone-500">
           <span className="flex items-center gap-1">
             <span className="font-medium">Base:</span> {base}
           </span>

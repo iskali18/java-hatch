@@ -1,21 +1,15 @@
 <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Cortado: equal parts espresso and steamed milk, served in a small glass -->
-
-  <!-- Minimal foam -->
-  <rect x="10" y="80" width="80" height="14" fill="#FEFDFB"/>
-
-  <!-- JavaHatch Line -->
-  <rect x="10" y="94" width="80" height="2" fill="#C6A46A"/>
+  <!-- Cortado: equal parts espresso and steamed milk, served in a small glass (~4-5 oz) -->
 
   <!-- Steamed Milk (50%) -->
-  <rect x="10" y="96" width="80" height="44" fill="#F5E6D3"/>
+  <rect x="15" y="120" width="70" height="38" fill="#F5E6D3"/>
 
   <!-- JavaHatch Line -->
-  <rect x="10" y="140" width="80" height="2" fill="#C6A46A"/>
+  <rect x="15" y="158" width="70" height="2" fill="#C6A46A"/>
 
   <!-- Espresso (50%) -->
-  <rect x="10" y="142" width="80" height="50" fill="#5D4037"/>
+  <rect x="15" y="160" width="70" height="40" fill="#5D4037"/>
 
-  <!-- Small squat glass outline -->
-  <path d="M 10 80 L 10 192 L 90 192 L 90 80 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+  <!-- Small glass outline (no handle) -->
+  <path d="M 15 120 L 15 200 L 85 200 L 85 120 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
 </svg>

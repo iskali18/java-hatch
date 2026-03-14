@@ -1,104 +1,85 @@
 ---
 title: Thai Iced Tea
+seo_title: "What Is Thai Iced Tea? Taste, Ingredients, and Why It's Orange"
 slug: thai-iced-tea
-level: adventurer
-strength: mild
-texture: creamy
-served: iced
-base: Tea
 hero_image: /images/drinks/thai-iced-tea.jpg
-ratio_image: /images/ratios/thai-iced-tea.svg
-ratio_alt: 'Diagram showing Thai iced tea: bright orange tea over ice with creamy sweetened milk layer'
-summary_one_liner: Sweet, creamy orange tea with spices and condensed milk—distinctive, bold, and refreshing.
-seo_description: Learn what Thai iced tea is, why it's orange, and how to order this popular Thai café drink.
-try_next: [chai-latte, vietnamese-iced-coffee]
+ratio_alt: 'Layered Thai Iced Tea showing strong brewed tea over ice with milk creating a marbled orange appearance.'
+summary_one_liner: A sweet, creamy iced tea made from strong black tea, spices, and milk, commonly served in Thai restaurants.
+seo_description: Learn what Thai iced tea is, why it’s bright orange, how it tastes, and how to order it confidently at a restaurant or café.
+try_next: [vietnamese-iced-coffee, chai-latte]
+ratio_caption: "Thai Iced Tea proportions (top to bottom: milk, Thai tea; ice throughout)"
 ---
 
 ## What It Tastes Like
 
-Thai iced tea is sweet, creamy, and boldly flavored—strong black tea with warm spices (star anise, cardamom), vanilla, and lots of sweetened condensed milk. It's bright orange in color and tastes like a dessert in a glass.
+Thai iced tea is smooth, creamy, and noticeably sweet. Strong brewed black tea is poured over ice and combined with milk, creating a rich drink that balances bold tea flavor with sweetness.
 
-The tea is brewed very strong and heavily sweetened, then poured over ice and topped with condensed milk or evaporated milk. The result is intensely sweet, aromatic, and refreshing.
+The tea often includes warm spices such as **star anise** *(a star-shaped spice with a mild licorice-like flavor)* or **tamarind** *(a tropical fruit that adds a lightly tangy sweetness)*. The added milk softens the tea and creates the signature creamy texture.
 
-It's much sweeter than chai latte or iced tea—if you don't have a sweet tooth, this drink might be too much. But if you love sweet, creamy beverages, it's incredible.
+Because it is served iced, the drink feels refreshing while still tasting fuller and more dessert-like than most iced teas.
+
+**Thai iced tea is a sweetened milk tea, not a coffee drink.**
+
+### 💡 Behind the Cup
+
+Thai iced tea, called **Cha Yen** *(chah-YEN)*, is a popular drink served in Thai restaurants around the world. It is traditionally made from strongly brewed black tea mixed with sugar and spices, then poured over ice and topped with **sweetened condensed milk** *(thick, sweet milk made by removing water)* or **evaporated milk** *(concentrated milk with no added sugar)*.
+
+Sweetened condensed milk gives Thai iced tea much of its richness and recognizable flavor. Some versions also include additional cream or half-and-half for extra body.
+
+The bright orange color comes from the tea blend itself, which often includes added coloring along with spices. While recipes vary, most restaurant versions follow the same pattern: strong tea, sweetness, ice, and a creamy finish.
+
+Unlike many café tea drinks, Thai iced tea is usually sweetened during preparation rather than after ordering.
 
 ## How to Order
 
 **Simple version:**  
-"I'll have a Thai iced tea, please."
+"I’ll have a Thai iced tea, please."
 
-**Note:** Thai iced tea is most commonly found at Thai restaurants, bubble tea shops, and some Asian cafés. Mainstream coffee shops typically don't serve it.
+Thai iced tea is usually listed on the beverage menu at Thai restaurants and many bubble tea or specialty cafés.
 
 **With customization:**
-- "Can I get a Thai iced tea, less sweet?"
-- "I'd like a Thai iced tea with oat milk instead of condensed milk."
+- "Thai iced tea, less sweet if possible"
+- "Thai iced tea with oat milk"
+- "Thai iced tea, light ice"
 
-**Traditional serving:**
-Comes **very sweet** by default with condensed milk. If you want it less sweet, ask upfront.
+Not all restaurants adjust sweetness, since the tea is often prepared in batches, but it never hurts to ask.
 
 ## Customize It
 
-**Sweetness:**
-Thai iced tea is traditionally very sweet. Options:
-- **Standard** = very sweet (the authentic way)
-- **Less sweet** = ask for "half sweet" or "light sugar"
-- **Extra sweet** = some places will add more condensed milk
+**Sweetness**  
+Traditional Thai iced tea is sweet. Some cafés can reduce sweetness, but many restaurant versions are fixed.
 
-**Milk:**
-- **Sweetened condensed milk** = traditional, very sweet and creamy
-- **Evaporated milk** = slightly less sweet, still creamy
-- **Coconut milk** = dairy-free option (less common)
-- **Half-and-half** = richer, American style
+**Milk Options**  
+Sweetened condensed milk or evaporated milk creates the classic rich texture. Dairy alternatives may be available at cafés but are less common in restaurants.
 
-**Variations:**
-- **Thai tea latte** = hot version with steamed milk
-- **Thai milk tea** = similar but different spice blend
-- **No milk** = just the sweet tea over ice (rare)
+**Ice Level**  
+The drink is always served iced, and ice helps balance the sweetness and strength of the tea.
+
+## Café Language
+
+**Cha Yen** *(chah-YEN)*  
+The Thai name for Thai iced tea. *Cha* means tea, and *yen* means cold or iced.
+
+**Cha Nom Yen** *(chah nom-YEN)*  
+A variation meaning “iced milk tea,” referring specifically to the version made with the creamy condensed milk layer.
+
+**Sweetened Condensed Milk**  
+Milk concentrated with sugar, commonly used in Southeast Asian drinks and desserts.
+
+**Evaporated Milk**  
+Unsweetened concentrated milk used to add creaminess.
 
 ## Common Confusion
 
-**"Why is it orange?"**  
-The bright orange color comes from food coloring added to the tea leaves or during brewing. Some versions use natural ingredients like tamarind or annatto, but most use artificial coloring. The color doesn't affect the taste—it's purely aesthetic.
+**"Is Thai iced tea supposed to be this sweet?"**  
+Yes. Traditional versions are intentionally sweet and creamy.
 
-**"Is it the same as chai?"**  
-No. While both are spiced teas:
-- **Thai tea** = black tea, star anise, vanilla, condensed milk, orange color
-- **Chai** = black tea, cinnamon, cardamom, ginger, regular milk
+**"Does it contain coffee?"**  
+No. Thai iced tea is made from black tea, not coffee.
 
-The flavor profiles are completely different.
-
-**"How sweet is it, really?"**  
-Very sweet. A standard Thai iced tea has 3-4 tablespoons of sugar plus sweetened condensed milk. If you're sensitive to sugar, definitely ask for "half sweet."
-
-**"Is it caffeinated?"**  
-Yes, it's made with strong black tea. Expect 40-60mg of caffeine, similar to regular iced tea.
-
-## Behind the Cup
-
-**Thai tea (cha yen)** originated in Thailand and became popular in Thai-American restaurants in the 1980s.
-
-The recipe:
-1. Strong black tea brewed with spices
-2. Heavily sweetened while hot
-3. Poured over ice
-4. Topped with condensed milk or evaporated milk
-5. Creates a beautiful layered effect
-
-The orange color is a signature part of the presentation—when you receive it, the orange tea and white milk are often still separated in layers. You stir it together before drinking.
-
-## When to Order
-
-**Best for:**
-- Hot days (very refreshing over ice)
-- After spicy Thai food (sweet counterbalance)
-- When you want a dessert drink
-- When you're at a Thai restaurant
-
-**Not ideal for:**
-- If you don't like very sweet drinks
-- If you're watching sugar intake
-- If you want coffee (this is tea!)
+**"Why is Thai iced tea orange?"**  
+The bright orange color traditionally comes from coloring added to the Thai tea spice blend. Some modern versions use natural color sources such as annatto or tamarind, but the orange appearance has become a recognizable part of the drink.
 
 ## Try Next
 
-If you like sweet, creamy tea drinks, try a **chai latte**. If you like the condensed milk vibe, explore **Vietnamese iced coffee** (coffee instead of tea).
+If you enjoy the creamy milk-tea style of Thai iced tea, try **[Vietnamese iced coffee](/drinks/vietnamese-iced-coffee)** to experience a similar preparation made with strong coffee and sweetened condensed milk, or explore a **[chai latte](/drinks/chai-latte)** for a warm spiced tea alternative.

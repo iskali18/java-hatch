@@ -1,26 +1,21 @@
 <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Masala Chai: traditional spiced tea simmered with milk -->
-  
-  <!-- Foam/froth from boiling (thin top) -->
-  <rect x="15" y="10" width="70" height="15" fill="#F5E6D3"/>
-  
+  <!-- Masala Chai: brewed spiced tea / milk / spice blend -->
+
+  <!-- Milk (~45%) -->
+  <rect x="15" y="10" width="70" height="85" fill="#F5E6D3"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="25" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Milk mixed with tea (middle - creamy tan) -->
-  <rect x="15" y="27" width="70" height="95" fill="#D4A574"/>
-  
+  <rect x="15" y="95" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Brewed Black Tea (~45%) -->
+  <rect x="15" y="97" width="70" height="85" fill="#7B3F1E"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="122" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Strong spiced tea base (darker, reddish-brown) -->
-  <rect x="15" y="124" width="70" height="76" fill="#8B4513"/>
-  
-  <!-- Whole spices indicated by small shapes -->
-  <circle cx="40" cy="150" r="3" fill="#5D4037" opacity="0.6"/>
-  <rect x="55" y="165" width="2" height="8" fill="#5D4037" opacity="0.6"/>
-  <circle cx="35" cy="180" r="2" fill="#5D4037" opacity="0.6"/>
-  
-  <!-- Cup outline (traditional chai cup/glass) -->
+  <rect x="15" y="182" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Spice Blend (~10%) -->
+  <rect x="15" y="184" width="70" height="16" fill="#5C2D0A"/>
+
+  <!-- Cup outline -->
   <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
 </svg>

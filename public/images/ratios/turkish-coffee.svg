@@ -1,0 +1,15 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Turkish Coffee: very dark unfiltered coffee with crema on top, small cup -->
+
+  <!-- Very dark coffee -->
+  <rect x="15" y="152" width="70" height="48" fill="#2C1810"/>
+
+  <!-- Crema (sits on top of coffee, no divider — same liquid) -->
+  <rect x="15" y="150" width="70" height="12" fill="#C9A961"/>
+
+  <!-- Demitasse cup outline -->
+  <path d="M 15 150 L 15 200 L 85 200 L 85 150 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+
+  <!-- Handle -->
+  <path d="M 85 165 Q 95 175 85 185" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

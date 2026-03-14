@@ -1,21 +1,17 @@
 ---
 title: Vanilla Latte
 slug: vanilla-latte
-level: seeker
-strength: mild
-texture: creamy
-served: hot or iced
-base: Coffee
+variant_of: latte
 hero_image: /images/drinks/vanilla-latte.jpg
-ratio_image: /images/ratios/vanilla-latte.svg
 summary_one_liner: Classic latte with vanilla syrup—smooth, sweet, and comforting.
 seo_description: Learn what makes a vanilla latte different from a regular latte and how to customize sweetness.
 try_next: [latte, mocha]
+ratio_caption: "Vanilla Latte proportions (top to bottom: milk foam, milk, espresso, vanilla syrup)"
 ---
 
 ## What It Tastes Like
 
-A vanilla latte is a regular latte with vanilla syrup added—think smooth, creamy coffee with a sweet vanilla flavor. The vanilla rounds out the espresso, making it even gentler and more approachable than a plain latte.
+A vanilla latte is a flavored version of a [latte](/drinks/latte) with vanilla syrup added—think smooth, creamy coffee with a sweet vanilla flavor. The vanilla rounds out the espresso, making it even gentler and more approachable than a plain latte.
 
 It's sweet without being dessert-like. The vanilla complements the coffee rather than overwhelming it.
 
@@ -61,3 +57,5 @@ French vanilla syrup has a richer, more custard-like flavor (think vanilla ice c
 ## Try Next
 
 Once you're comfortable with vanilla lattes, try a plain **latte** to taste the coffee more clearly, or a **mocha** if you want chocolate instead of vanilla.
+
+See the main [latte guide](/drinks/latte) to learn about the espresso-and-milk structure used in this drink.

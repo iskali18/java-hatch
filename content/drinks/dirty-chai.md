@@ -1,17 +1,13 @@
 ---
 title: Dirty Chai
 slug: dirty-chai
-level: navigator
-strength: medium
-texture: creamy
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/dirty-chai.jpg
-ratio_image: /images/ratios/dirty-chai.svg
 ratio_alt: 'Diagram showing a dirty chai build: spiced chai tea, steamed milk, and an added espresso shot'
 summary_one_liner: Chai latte with an espresso shot—spiced tea meets espresso for a balanced café crossover.
+seo_title: " "
 seo_description: Learn what a dirty chai is, how tea and espresso work together, caffeine levels, and how to confidently order one.
 try_next: [chai-latte, latte]
+ratio_caption: "Dirty Chai proportions (top to bottom: milk foam, milk, chai, espresso)"
 ---
 
 ## What It Tastes Like

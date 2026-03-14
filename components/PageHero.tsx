@@ -33,6 +33,7 @@ interface PageHeroProps {
   alt: string
   title: string
   subtitle: string
+  credit?: string
   children?: ReactNode
 }
 
@@ -42,6 +43,7 @@ export default function PageHero({
   alt,
   title,
   subtitle,
+  credit,
   children,
 }: PageHeroProps) {
   if (variant === 'home') {
@@ -69,6 +71,11 @@ export default function PageHero({
             )}
           </div>
         </div>
+      {credit && (
+        <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50">
+          {credit}
+        </p>
+      )}
       </section>
     )
   }
@@ -94,6 +101,11 @@ export default function PageHero({
           </p>
         </div>
       </div>
+    {credit && (
+        <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50">
+          {credit}
+        </p>
+      )}
     </section>
   )
 }

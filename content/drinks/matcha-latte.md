@@ -1,17 +1,12 @@
 ---
 title: Matcha Latte
 slug: matcha-latte
-level: navigator
-strength: mild
-texture: creamy
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/matcha-latte.jpg
-ratio_image: /images/ratios/matcha-latte.svg
 ratio_alt: 'Diagram showing matcha powder whisked into milk, creating a suspended green tea drink rather than a brewed extraction.'
 summary_one_liner: Whisked green tea powder with steamed milk—earthy, smooth, and naturally vibrant.
 seo_description: Learn what a matcha latte is, how it differs from regular green tea, and why its preparation changes flavor and caffeine experience.
 try_next: [chai-latte, latte]
+ratio_caption: "Matcha Latte proportions (top to bottom: milk foam, milk, matcha)"
 ---
 
 ## What It Tastes Like

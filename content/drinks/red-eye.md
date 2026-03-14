@@ -1,16 +1,11 @@
 ---
 title: Red Eye
 slug: red-eye
-level: adventurer
-strength: strong
-texture: bold
-served: hot
-base: Coffee
 hero_image: /images/drinks/red-eye.jpg
-ratio_image: /images/ratios/red-eye.svg
 summary_one_liner: Drip coffee with a shot of espresso—maximum caffeine, bold flavor, no sweetness.
 seo_description: Learn what a red eye is, why people order it, and how much caffeine it contains.
 try_next: [americano, cold-brew]
+ratio_caption: "Red Eye proportions (top to bottom: espresso, coffee)"
 ---
 
 ## What It Tastes Like

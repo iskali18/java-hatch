@@ -1,16 +1,11 @@
 ---
 title: Vietnamese Iced Coffee
 slug: vietnamese-iced-coffee
-level: adventurer
-strength: strong
-texture: creamy
-served: iced
-base: Coffee
 hero_image: /images/drinks/vietnamese-iced-coffee.jpg
-ratio_image: /images/ratios/vietnamese-iced-coffee.svg
 summary_one_liner: Strong dark-roast coffee with sweetened condensed milk over ice—rich, sweet, and boldly caffeinated.
 seo_description: Learn what Vietnamese iced coffee (cà phê sữa đá) is, how it's made, and where to order it.
 try_next: [cold-brew, iced-coffee]
+ratio_caption: "Vietnamese Iced Coffee proportions (top to bottom: coffee, condensed milk; ice throughout)"
 ---
 
 ## What It Tastes Like

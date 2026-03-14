@@ -2,37 +2,38 @@
 title: Rooibos Latte
 seo_title: "What Is a Rooibos Latte? The Caffeine-Free Tea Latte Explained"
 slug: rooibos-latte
-level: navigator
-strength: mild
-texture: creamy
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/rooibos-latte.jpg
-ratio_image: /images/ratios/rooibos-latte.svg
-ratio_alt: 'Diagram showing a Rooibos Latte: reddish-brown rooibos at the bottom, steamed milk in the middle, and foam on top.'
-summary_one_liner: A naturally caffeine-free South African red tea latte — sweet, earthy, and deeply comforting.
-seo_description: Learn what a rooibos latte is, why it's caffeine-free, and how to order one at a café.
+ratio_alt: 'Diagram showing a Rooibos Latte: brewed rooibos tea combined with steamed milk and a light foam layer.'
+summary_one_liner: A caffeine-free South African red tea latte with a smooth, earthy flavor and mild natural sweetness.
+seo_description: Learn what a rooibos latte is, why it contains no caffeine, how it tastes, and how to order one at a café.
 try_next: [hojicha-latte, london-fog]
+ratio_caption: "Rooibos Latte proportions (top to bottom: milk foam, milk, rooibos)"
 ---
 
 ## What It Tastes Like
 
-Rooibos (pronounced "ROY-bos") is a South African herbal tea made from the leaves of the rooibos plant — not a tea plant at all, which means it contains zero caffeine. When made into a latte, it becomes one of the most naturally sweet, warming drinks on a café menu.
+A rooibos *(ROY-boss)* latte has a smooth, rounded flavor with mild natural sweetness and no bitterness. Brewed rooibos combined with steamed milk creates a reddish-brown drink with gentle earthy notes and a soft vanilla-like finish, without any roasted coffee flavor.
 
-**A rooibos latte is steamed milk combined with brewed rooibos tea, creating a reddish-brown, naturally sweet drink with earthy, vanilla-like, and slightly nutty notes. It contains no caffeine and no bitterness.**
+**A rooibos latte is a milk-based café drink made with rooibos — a naturally caffeine-free herbal tea — instead of espresso.**
 
-The flavor is distinct — warmer and earthier than most teas, with a natural sweetness that means it rarely needs added sugar. It's a genuinely satisfying alternative to coffee for anyone avoiding caffeine entirely, and it's one of the more unusual and memorable drinks you can find at a café that carries it.
+Because rooibos is an herbal infusion rather than a true tea, it does not have the sharp or grassy taste sometimes found in black or green tea drinks. Milk softens the flavor further, creating a full texture that stays easy to drink.
+
+Served hot, the drink tastes fuller and more milk-forward. Served iced, it becomes lighter while keeping the same naturally smooth character.
 
 ### 💡 Behind the Cup
 
-Rooibos grows only in the Cederberg region of South Africa, which gives it a unique flavor profile found nowhere else. Unlike true teas (which come from the Camellia sinensis plant), rooibos has no tannins and no caffeine. The lack of tannins means it never becomes bitter, even if steeped for a long time — making it a forgiving tea for cafés to work with.
+Rooibos comes from a South African plant called *Aspalathus linearis*, not the traditional tea plant (*Camellia sinensis*) used for black or green tea. For this reason, it contains **no caffeine**.
+
+During processing, the leaves darken and develop their characteristic red color along with a slightly sweet, earthy flavor. Cafés typically brew rooibos strong before adding steamed milk, using the same preparation method used for chai or matcha lattes.
+
+Because the base has very little bitterness, milk complements the flavor rather than balancing intensity, which is why rooibos works well as a latte.
 
 ## How to Order
 
-**Simple version:**
+**Simple version:**  
 "Can I get a rooibos latte, please?"
 
-Rooibos lattes are more common at specialty tea cafés and health-focused coffee shops. If it's not on the menu, ask — some cafés carry rooibos tea bags and can make it with steamed milk on request.
+Rooibos lattes are most common at specialty cafés or tea-focused shops. If it isn’t listed on the menu, many cafés can still prepare one using brewed rooibos tea and steamed milk.
 
 **With customization:**
 - "Rooibos latte with oat milk, please"
@@ -41,37 +42,38 @@ Rooibos lattes are more common at specialty tea cafés and health-focused coffee
 
 ## Customize It
 
-**Sweetness**
-Rooibos has a natural sweetness that many people find sufficient on its own. If you do add sweetener, honey is a particularly complementary pairing.
+**Sweetness**  
+Rooibos has a naturally smooth profile, so sweetener is optional. Honey or simple syrup are common additions if desired.
 
-**Milk**
-Whole milk creates the richest, creamiest result. Oat milk works beautifully and enhances the natural sweetness. Almond milk can feel slightly thin with rooibos.
+**Milk**  
+Whole milk creates the creamiest texture. Oat milk adds body and mild sweetness, while almond milk produces a lighter result.
 
 **Temperature**
-Both hot and iced versions work well. Iced rooibos lattes are especially good in warmer months — the earthy sweetness holds up well over ice.
+- **Hot** — fuller texture and stronger milk presence  
+- **Iced** — lighter and more refreshing
 
-### ☕ Café Language
+## Café Language
 
-**Rooibos**
-A South African herbal tea plant (Aspalathus linearis). Not related to true tea. Naturally caffeine-free and tannin-free. Also called "red tea" or "red bush tea."
+**Rooibos**  
+A South African herbal plant (*Aspalathus linearis*), sometimes called “red tea” or “red bush.”
 
-**Herbal tea / Tisane**
-Any drink brewed from plants other than the Camellia sinensis tea plant. Rooibos, chamomile, and peppermint are all technically herbal teas, not "true" teas.
+**Herbal tea / tisane** (*tee-ZAHN*)  
+A brewed drink made from plants other than *Camellia sinensis*. Rooibos, chamomile, and peppermint are common examples.
 
-**Tannins**
-Compounds in true teas that create bitterness and astringency. Rooibos has none, which is why it never tastes harsh.
+**Caffeine-free**  
+Naturally containing no caffeine, unlike coffee or traditional teas.
 
 ## Common Confusion
 
-**"Is rooibos a real tea?"**
-Technically no — it's an herbal infusion from a different plant entirely. But it's brewed and consumed the same way as tea, so most people call it tea.
+**"Is rooibos actually tea?"**  
+Rooibos is not a true tea botanically, but cafés prepare and serve it the same way as tea.
 
-**"Does rooibos have caffeine?"**
-No — it's completely caffeine-free, which makes it one of the only hot latte-style drinks you can order at a café without any caffeine at all.
+**"Does it really have no caffeine?"**  
+Yes. Rooibos is naturally caffeine-free.
 
-**"What does rooibos taste like compared to black tea?"**
-Black tea is more tannic, slightly bitter, and bold. Rooibos is earthier, naturally sweet, and has no bitterness whatsoever. They're quite different in character.
+**"How does it compare to black tea?"**  
+Black tea usually tastes stronger and slightly sharper. Rooibos tastes softer, earthier, and naturally a little sweet.
 
 ## Try Next
 
-If you enjoy rooibos, a **hojicha latte** offers a similar warm, earthy quality with a roasted Japanese character, while a **London Fog** is another gentle, aromatic tea latte worth exploring.
+If you enjoy milk-based tea drinks without coffee, try a **[hojicha latte](/drinks/hojicha-latte)** for a roasted, toasty profile, or a **[London Fog](/drinks/london-fog)** for a classic black tea latte with vanilla notes.

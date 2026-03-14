@@ -1,3 +1,5 @@
+'use client'
+
 import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from '@/components/LevelBadge'
@@ -12,18 +14,20 @@ import BottomCTA from '@/components/BottomCTA'
 const discoveries = [
   {
     title: 'Ube Latte',
-    description: 'A strikingly purple latte made with Filipino purple yam -- naturally sweet with a vanilla-like warmth.',
+    description:
+      'A strikingly purple latte made with Filipino purple yam -- naturally sweet with a vanilla-like warmth.',
     image: '/images/discover/ube-latte.jpg',
     tag: 'Filipino Specialty',
-    href: '/discovery',
+    href: null,
     isNew: true,
   },
   {
     title: 'Vietnamese Egg Coffee',
-    description: 'Strong Vietnamese coffee crowned with a cloud of whipped egg yolk foam. Rich and surprisingly dessert-like.',
+    description:
+      'Strong Vietnamese coffee crowned with a cloud of whipped egg yolk foam. Rich and surprisingly dessert-like.',
     image: '/images/discover/vietnamese-egg-coffee.jpg',
     tag: 'Vietnamese Classic',
-    href: '/discovery',
+    href: null,
     isNew: false,
   },
   {
@@ -31,7 +35,7 @@ const discoveries = [
     description: 'Brewed from dried coffee cherry husks -- fruity, hibiscus-like, and lightly caffeinated.',
     image: '/images/discover/cascara-tea.jpg',
     tag: 'Coffee Fruit Beverage',
-    href: '/discovery',
+    href: '/drinks/cascara-tea',
     isNew: false,
   },
 ]
@@ -40,63 +44,66 @@ const discoveries = [
 // Update monthly. Will eventually be pulled from /content/discover/passport/*.md
 
 const cafePassport = {
-  month: 'February 2026',
+  month: 'March 2026',
   country: 'Australia',
   flag: '🇦🇺',
   hero_image: '/images/passport/australia.jpg',
-  headline: 'Where the Flat White was born -- and perfected',
-  body: "Australia takes coffee seriously -- and has for decades. Postwar Italian and Greek immigrants planted the seeds of a cafe culture that grew into something uniquely its own: independent, skilled, and deeply social. Here, the neighbourhood cafe is a local institution, and a well-made espresso is simply expected.",
+  alt: 'A view of a narrow laneway in Melbourne filled with outdoor tables and patrons, representing the city’s independent espresso culture.',
+  caption: 'Melbourne’s famous café laneways — where small independent cafés helped shape Australia’s modern espresso culture.',
+  photo_credit: 'Photo: Thomas Pavitte / Unsplash',
+  headline: 'Australia: The Espresso Standard',
+  body: "Australia’s café culture developed around independent espresso bars — particularly in Melbourne, where narrow laneways are lined with small coffee shops serving carefully prepared espresso drinks. Rather than large or heavily flavored drinks, the focus is on balanced espresso and properly textured milk.",
   bullets: [
-    "The Flat White -- Australia's gift to the world. Espresso with silky microfoam, no frills, nothing to hide behind.",
-    "The Magic -- an order you won't always see on the menu. A double ristretto with just enough milk to round the sweetness. Ask for it.",
-    'The Long Black -- hot water with a double espresso poured over it. Crema intact, stronger than an Americano, and the everyday choice for purists.',
+    'The Flat White — a double espresso topped with finely textured micro-foam. Smaller and more coffee-forward than a typical latte.',
+    'Micro-foam Milk — milk is steamed into a glossy, pourable texture so it blends smoothly with espresso rather than sitting as a thick layer of foam.',
+    'Laneway Cafés — Melbourne’s narrow laneways concentrate many small cafés into a few blocks, making espresso part of the city’s daily routine.',
+    'The Magic — a Melbourne café order made with a double ristretto and milk in a smaller cup for a more concentrated espresso-to-milk balance.',
+    'Independent Coffee Culture — Australia’s coffee scene is shaped more by neighborhood cafés and specialty roasters than by large international chains.',
   ],
   featured_drink: 'Flat White',
   featured_drink_slug: 'flat-white',
-  also_try: 'Long Black',
-  also_try_slug: null as string | null,
 }
 
 // --- Global Search Data ---
-// Updated monthly. Source: Global search volume insights (Google/Gemini).
-// As of: 2/25/26. Data period: Nov 1, 2025 - Jan 31, 2026.
+// Updated monthly. Source: Semrush (estimated global search volume).
+// As of: Feb 2026. Rising = month-over-month increase vs. January 2026.
 
 const mostSearchedTop3 = [
-  { title: 'Cappuccino', searches: '~2.4M', image: '/images/drinks/cappuccino.jpg', href: '/drinks/cappuccino' },
-  { title: 'Latte', searches: '~1.8M', image: '/images/drinks/latte.jpg', href: '/drinks/latte' },
-  { title: 'Espresso', searches: '~1.5M', image: '/images/drinks/espresso.jpg', href: '/drinks/espresso' },
+  { title: 'Latte', searches: '12.8M+', ratio_image: '/images/ratios/latte.svg', href: '/drinks/latte' },
+  { title: 'Iced Coffee', searches: '11.4M+', ratio_image: '/images/ratios/iced-coffee.svg', href: '/drinks/iced-coffee' },
+  { title: 'Espresso', searches: '9.7M+', ratio_image: '/images/ratios/espresso.svg', href: '/drinks/espresso' },
 ]
 
 const mostSearchedTable = [
-  { rank: 1, drink: 'Cappuccino', level: 'Seeker', volume: '~2.4M', slug: 'cappuccino', marketDriver: 'The to-go standard for commuters and morning rituals.' },
-  { rank: 2, drink: 'Latte', level: 'Seeker', volume: '~1.8M', slug: 'latte', marketDriver: 'The canvas drink -- plant milks and seasonal syrups keep it trending.' },
-  { rank: 3, drink: 'Espresso', level: 'Seeker', volume: '~1.5M', slug: 'espresso', marketDriver: 'Home espresso machines and curiosity about pure flavor.' },
-  { rank: 4, drink: 'Americano', level: 'Seeker', volume: '~950K', slug: 'americano', marketDriver: 'A clean, zero-sugar option when people want simple caffeine.' },
-  { rank: 5, drink: 'Matcha Latte', level: 'Navigator', volume: '~880K', slug: 'matcha-latte', marketDriver: 'Steady coffee alternative energy with a wellness halo.' },
-  { rank: 6, drink: 'Mocha', level: 'Seeker', volume: '~720K', slug: 'mocha', marketDriver: 'A comfort bridge for dessert-leaning coffee drinkers.' },
-  { rank: 7, drink: 'Iced Coffee', level: 'Seeker', volume: '~650K', slug: 'iced-coffee', marketDriver: 'Seasonal warm-weather spike and easy ordering.' },
-  { rank: 8, drink: 'Flat White', level: 'Navigator', volume: '~580K', slug: 'flat-white', marketDriver: 'Third-wave status drink -- milk texture and strength cues.' },
-  { rank: 9, drink: 'Macchiato', level: 'Navigator', volume: '~440K', slug: 'macchiato', marketDriver: 'Correction interest: traditional vs. chain interpretations.' },
-  { rank: 10, drink: 'Cold Brew', level: 'Seeker', volume: '~410K', slug: 'cold-brew', marketDriver: 'Smoother perceived acidity -- popular with sensitive stomachs.' },
+  { rank: 1, drink: 'Latte', level: 'Seeker', volume: '12.8M+', slug: 'latte', marketDriver: 'The universal standard; high search volume driven by oat/almond milk customization.' },
+  { rank: 2, drink: 'Iced Coffee', level: 'Seeker', volume: '11.4M+', slug: 'iced-coffee', marketDriver: 'Sustains dominance as a year-round staple, even in cooler February climates.' },
+  { rank: 3, drink: 'Espresso', level: 'Navigator', volume: '9.7M+', slug: 'espresso', marketDriver: 'Driven by the home barista movement and educational searches for technical brewing.' },
+  { rank: 4, drink: 'Cappuccino', level: 'Navigator', volume: '8.1M+', slug: 'cappuccino', marketDriver: 'A traditional benchmark for café quality and texture-focused espresso drinks.' },
+  { rank: 5, drink: 'Cold Brew', level: 'Adventurer', volume: '7.8M+', slug: 'cold-brew', marketDriver: 'Preferred for its smooth profile and frequent use as a base for functional boosters.' },
+  { rank: 6, drink: 'Matcha Latte', level: 'Navigator', volume: '7.3M+', slug: 'matcha-latte', marketDriver: 'Rapid growth continues; search fueled by wellness trends and visual social appeal.' },
+  { rank: 7, drink: 'Americano', level: 'Navigator', volume: '6.5M+', slug: 'americano', marketDriver: 'A steady, high-volume choice for those seeking a simple, low-calorie black coffee.' },
+  { rank: 8, drink: 'Hot Chocolate', level: 'Seeker', volume: '5.7M+', slug: 'hot-chocolate', marketDriver: "Retains a strong seasonal foothold in the Northern Hemisphere's late winter." },
+  { rank: 9, drink: 'Mocha', level: 'Seeker', volume: '5.2M+', slug: 'mocha', marketDriver: 'Functions as an affordable luxury, bridging the gap between coffee and dessert.' },
+  { rank: 10, drink: 'Flat White', level: 'Navigator', volume: '4.8M+', slug: 'flat-white', marketDriver: 'Gaining traction as consumers move toward more refined, smaller-format espresso drinks.' },
 ]
 
 const risingTop3 = [
-  { title: 'Pistachio Latte', image: '/images/drinks/pistachio-latte.jpg', href: '/discovery', meta: '+112K / mo', level: 'Navigator' as const },
-  { title: 'Protein Coffee', image: '/images/drinks/protein-coffee.jpg', href: '/discovery', meta: '+64K / mo', level: 'Navigator' as const },
-  { title: 'Hojicha Latte', image: '/images/drinks/hojicha-latte.jpg', href: '/drinks/hojicha-latte', meta: '+56K / mo', level: 'Navigator' as const },
+  { title: 'Protein Coffee',  ratio_image: '/images/ratios/protein-coffee.svg',  href: '/drinks/protein-coffee',  meta: '+420K', level: 'Seeker' as const },
+  { title: 'Pistachio Latte', ratio_image: '/images/ratios/pistachio-latte.svg', href: '/drinks/pistachio-latte', meta: '+185K', level: 'Seeker' as const },
+  { title: 'Hojicha Latte',   ratio_image: '/images/ratios/hojicha-latte.svg',   href: '/drinks/hojicha-latte',   meta: '+155K', level: 'Navigator' as const },
 ]
 
 const risingTable = [
-  { rank: 1, drink: 'Pistachio Latte', level: 'Navigator', increase: '+112K', total: '165K', slug: null, marketDriver: 'Riding the nut-butter flavor trend.' },
-  { rank: 2, drink: 'Protein Coffee', level: 'Navigator', increase: '+64K', total: '180K', slug: null, marketDriver: 'High-protein diet and coffee-as-fuel searches.' },
-  { rank: 3, drink: 'Hojicha Latte', level: 'Navigator', increase: '+56K', total: '95K', slug: 'hojicha-latte', marketDriver: 'A roasted, low-caffeine alternative for people moving off matcha.' },
-  { rank: 4, drink: 'Lavender Latte', level: 'Navigator', increase: '+40K', total: '75K', slug: null, marketDriver: 'Spring menu seasonality and floral flavor curiosity.' },
-  { rank: 5, drink: 'Mushroom Coffee', level: 'Navigator', increase: '+21K', total: '92K', slug: null, marketDriver: 'Functional beverage growth -- focus and calm energy.' },
-  { rank: 6, drink: 'Einspanner', level: 'Adventurer', increase: '+26K', total: '55K', slug: null, marketDriver: 'K-cafe aesthetics and whipped cream photo drinks.' },
-  { rank: 7, drink: 'Ube Latte', level: 'Adventurer', increase: '+22K', total: '48K', slug: null, marketDriver: 'Viral interest in naturally vibrant SE Asian flavors.' },
-  { rank: 8, drink: 'Dirty Matcha', level: 'Adventurer', increase: '+17K', total: '42K', slug: null, marketDriver: 'High-productivity energy hack searches.' },
-  { rank: 9, drink: 'Dirty Coffee', level: 'Navigator', increase: '+15K', total: '38K', slug: null, marketDriver: 'Short-form video performance.' },
-  { rank: 10, drink: 'Cortado', level: 'Navigator', increase: '+12K', total: '350K', slug: 'cortado', marketDriver: 'Steady professionalization of the average order.' },
+  { rank: 1,  drink: 'Protein Coffee',     level: 'Seeker',    increase: '+420K', total: '2.7M',  slug: 'protein-coffee',  marketDriver: 'Driven by the \"Proffee\" trend and wellness-focused morning routines.' },
+  { rank: 2,  drink: 'Pistachio Latte',    level: 'Seeker',    increase: '+185K', total: '1.1M',  slug: 'pistachio-latte', marketDriver: 'Fueled by seasonal LTOs and the popularity of nutty, creamy profiles.' },
+  { rank: 3,  drink: 'Hojicha Latte',      level: 'Navigator', increase: '+155K', total: '950K',  slug: 'hojicha-latte',   marketDriver: 'Emerging as the preferred \"earthy\" alternative to matcha with lower caffeine.' },
+  { rank: 4,  drink: 'Lavender Latte',     level: 'Seeker',    increase: '+130K', total: '880K',  slug: null,              marketDriver: 'Popular for its floral profile and associations with \"calming\" café moments.' },
+  { rank: 5,  drink: 'Miso Caramel Latte', level: 'Navigator', increase: '+95K',  total: '440K',  slug: null,              marketDriver: 'Reflects the \"Global Flavor\" trend of adding umami depth to sweet drinks.' },
+  { rank: 6,  drink: 'Espresso Con Hielo', level: 'Navigator', increase: '+82K',  total: '310K',  slug: null,              marketDriver: 'A minimalist trend focusing on the texture of espresso shaken over ice.' },
+  { rank: 7,  drink: 'Salted Honey Latte', level: 'Seeker',    increase: '+75K',  total: '520K',  slug: null,              marketDriver: 'Driven by a move toward natural, botanical-based sweeteners.' },
+  { rank: 8,  drink: 'Dirty Chai',         level: 'Navigator', increase: '+72K',  total: '1.5M',  slug: 'dirty-chai',      marketDriver: 'A resurgence of interest in high-caffeine \"espresso-tea\" hybrids.' },
+  { rank: 9,  drink: 'Blue Pea Latte',     level: 'Seeker',    increase: '+68K',  total: '290K',  slug: null,              marketDriver: 'High visual appeal for social media and interest in caffeine-free herbals.' },
+  { rank: 10, drink: 'Spanish Latte',      level: 'Seeker',    increase: '+62K',  total: '880K',  slug: 'spanish-latte',   marketDriver: 'Growing global curiosity for creamy, condensed-milk based espresso.' },
 ]
 
 // --- Tag color helper ---
@@ -112,15 +119,14 @@ function tagStyle(tag: string) {
   }
 }
 
-// ---------------------------------------------------------------------------
-
 export default function DiscoveryPage() {
   return (
     <div>
       {/* 1. Hero */}
       <PageHero
         src="/images/discover-hero.jpg"
-        alt="A variety of cafe drinks from around the world"
+        alt="Window seating in a quiet café overlooking a street with parked motorbikes, representing the global discovery of local coffee culture."
+        credit="Photo: Huỳnh Đạt / Pexels"
         title="Discover"
         subtitle="New drinks, global cafe traditions, and rising trends."
       />
@@ -129,50 +135,64 @@ export default function DiscoveryPage() {
       <PageIntro
         body="A rotating set of new drinks to try, one monthly cafe culture deep dive, and the Top&#160;10 lists showing what the world is searching for right now."
         links={[
-          { label: 'Global Discoveries',    href: '#global-discoveries' },
-          { label: 'Cafe Passport',          href: '#cafe-passport' },
+          { label: 'Global Discoveries', href: '#global-discoveries' },
+          { label: 'Cafe Passport', href: '#cafe-passport' },
           { label: 'Most Searched Top\u00a010', href: '#most-searched' },
-          { label: 'Rising Top\u00a010',        href: '#rising' },
+          { label: 'Rising Top\u00a010', href: '#rising' },
         ]}
       />
 
       {/* 2. Global Discoveries */}
-      {/* FIFO: add new entries at the top, remove from the bottom, move removed to archive */}
       <section id="global-discoveries" className="scroll-mt-24 pt-6 pb-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-espresso mb-1">Global Discoveries</h2>
-        <p className="text-base text-stone-500 mb-6">New flavors gaining attention around the world.</p>
+        <p className="text-base text-stone-500 mb-6">Emerging café drinks gaining global attention.</p>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          {discoveries.map((drink) => (
-            <Link
-              key={drink.title}
-              href={drink.href}
-              className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-lg transition-all duration-200"
-            >
-              <div className="relative w-full aspect-[3/2] bg-stone-100 overflow-hidden">
-                <Image
-                  src={drink.image}
-                  alt={drink.title}
-                  fill
-                  className="object-cover group-hover:scale-105 transition-transform duration-300"
-                />
-              </div>
-              <div className="p-5">
-                <div className="flex items-center gap-2 mb-2">
-                  <span className={`text-xs font-semibold px-2 py-0.5 rounded-full ${tagStyle(drink.tag)}`}>
-                    {drink.tag}
-                  </span>
-                  {drink.isNew && (
-                    <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-roasted-gold text-white">
-                      New
-                    </span>
-                  )}
-                </div>
-                <h3 className="text-xl font-semibold tracking-tight text-espresso mb-2">{drink.title}</h3>
-                <p className="text-base text-stone-600 leading-relaxed">{drink.description}</p>
-              </div>
-            </Link>
-          ))}
+{discoveries.map((drink) => {
+  const cardContent = (
+    <>
+      <div className="relative w-full aspect-[3/2] bg-stone-100 overflow-hidden">
+        <Image
+          src={drink.image}
+          alt={drink.title}
+          fill
+          className="object-cover group-hover:scale-105 transition-transform duration-300"
+        />
+      </div>
+      <div className="p-5">
+        <div className="flex items-center gap-2 mb-2">
+          <span className={`text-xs font-semibold px-2 py-0.5 rounded-full ${tagStyle(drink.tag)}`}>
+            {drink.tag}
+          </span>
+          {drink.isNew && (
+            <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-roasted-gold text-white">
+              New
+            </span>
+          )}
+        </div>
+        <h3 className="text-xl font-semibold tracking-tight text-espresso mb-2">{drink.title}</h3>
+        <p className="text-base text-stone-600 leading-relaxed">{drink.description}</p>
+      </div>
+    </>
+  )
+
+  return drink.href ? (
+    <Link
+      key={drink.title}
+      href={drink.href}
+      className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-lg transition-all duration-200"
+    >
+      {cardContent}
+    </Link>
+  ) : (
+    <div
+      key={drink.title}
+      className="group bg-white border border-stone-200 rounded-xl overflow-hidden"
+    >
+      {cardContent}
+    </div>
+  )
+})}
         </div>
       </section>
 
@@ -182,14 +202,21 @@ export default function DiscoveryPage() {
           <p className="text-sm font-semibold uppercase tracking-widest text-roasted-gold mb-5">
             🌍 Cafe Passport &mdash; {cafePassport.month}
           </p>
+          <div className="mb-8">
+            <div className="relative w-full aspect-[3/2] rounded-2xl overflow-hidden bg-stone-200">
+              <Image
+                src={cafePassport.hero_image}
+                alt={cafePassport.alt}
+                fill
+                className="object-cover"
+              />
+            </div>
 
-          <div className="relative w-full aspect-[16/7] rounded-2xl overflow-hidden bg-stone-200 mb-8">
-            <Image
-              src={cafePassport.hero_image}
-              alt={`Cafe culture in ${cafePassport.country}`}
-              fill
-              className="object-cover"
-            />
+            <p className="text-xs text-stone-500 italic mt-2 leading-snug">
+              {cafePassport.caption}
+              <br />
+              {cafePassport.photo_credit}
+            </p>
           </div>
 
           <div className="flex items-center gap-3 mb-3">
@@ -208,7 +235,6 @@ export default function DiscoveryPage() {
             ))}
           </ul>
 
-          {/* Passport CTAs (kept) */}
           <div className="flex flex-col sm:flex-row gap-6">
             {cafePassport.featured_drink && (
               <div className="border-l-4 border-roasted-gold pl-5">
@@ -225,31 +251,11 @@ export default function DiscoveryPage() {
                 )}
               </div>
             )}
-            {cafePassport.also_try && (
-              <div className="border-l-4 border-stone-200 pl-5">
-                <p className="text-sm text-stone-400 mb-1">Also try</p>
-                {cafePassport.also_try_slug ? (
-                  <Link href={`/drinks/${cafePassport.also_try_slug}`} className="text-lg font-semibold link-jh">
-                    {cafePassport.also_try} &rarr;
-                  </Link>
-                ) : (
-                  <span className="text-lg font-semibold text-espresso">
-                    {cafePassport.also_try}
-                    <span className="text-sm font-normal text-stone-400 ml-2">(coming soon)</span>
-                  </span>
-                )}
-              </div>
-            )}
           </div>
 
-          {/* Bridge — editorial transition to next section */}
           <div className="mt-10 pt-6 border-t border-stone-200">
-            <p className="text-xs font-semibold uppercase tracking-widest text-stone-400 mb-1">
-              Up next
-            </p>
-            <p className="text-base font-semibold text-espresso">
-              Global Search Trends: the Top&#160;10 lists
-            </p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-stone-400 mb-1">Up next</p>
+            <p className="text-base font-semibold text-espresso">Global Search Trends: the Top&#160;10 lists</p>
           </div>
         </div>
       </section>
@@ -258,156 +264,194 @@ export default function DiscoveryPage() {
       <section className="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section A -- Most Searched */}
         <div id="most-searched" className="scroll-mt-24 mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-1">Most Searched Worldwide</h2>
-          <p className="text-base text-stone-500 mb-5">The cafe classics people search for again and again.</p>
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-2xl font-bold text-espresso mb-1">Most Searched Worldwide</h2>
+            <p className="text-base text-stone-500 mb-5">The top 10 most searched café drinks globally.</p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
-            {mostSearchedTop3.map((drink) => (
-              <Link
-                key={drink.title}
-                href={drink.href}
-                className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-lg transition"
-              >
-                <div className="relative w-full aspect-[3/2] bg-stone-100 overflow-hidden">
-                  <Image
-                    src={drink.image}
-                    alt={drink.title}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-5">
-                  <h4 className="text-xl font-semibold tracking-tight text-espresso mb-2">{drink.title}</h4>
-                  <p className="text-sm text-stone-500">{drink.searches} global searches/mo</p>
-                </div>
-              </Link>
-            ))}
-          </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+              {mostSearchedTop3.map((drink) => (
+                <Link
+                  key={drink.title}
+                  href={drink.href}
+                  className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
+                >
+                  <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
+                    <img src={drink.ratio_image} alt={drink.title} className="h-28 w-auto" />
+                  </div>
+                  <div className="p-4">
+                    <h4 className="text-base font-semibold tracking-tight text-espresso mb-1">{drink.title}</h4>
+                    <p className="text-sm text-stone-500">{drink.searches} searches/mo</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
 
-          <div className="max-w-4xl mx-auto bg-white border border-stone-200 rounded-xl overflow-hidden">
-            <table className="w-full text-[15px] md:text-[16px] leading-snug">
-              <thead>
-                <tr className="bg-stone-50/60 border-b border-stone-200">
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
-                  <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Global Searches/mo</th>
-                </tr>
-              </thead>
-              <tbody>
-                {mostSearchedTable.map((row, i) => (
-                  <tr
-                    key={row.rank}
-                    className={`border-b border-stone-100 last:border-0 hover:bg-stone-50/70 transition-colors ${i < 3 ? 'bg-amber-50/30' : ''}`}
-                  >
-                    <td className="px-4 py-2.5 text-stone-400 text-sm">{row.rank}</td>
-                    <td className="px-4 py-2.5 font-medium text-espresso">
-                      <div className="flex flex-col gap-0.5">
-                        <div>
-                          {row.slug ? (
-                            <Link href={`/drinks/${row.slug}`} className="link-jh">
-                              {row.drink}
-                            </Link>
-                          ) : (
-                            row.drink
-                          )}
-                        </div>
-                        <div className="text-stone-600 font-normal text-[13px] leading-snug">{row.marketDriver}</div>
-                      </div>
-                    </td>
-                    <td className="px-4 py-2.5">
-                      <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
-                    </td>
-                    <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.volume}</td>
+            <div className="bg-white border border-stone-200 rounded-xl overflow-hidden">
+              <table className="w-full text-[15px] md:text-[16px] leading-snug">
+                <thead>
+                  <tr className="bg-stone-50/60 border-b border-stone-200">
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
+                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Est. Global Searches/mo</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {mostSearchedTable.map((row, i) => (
+                    <tr
+                      key={row.rank}
+                      className={`border-b border-stone-100 last:border-0 hover:bg-stone-50/70 transition-colors ${i < 3 ? 'bg-amber-50/30' : ''}`}
+                    >
+                      <td className="px-4 py-2.5 text-stone-400 text-sm">{row.rank}</td>
+                      <td className="px-4 py-2.5 font-medium text-espresso">
+                        <div className="flex flex-col gap-0.5">
+                          <div>
+                            {row.slug ? (
+                              <Link href={`/drinks/${row.slug}`} className="link-jh">
+                                {row.drink}
+                              </Link>
+                            ) : (
+                              row.drink
+                            )}
+                          </div>
+                          <div className="text-stone-600 font-normal text-[13px] leading-snug">{row.marketDriver}</div>
+                        </div>
+                      </td>
+                      <td className="px-4 py-2.5">
+                        <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
+                      </td>
+                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.volume}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <p className="text-sm text-stone-500 mt-5 leading-relaxed">
+              Search demand in February 2026 remains dominated by foundational espresso drinks such as Latte, Iced Coffee, and Espresso, with Matcha Latte continuing to grow as a tea-based alternative.
+            </p>
+            <p className="text-xs text-stone-400 mt-4">
+              Data source: Semrush keyword data (estimated global search volume, February 2026).
+            </p>
           </div>
         </div>
 
         {/* Section B -- Rising */}
         <div id="rising" className="scroll-mt-24">
-          <h2 className="text-2xl font-bold text-espresso mb-1">Rising in Search</h2>
-          <p className="text-base text-stone-500 mb-6">Drinks gaining global curiosity right now.</p>
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-2xl font-bold text-espresso mb-1">Rising in Search</h2>
+            <p className="text-base text-stone-500 mb-6">Drinks gaining global curiosity right now.</p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
-            {risingTop3.map((drink) => (
+            <div className="mb-8">
               <Link
-                key={drink.title}
-                href={drink.href}
-                className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-lg transition"
+                href="/drinks/protein-coffee"
+                className="group bg-white border border-stone-200 rounded-2xl overflow-hidden block hover:border-roasted-gold hover:shadow-md transition"
               >
-                <div className="relative w-full aspect-[3/2] bg-stone-100 overflow-hidden">
-                  <Image
-                    src={drink.image}
-                    alt={drink.title}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="p-5 flex items-center justify-between gap-3">
-                  <div>
-                    <h4 className="text-xl font-semibold tracking-tight text-espresso mb-0.5">{drink.title}</h4>
-                    <p className="text-sm text-stone-400">{drink.meta}</p>
+                <div className="grid grid-cols-1 md:grid-cols-2">
+                  <div className="relative w-full aspect-[3/2] bg-stone-100">
+                    <Image
+                      src="/images/drinks/protein-coffee.jpg"
+                      alt="Protein coffee over ice"
+                      fill
+                      className="object-cover"
+                    />
+                    <div className="absolute inset-0 bg-espresso/10" />
                   </div>
-                  <div className="shrink-0">
-                    <LevelBadge level={drink.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
+
+                  <div className="p-5 flex flex-col justify-center">
+                    <p className="text-xs font-semibold uppercase tracking-widest text-emerald-700 mb-2">
+                      Featured Rising Drink
+                    </p>
+
+                    <div className="flex items-start justify-between gap-3 mb-2">
+                      <h3 className="text-xl font-semibold text-espresso">Protein Coffee</h3>
+                      <LevelBadge level="seeker" size="sm" />
+                    </div>
+
+                    <p className="text-stone-600 text-base leading-relaxed mb-3">
+                      Coffee blended with a protein shake or protein milk — a fast-growing café order that looks like an iced latte.
+                    </p>
+
+                    <p className="text-sm text-stone-500 tabular-nums mb-4">+420K searches</p>
+                    <span className="inline-flex items-center gap-1 text-sm font-semibold text-roasted-gold group-hover:text-espresso transition">Learn what it is →</span>
                   </div>
                 </div>
               </Link>
-            ))}
-          </div>
+            </div>
 
-          <div className="max-w-4xl mx-auto bg-white border border-stone-200 rounded-xl overflow-hidden">
-            <table className="w-full text-[15px] md:text-[16px] leading-snug">
-              <thead>
-                <tr className="bg-stone-50/60 border-b border-stone-200">
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
-                  <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
-                  <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Increase</th>
-                  <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32 hidden md:table-cell">
-                    Global Searches/mo
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {risingTable.map((row, i) => (
-                  <tr
-                    key={row.rank}
-                    className={`border-b border-stone-100 last:border-0 hover:bg-stone-50/70 transition-colors ${i < 3 ? 'bg-emerald-50/30' : ''}`}
-                  >
-                    <td className="px-4 py-2.5 text-stone-400 text-sm">{row.rank}</td>
-                    <td className="px-4 py-2.5 font-medium text-espresso">
-                      <div className="flex flex-col gap-0.5">
-                        <div>
-                          {row.slug ? (
-                            <Link href={`/drinks/${row.slug}`} className="link-jh">
-                              {row.drink}
-                            </Link>
-                          ) : (
-                            row.drink
-                          )}
-                        </div>
-                        <div className="text-stone-600 font-normal text-[13px] leading-snug">{row.marketDriver}</div>
-                      </div>
-                    </td>
-                    <td className="px-4 py-2.5">
-                      <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
-                    </td>
-                    <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.increase}</td>
-                    <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums hidden md:table-cell">{row.total}</td>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+              {risingTop3.map((drink) => (
+                <Link
+                  key={drink.title}
+                  href={drink.href}
+                  className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
+                >
+                  <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
+                    <img src={drink.ratio_image} alt={drink.title} className="h-28 w-auto" />
+                  </div>
+                  <div className="p-4">
+                    <div className="flex items-start justify-between gap-2 mb-1">
+                      <h4 className="text-base font-semibold tracking-tight text-espresso">{drink.title}</h4>
+                      <LevelBadge level={drink.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
+                    </div>
+                    <p className="text-sm text-stone-500">{drink.meta} searches</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+
+            <div className="bg-white border border-stone-200 rounded-xl overflow-hidden">
+              <table className="w-full text-[15px] md:text-[16px] leading-snug">
+                <thead>
+                  <tr className="bg-stone-50/60 border-b border-stone-200">
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
+                    <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
+                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Increase</th>
+                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32 hidden md:table-cell">
+                      Est. Global Searches/mo
+                    </th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody>
+                  {risingTable.map((row, i) => (
+                    <tr
+                      key={row.rank}
+                      className={`border-b border-stone-100 last:border-0 hover:bg-stone-50/70 transition-colors ${i < 3 ? 'bg-emerald-50/30' : ''}`}
+                    >
+                      <td className="px-4 py-2.5 text-stone-400 text-sm">{row.rank}</td>
+                      <td className="px-4 py-2.5 font-medium text-espresso">
+                        <div className="flex flex-col gap-0.5">
+                          <div>
+                            {row.slug ? (
+                              <Link href={`/drinks/${row.slug}`} className="link-jh">
+                                {row.drink}
+                              </Link>
+                            ) : (
+                              row.drink
+                            )}
+                          </div>
+                          <div className="text-stone-600 font-normal text-[13px] leading-snug">{row.marketDriver}</div>
+                        </div>
+                      </td>
+                      <td className="px-4 py-2.5">
+                        <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
+                      </td>
+                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.increase}</td>
+                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums hidden md:table-cell">{row.total}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
 
-          <p className="text-xs text-stone-400 mt-4 text-center max-w-4xl mx-auto">
-            As of 2/25/26. Data period: Nov 1, 2025 &ndash; Jan 31, 2026. Source: Global search volume insights (Google/Gemini).
-            &ldquo;Most Searched&rdquo; reflects highest overall volume. &ldquo;Rising&rdquo; reflects the largest increase in global search interest during this period.
-          </p>
+            <p className="text-sm text-stone-500 mt-5 leading-relaxed">
+              The rising list points to growing interest in functional ingredients, global flavor influences, and more distinctive espresso-based drinks, with Protein Coffee and Pistachio Latte leading the strongest gains among drinks that fit clearly within café culture.
+            </p>
+            <p className="text-xs text-stone-400 mt-4">
+              Data source: Semrush keyword data (estimated month-over-month search growth, February 2026). &ldquo;Rising&rdquo; reflects the largest increase vs. January 2026.
+            </p>
+          </div>
         </div>
       </section>
 

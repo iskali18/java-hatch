@@ -1,4 +1,5 @@
 import fs from 'fs'
+import { DRINKS_META } from '@/lib/drinks-meta'
 import path from 'path'
 import matter from 'gray-matter'
 import { remark } from 'remark'
@@ -23,12 +24,46 @@ async function processMarkdown(content: string) {
 
 // ─── Drinks ───────────────────────────────────────────────────────────────────
 
+// Returns fields from drinks-meta.ts for a given slug.
+// Used as authoritative source for level, strength, texture, served, base, ratio_image.
+export function getDrinkMetaBySlug(drinkSlug: string) {
+  return DRINKS_META.find((d) => d.slug === drinkSlug) ?? null
+}
+
+// Merges drinks-meta fields on top of .md frontmatter fields.
+// drinks-meta.ts is the single source of truth for:
+// level, strength, texture, served, base, ratio_image
+function mergeMeta(drinkSlug: string, data: Record<string, any>) {
+  const meta = getDrinkMetaBySlug(drinkSlug)
+  if (!meta) return data
+  return {
+    ...data,
+    level:       meta.level,
+    strength:    meta.strength,
+    texture:     meta.texture,
+    served:      meta.served,
+    base:        meta.base,
+    ratio_image: meta.ratio_image,
+  }
+}
+
 export async function getDrinkBySlug(drinkSlug: string) {
   const fullPath = path.join(contentDirectory, 'drinks', `${drinkSlug}.md`)
   const fileContents = fs.readFileSync(fullPath, 'utf8')
   const { data, content } = matter(fileContents)
   const contentHtml = await processMarkdown(content)
-  return { slug: drinkSlug, contentHtml, ...data }
+  return { slug: drinkSlug, contentHtml, ...mergeMeta(drinkSlug, data) }
+}
+
+// Optional loader: returns null if the drink markdown file doesn't exist.
+// Use this for comparisons where a drink page hasn't been authored yet.
+export async function getDrinkBySlugOptional(drinkSlug: string) {
+  const fullPath = path.join(contentDirectory, 'drinks', `${drinkSlug}.md`)
+  if (!fs.existsSync(fullPath)) return null
+  const fileContents = fs.readFileSync(fullPath, 'utf8')
+  const { data, content } = matter(fileContents)
+  const contentHtml = await processMarkdown(content)
+  return { slug: drinkSlug, contentHtml, ...mergeMeta(drinkSlug, data) }
 }
 
 export function getAllDrinks() {
@@ -42,7 +77,7 @@ export function getAllDrinks() {
       const fullPath = path.join(drinksDirectory, fileName)
       const fileContents = fs.readFileSync(fullPath, 'utf8')
       const { data } = matter(fileContents)
-      return { slug: drinkSlug, ...data }
+      return { slug: drinkSlug, ...mergeMeta(drinkSlug, data) }
     })
 }
 
@@ -95,6 +130,7 @@ export async function getComparisonBySlug(compSlug: string): Promise<Comparison>
   const fileContents = fs.readFileSync(fullPath, 'utf8')
   const { data, content } = matter(fileContents)
   const contentHtml = await processMarkdown(content)
+
   return { ...(data as ComparisonFrontmatter), contentHtml }
 }
 

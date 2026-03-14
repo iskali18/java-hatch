@@ -1,77 +1,111 @@
 ---
 title: Cascara Tea
-seo_title: "What Is Cascara Tea? The Coffee Cherry Drink Explained"
 slug: cascara-tea
-level: adventurer
-strength: mild
-texture: light
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/cascara-tea.jpg
-ratio_image: /images/ratios/cascara-tea.svg
-ratio_alt: 'Diagram showing Cascara Tea: deep red liquid filling a cup with a handle.'
-summary_one_liner: Brewed from dried coffee cherry husks — fruity, hibiscus-like, and lightly caffeinated. Not quite coffee, not quite tea.
-seo_description: Learn what cascara tea is, how it's made from coffee cherry husks, and what it tastes like at a café.
-try_next: [yerba-mate, cold-brew]
+ratio_alt: "Diagram of cascara tea showing a vibrant ruby-red color, though the shade can range from honey-amber to deep red depending on steep time."
+summary_one_liner: "A tea-like drink made from the dried fruit of the coffee plant, offering a light, naturally sweet flavor."
+seo_title: "What Is Cascara Tea? The Sustainable Coffee-Fruit Drink Explained"
+seo_description: "Learn what cascara tea is, how it differs from coffee, what it tastes like, and how to order it confidently at a café."
+try_next: [cold-brew, yerba-mate]
+ratio_caption: "Cascara Tea proportions: cascara tea"
 ---
 
 ## What It Tastes Like
 
-Cascara is one of the most unusual drinks you'll find at a specialty café. It's made from the dried husks of coffee cherries — the fruit that surrounds the coffee bean — which are typically discarded during coffee processing. Brewed as a tea, they produce something unexpected: a drink that tastes nothing like coffee.
+Cascara *(kas-KAHR-rah)* tea is a light drink with a gentle fruit-like flavor made from the outer fruit of the coffee plant rather than the roasted coffee bean itself. The flavor is naturally sweet with a clean, refreshing finish.
 
-**Cascara tea is brewed from dried coffee cherry husks, producing a reddish, fruity drink with flavors of hibiscus, rose hip, tamarind, and dried cherry. It's lightly caffeinated — more than herbal tea, less than coffee — and unlike anything else on a café menu.**
+Despite coming from the coffee plant, cascara does not taste like coffee. And although the fruit is often called a **coffee cherry** *(the fruit surrounding the coffee bean)*, it doesn’t taste like sweet cherries. Instead, it tastes more like a mild herbal tea with soft dried-fruit notes. Many people notice flavors similar to dried fruit such as raisins or dates, with a gentle tang similar to some fruit teas.
 
-The name comes from the Spanish word for "husk" or "shell." In Yemen and Ethiopia, where coffee originated, cascara has been drunk for centuries. It only recently began appearing in Western specialty cafés as the coffee industry looked for ways to reduce waste from coffee processing.
+The color of cascara can vary depending on how it’s brewed. Some cups appear warm amber, while others lean toward a clear ruby red. Longer steeping usually produces a deeper red color, while shorter brewing keeps the drink lighter and golden.
+
+**Cascara sits between tea and coffee — brewed like tea but coming from the coffee plant.**
 
 ### 💡 Behind the Cup
 
-When coffee is processed, the fruit surrounding the bean (the coffee cherry) is usually removed and discarded. Cascara uses those husks — drying them and brewing them like a tea. Because the husks come from the coffee plant, cascara does contain some caffeine, but far less than brewed coffee. The flavor compounds in the fruit are entirely different from those in the bean, which is why cascara tastes fruity and floral rather than like coffee.
+Coffee grows inside a small fruit known as a coffee cherry. During coffee processing, the fruit is usually removed so the inner seed can be roasted into coffee.
+
+*Cascara*, meaning “husk” or “peel” in Spanish, refers to the dried skins of that fruit. Brewing these dried skins creates a tea-like drink that has been enjoyed for generations in coffee-growing regions such as Yemen and Ethiopia.
+
+Because cascara uses a part of the coffee plant that is often discarded, it is sometimes described as an **upcycled** coffee product — making use of the whole fruit rather than only the bean.
+
+Some specialty cafés also use cascara as the base for sparkling drinks or cascara sodas, highlighting its naturally bright, fruit-like character.
+
+Cascara contains caffeine, usually less than coffee but more than most herbal teas.
 
 ## How to Order
 
-**Simple version:**
-"Do you carry cascara? I'd love to try it."
+**Simple version:**  
+"Can I get a cascara tea?"
 
-Cascara is still relatively rare — you'll find it primarily at specialty or third-wave coffee shops with a focus on unique offerings. It's worth asking even if it's not on the menu.
+Some cafés may list it simply as “cascara,” while others describe it as a coffee-fruit tea.
 
 **With customization:**
-- "Cascara over ice with a splash of sparkling water" — a popular preparation
-- "Hot cascara, unsweetened"
-- "Cascara latte" — some cafés add steamed milk for a creamier version
+- "Iced cascara, please"
+- "Cascara tea, no sweetener"
+- "Hot cascara with lemon"
+
+Availability varies, since not all cafés carry cascara.
 
 ## Customize It
 
-**Sweetness**
-Cascara has a natural fruity sweetness. A small amount of honey or simple syrup complements it well without masking the flavor. Try it unsweetened first.
+**Temperature**  
+Cascara works well both hot and iced. Iced versions often taste brighter and more refreshing.
 
-**Temperature**
-Iced cascara with a splash of sparkling water is a particularly refreshing preparation that highlights its fruity character. Hot cascara feels warming and tea-like.
+**Sweetness**  
+Many people drink cascara plain because it already has a gentle natural sweetness.
 
-**With milk**
-Some cafés make cascara lattes by adding steamed milk. This creates a creamier, softer drink that tones down the tartness and makes it more accessible.
+**Brewing Strength**  
+Longer steeping creates a deeper fruit flavor, while shorter steeping keeps the drink lighter.
 
-### ☕ Café Language
+## ☕ Café Language
 
-**Cascara**
-Spanish for "husk" or "shell." In the coffee world, refers to the dried outer fruit of the coffee cherry, brewed as a tea-like drink.
+**Cascara**  
+The dried skins, or husks, of the coffee fruit. Although it comes from the coffee plant, cascara is steeped like tea and tastes closer to dried fruit than roasted coffee.
 
-**Coffee cherry**
-The fruit of the coffee plant. Each cherry contains two coffee beans inside. The flesh and skin of the cherry are what become cascara.
+**Coffee Cherry**  
+The small fruit that grows on coffee trees. The coffee “bean” is actually the seed inside this fruit, while cascara is made from the dried outer skin.
 
-**Third-wave coffee**
-A movement in specialty coffee focused on quality, origin, and craft. Third-wave cafés are most likely to carry unusual offerings like cascara.
+**Steeping (or Infusing)**  
+Letting ingredients sit in hot or cold water to slowly release flavor, similar to preparing tea.
+
+**Upcycled**  
+A term used when a part of a food that might normally be discarded is turned into something usable. Cascara makes use of the coffee fruit that is often removed during coffee processing.
+
+**Tisane** *(tih-ZANN)*  
+A brewed drink made from fruit, herbs, or flowers rather than traditional tea leaves. Cascara is technically a fruit tisane.
 
 ## Common Confusion
 
-**"Is cascara a coffee or a tea?"**
-Neither — and both. It comes from the coffee plant but tastes nothing like coffee. It's brewed like a tea but isn't made from tea leaves. It's its own category entirely.
+**"Is cascara coffee or tea?"**  
+It comes from the coffee plant but is brewed like tea, so it sits between the two.
 
-**"Does cascara have caffeine?"**
-Yes, but relatively little. It has more caffeine than herbal teas but significantly less than brewed coffee or espresso — roughly similar to a weak green tea.
+**"Does cascara have caffeine?"**  
+Yes. It usually contains less caffeine than coffee but more than a typical herbal tea.
 
-**"Why doesn't cascara taste like coffee?"**
-Because the flavor of coffee comes from the roasted bean, not the fruit. The husk contains completely different flavor compounds — fruity, floral, and tart rather than roasted and bitter.
+**"Why don’t more cafés serve it?"**  
+Cascara depends on coffee harvesting and processing, so availability can vary by region and supplier.
+
+### 📌 Good to Know
+
+**How much caffeine is in cascara?**
+
+Cascara contains caffeine, but much less than coffee.
+
+An **8 oz (240 ml)** serving of cascara tea typically contains **about 20–35 mg of caffeine**. The exact amount can vary depending on the coffee variety, growing conditions, and how much cascara is used when brewing.
+
+For comparison:
+
+| Beverage (8 oz / 240 ml) | Typical Caffeine |
+|--------------------------|-----------------|
+| Coffee                   | ~95 mg |
+| Black tea                | ~30–60 mg |
+| Cascara                  | ~20–35 mg |
+| Herbal tea               | 0 mg |
+
+Because cascara is made from dried coffee fruit rather than a standardized ingredient, caffeine levels can vary slightly from cup to cup. Brewing a stronger infusion (using more cascara) will also increase the caffeine.
+
+This makes cascara a middle-ground drink for people who want some caffeine without the stronger effect of coffee.
 
 ## Try Next
 
-If you enjoy cascara's adventurous, unexpected character, **yerba mate** offers another unusual caffeinated drink from outside the traditional coffee and tea categories, while a **cold brew** gives you a very different experience of the coffee plant.
+If you’re curious about other coffee drinks with a lighter profile, try **[cold brew](/drinks/cold-brew)** for a smooth, low-acidity coffee, or explore **[yerba mate](/drinks/yerba-mate)** for another traditional brewed drink with natural caffeine.

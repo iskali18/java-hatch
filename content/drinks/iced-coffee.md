@@ -1,17 +1,12 @@
 ---
 title: Iced Coffee
 slug: iced-coffee
-level: seeker
-strength: mild
-texture: crisp
-served: iced
-base: Coffee
 hero_image: /images/drinks/iced-coffee.jpg
-ratio_image: /images/ratios/iced-coffee.svg
 ratio_alt: 'Diagram showing hot-brewed coffee poured over ice, illustrating dilution as the ice melts.'
 summary_one_liner: Regular brewed coffee served over ice—simple, refreshing, and familiar.
 seo_description: Learn what iced coffee is, how it differs from cold brew, and why brewing method changes the flavor.
 try_next: [cold-brew, latte]
+ratio_caption: "Iced Coffee proportions: coffee; ice throughout"
 ---
 
 ## What It Tastes Like

@@ -1,7 +1,11 @@
-import { getComparisonBySlug, getAllComparisons, getDrinkBySlug } from '@/lib/content'
+// app/compare/[slug]/page.tsx
+
+import { getComparisonBySlug, getAllComparisons, getDrinkBySlugOptional, getDrinkMetaBySlug } from '@/lib/content'
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
+import LevelBadge from '@/components/LevelBadge'
+import fs from 'fs'
+import path from 'path'
 
 export async function generateStaticParams() {
   const comparisons = getAllComparisons()
@@ -10,7 +14,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
-  const comparison = await getComparisonBySlug(slug) as any
+  const comparison = (await getComparisonBySlug(slug)) as any
   return {
     title: `${comparison.title} | JavaHatch`,
     description: comparison.seo_description,
@@ -19,53 +23,66 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ComparisonPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const comparison = await getComparisonBySlug(slug) as any
-  const leftDrink = await getDrinkBySlug(comparison.left_drink_slug) as any
-  const rightDrink = await getDrinkBySlug(comparison.right_drink_slug) as any
+  const comparison = (await getComparisonBySlug(slug)) as any
 
-  const levelLabel: Record<string, string> = {
-    seeker: '🌱 Seeker',
-    navigator: '🧭 Navigator',
-    adventurer: '🚀 Adventurer',
+  const leftDrinkFromMd = (await getDrinkBySlugOptional(comparison.left_drink_slug)) as any | null
+  const rightDrinkFromMd = (await getDrinkBySlugOptional(comparison.right_drink_slug)) as any | null
+  const leftDrink  = leftDrinkFromMd  ?? getDrinkMetaBySlug(comparison.left_drink_slug)  as any | null
+  const rightDrink = rightDrinkFromMd ?? getDrinkMetaBySlug(comparison.right_drink_slug) as any | null
+
+  const formatTitleFromSlug = (s: string) =>
+    s
+      .split('-')
+      .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
+      .join(' ')
+
+  const leftTitle = leftDrink?.title ?? formatTitleFromSlug(comparison.left_drink_slug)
+  const rightTitle = rightDrink?.title ?? formatTitleFromSlug(comparison.right_drink_slug)
+
+  const publicRatioPath = (drinkSlug: string) => {
+    const abs = path.join(process.cwd(), 'public', 'images', 'ratios', `${drinkSlug}.svg`)
+    return fs.existsSync(abs) ? `/images/ratios/${drinkSlug}.svg` : null
   }
+
+  // Ratio SVG should render if an SVG exists, regardless of whether a drink page exists.
+  const leftRatio = leftDrink?.ratio_image ?? publicRatioPath(comparison.left_drink_slug)
+  const rightRatio = rightDrink?.ratio_image ?? publicRatioPath(comparison.right_drink_slug)
+
+  const cell = (v: any) => (v === undefined || v === null || v === '' ? '—' : v)
+
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-
       {/* H1 */}
-      <h1 className="text-4xl md:text-5xl font-bold text-espresso mb-4">
-        {comparison.title}
-      </h1>
+      <h1 className="text-4xl md:text-5xl font-bold text-espresso mb-4">{comparison.title}</h1>
       {comparison.intro && (
-        <p className="text-lg text-stone-600 mb-10 leading-relaxed">
-          {comparison.intro}
-        </p>
+        <p className="text-lg text-stone-600 mb-10 leading-relaxed">{comparison.intro}</p>
       )}
 
       {/* Side-by-side SVG diagrams */}
       <div className="flex items-end justify-center gap-8 mb-12">
         <div className="flex flex-col items-center gap-3">
-          <div className="w-24 h-36">
+          <div className="w-24 h-36">{leftRatio ? (
             <img
-              src={leftDrink.ratio_image}
-              alt={`${leftDrink.title} ratio diagram`}
+              src={leftRatio}
+              alt={`${leftTitle} ratio diagram`}
               className="w-full h-full object-contain"
             />
-          </div>
-          <span className="text-base font-bold text-espresso">{leftDrink.title}</span>
+          ) : null}</div>
+          <span className="text-base font-bold text-espresso">{leftTitle}</span>
         </div>
 
         <span className="text-2xl font-light text-stone-300 pb-8">vs</span>
 
         <div className="flex flex-col items-center gap-3">
-          <div className="w-24 h-36">
+          <div className="w-24 h-36">{rightRatio ? (
             <img
-              src={rightDrink.ratio_image}
-              alt={`${rightDrink.title} ratio diagram`}
+              src={rightRatio}
+              alt={`${rightTitle} ratio diagram`}
               className="w-full h-full object-contain"
             />
-          </div>
-          <span className="text-base font-bold text-espresso">{rightDrink.title}</span>
+          ) : null}</div>
+          <span className="text-base font-bold text-espresso">{rightTitle}</span>
         </div>
       </div>
 
@@ -75,23 +92,31 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
           <thead>
             <tr className="border-b-2 border-stone-200">
               <th className="text-left py-3 pr-4 text-sm font-semibold text-stone-400 uppercase tracking-wider w-1/3"></th>
-              <th className="text-left py-3 px-4 text-base font-bold text-espresso w-1/3">{leftDrink.title}</th>
-              <th className="text-left py-3 px-4 text-base font-bold text-espresso w-1/3">{rightDrink.title}</th>
+              <th className="text-left py-3 px-4 text-base font-bold text-espresso w-1/3">{leftTitle}</th>
+              <th className="text-left py-3 px-4 text-base font-bold text-espresso w-1/3">{rightTitle}</th>
             </tr>
           </thead>
           <tbody>
             {[
-              { label: 'Preparation', keyA: comparison.prep_a, keyB: comparison.prep_b },
-              { label: 'Flavor Profile', keyA: comparison.flavor_a, keyB: comparison.flavor_b },
-              { label: 'Strength', keyA: leftDrink.strength, keyB: rightDrink.strength },
-              { label: 'Texture', keyA: leftDrink.texture, keyB: rightDrink.texture },
-              { label: 'Best For', keyA: comparison.best_for_a, keyB: comparison.best_for_b },
-              { label: 'JavaHatch Level', keyA: levelLabel[leftDrink.level], keyB: levelLabel[rightDrink.level] },
+              { label: 'Preparation', a: comparison.prep_a, b: comparison.prep_b, cap: false },
+              { label: 'Flavor Profile', a: comparison.flavor_a, b: comparison.flavor_b, cap: false },
+              { label: 'Strength', a: leftDrink?.strength, b: rightDrink?.strength, cap: true },
+              { label: 'Texture', a: leftDrink?.texture, b: rightDrink?.texture, cap: true },
+              { label: 'Best For', a: comparison.best_for_a, b: comparison.best_for_b, cap: false },
+              {
+                label: 'JavaHatch Level',
+                a: leftDrink?.level ? <LevelBadge level={leftDrink.level as 'seeker' | 'navigator' | 'adventurer'} /> : null,
+                b: rightDrink?.level ? <LevelBadge level={rightDrink.level as 'seeker' | 'navigator' | 'adventurer'} /> : null,
+                cap: false,
+              },
             ].map((row, i) => (
-              <tr key={row.label} className={`border-b border-stone-100 ${i % 2 === 0 ? 'bg-stone-50/50' : 'bg-white'}`}>
+              <tr
+                key={row.label}
+                className={`border-b border-stone-100 ${i % 2 === 0 ? 'bg-stone-50/50' : 'bg-white'}`}
+              >
                 <td className="py-3 pr-4 text-sm font-semibold text-stone-500">{row.label}</td>
-                <td className="py-3 px-4 text-sm text-stone-700 capitalize">{row.keyA}</td>
-                <td className="py-3 px-4 text-sm text-stone-700 capitalize">{row.keyB}</td>
+                <td className={`py-3 px-4 text-base text-stone-700 ${row.cap ? 'capitalize' : ''}`}>{cell(row.a)}</td>
+                <td className={`py-3 px-4 text-base text-stone-700 ${row.cap ? 'capitalize' : ''}`}>{cell(row.b)}</td>
               </tr>
             ))}
           </tbody>
@@ -108,14 +133,14 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
 
       {/* Main content from markdown */}
       <article
-        className="prose prose-stone prose-lg max-w-none
+        className="prose prose-stone max-w-none
           prose-headings:text-espresso
-          prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-12 prose-h2:mb-4 prose-h2:border-b prose-h2:pb-3 prose-h2:border-stone-200
+          prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-12 prose-h2:mb-4
+          prose-h2:after:block prose-h2:after:w-16 prose-h2:after:h-[2px] prose-h2:after:bg-roasted-gold/40 prose-h2:after:mt-3
           prose-h3:text-xl prose-h3:font-semibold prose-h3:mt-8 prose-h3:mb-3
-          prose-p:text-stone-700 prose-p:leading-relaxed
+          prose-p:text-base prose-p:text-stone-700 prose-p:leading-relaxed
           prose-strong:text-stone-900
-          prose-ul:my-4 prose-li:text-stone-700
-          prose-a:text-roasted-gold prose-a:no-underline hover:prose-a:underline
+          prose-ul:my-4 prose-li:text-base prose-li:text-stone-700
           mb-12"
         dangerouslySetInnerHTML={{ __html: comparison.contentHtml }}
       />
@@ -125,10 +150,10 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
           {comparison.choose_a && (
             <div className="bg-white border border-stone-200 rounded-xl p-6">
-              <h3 className="font-bold text-espresso mb-3">Choose {leftDrink.title} if:</h3>
+              <h3 className="font-bold text-espresso mb-3">Choose {leftTitle} if:</h3>
               <ul className="space-y-2">
                 {comparison.choose_a.map((point: string, i: number) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-stone-600">
+                  <li key={i} className="flex items-start gap-2 text-base text-stone-600">
                     <span className="text-seeker mt-0.5">✓</span>
                     {point}
                   </li>
@@ -138,10 +163,10 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
           )}
           {comparison.choose_b && (
             <div className="bg-white border border-stone-200 rounded-xl p-6">
-              <h3 className="font-bold text-espresso mb-3">Choose {rightDrink.title} if:</h3>
+              <h3 className="font-bold text-espresso mb-3">Choose {rightTitle} if:</h3>
               <ul className="space-y-2">
                 {comparison.choose_b.map((point: string, i: number) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-stone-600">
+                  <li key={i} className="flex items-start gap-2 text-base text-stone-600">
                     <span className="text-seeker mt-0.5">✓</span>
                     {point}
                   </li>
@@ -155,27 +180,27 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       {/* Internal Navigation */}
       <div className="border-t border-stone-200 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex gap-4">
-          <Link
-            href={`/drinks/${leftDrink.slug}`}
-            className="text-sm font-semibold text-roasted-gold hover:text-espresso transition"
-          >
-            View {leftDrink.title} →
-          </Link>
-          <Link
-            href={`/drinks/${rightDrink.slug}`}
-            className="text-sm font-semibold text-roasted-gold hover:text-espresso transition"
-          >
-            View {rightDrink.title} →
-          </Link>
+          {leftDrink ? (
+            <Link
+              href={`/drinks/${comparison.left_drink_slug}`}
+              className="text-base font-semibold text-roasted-gold hover:text-espresso transition"
+            >
+              View {leftTitle} →
+            </Link>
+          ) : null}
+          {rightDrink ? (
+            <Link
+              href={`/drinks/${comparison.right_drink_slug}`}
+              className="text-base font-semibold text-roasted-gold hover:text-espresso transition"
+            >
+              View {rightTitle} →
+            </Link>
+          ) : null}
         </div>
-        <Link
-          href="/compare"
-          className="text-sm text-stone-500 hover:text-espresso transition"
-        >
+        <Link href="/compare" className="text-base text-stone-500 hover:text-espresso transition">
           ← Back to Compare Drinks
         </Link>
       </div>
-
     </div>
   )
 }

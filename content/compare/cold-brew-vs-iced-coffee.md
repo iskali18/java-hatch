@@ -1,49 +1,66 @@
 ---
 title: "Cold Brew vs Iced Coffee: What's the Difference?"
 slug: cold-brew-vs-iced-coffee
-seo_description: Cold brew and iced coffee both arrive cold, but they're made completely differently — and the difference matters for flavor and strength.
+seo_description: |
+  Understand the difference between cold brew and iced coffee flavor, caffeine levels, and acidity. Find out which cold coffee is best for a sensitive stomach.
 left_drink_slug: cold-brew
 right_drink_slug: iced-coffee
-intro: Cold brew and iced coffee both show up in a glass full of ice, so it's easy to assume they're the same thing. They're not — the way each is made produces a completely different flavor, and once you understand why, you'll always know which one to reach for.
-prep_a: Steeped in cold water for 12–24 hours. Never heated.
-prep_b: Brewed hot like regular coffee, then poured over ice or chilled.
-flavor_a: Smooth, low-acid, slightly sweet, chocolatey
-flavor_b: Bright, slightly acidic, closer to drip coffee flavor
-best_for_a: Sipping slowly, sensitive stomachs, people who dislike bitterness
-best_for_b: A quick cold coffee fix, people who like familiar coffee flavor cold
-key_difference: Cold brew is never exposed to heat — coffee steeps in cold water over many hours, which extracts fewer acids and creates a smoother, sweeter result. Iced coffee is brewed hot and then chilled, which preserves the brightness and acidity of regular coffee but delivers it cold.
+intro: |
+  While both drinks are served over ice, the methods used to create them result in very different experiences. The brewing temperature is what creates the biggest difference in flavor and texture.
+prep_a: Coarse coffee grounds steeped in cold water for 12–24 hours. Never heated.
+prep_b: Brewed hot using traditional methods, then chilled or poured over ice.
+flavor_a: Smooth and low-acid — often perceived as slightly sweeter than hot-brewed coffee
+flavor_b: Bright and crisp — similar to traditional brewed coffee
+best_for_a: People who prefer a smoother flavor or find hot coffee too acidic
+best_for_b: People who enjoy the brightness of traditional brewed coffee served cold
+key_difference: |
+  Cold brew is steeped in cold water for a long period, which produces a smoother, lower-acid coffee. Iced coffee is brewed hot and then cooled, preserving the brightness and acidity of a traditional cup.
 choose_a:
-  - You find regular coffee too acidic or harsh
-  - You enjoy a smooth, slightly sweet coffee without bitterness
-  - You want something to sip slowly over ice without it diluting quickly
-  - You prefer a stronger caffeine hit in a smaller volume
+  - "You prefer coffee that is less acidic or harsh"
+  - "You enjoy a smooth profile without bitterness"
+  - "You want a drink that maintains its strength as the ice melts"
+  - "You are looking for a higher caffeine concentration"
 choose_b:
-  - You want a cold coffee that tastes like your morning brew
-  - You're in a hurry — iced coffee is faster to prepare
-  - You enjoy the brightness and slight tang of regular coffee
-  - You want a lighter, less intense cold coffee option
+  - "You want the familiar taste of a traditional breakfast blend"
+  - "You enjoy the bright, crisp notes of hot-brewed coffee"
+  - "You prefer a lighter, more refreshing coffee texture"
+  - "You want an option that is typically more budget-friendly"
 ---
 
-## How They're Made
+## The Role of Temperature
 
-The single biggest difference between cold brew and iced coffee is temperature — and that changes everything.
+The primary difference between these two drinks is the temperature of the water used during extraction.
 
-**Cold brew** is never heated. Ground coffee steeps in cold or room-temperature water for anywhere from 12 to 24 hours. The result is a concentrated, very smooth coffee that's diluted with water or milk before serving. Because heat is never involved, fewer acids are extracted from the grounds — which is why cold brew tastes gentler than almost any other preparation.
+**Cold brew** never comes into contact with hot water. Instead, coarse coffee grounds steep in cold or room-temperature water for 12 to 24 hours. Because heat is absent, many of the compounds associated with bitterness and acidity extract more slowly. This creates a concentrated coffee base that is usually diluted with water or milk before it is served. This is also why cold brew tends to hold its flavor better as ice melts.
 
-**Iced coffee** starts the same way as your morning cup — coffee brewed hot through a drip machine or pour-over — and is then poured over ice or refrigerated to chill. The heat extracts coffee's full range of compounds, including acids, which gives iced coffee its characteristic brightness.
+**Iced coffee** is brewed hot, just like a standard cup of drip coffee. Once the extraction is complete, the coffee is either cooled in a refrigerator or poured directly over a large amount of ice. The use of hot water extracts more of the acids and aromatic compounds in the coffee, giving the drink a bright and crisp character similar to traditional brewed coffee.
 
-## The Flavor Difference
+### Good to Know: The Nitro Variation
 
-This matters more than most people expect.
+When browsing a menu, you may see **Nitro Cold Brew** listed near these options. This is standard cold brew that has been infused with **nitrogen gas** through a pressurized tap.
 
-Cold brew tastes smooth, round, and slightly sweet without adding any sugar. Some people describe it as chocolatey or having a hint of caramel. It has very little bitterness and almost no sharpness.
+The nitrogen does not significantly change the flavor of the coffee, but it creates a thicker, creamy texture and a cascading visual effect similar to a stout beer. Nitro cold brew is usually served **without ice** so the smooth, velvety texture remains intact.
 
-Iced coffee tastes like coffee — bright, slightly acidic, familiar. If you enjoy drip coffee, iced coffee will feel like a natural extension of that. If you find regular coffee too sharp or hard on your stomach, cold brew is usually a gentler option.
+## Flavor Profiles
 
-## Caffeine
+**Cold Brew** is commonly described as smooth and mellow. Because the coffee is brewed without heat, the flavor often feels rounder and less sharp than hot coffee.
 
-Cold brew is typically stronger in caffeine because it's brewed as a concentrate. A standard café cold brew will usually contain more caffeine than an iced coffee of the same size — though this varies by café.
+**Iced Coffee** retains the aromatic and acidic qualities of the bean. It tastes similar to a traditional cup of coffee that has been chilled, which makes it a familiar option for many drinkers.
 
-## What to Order
+## Caffeine Content
 
-At most cafés, both will be on the menu. If you've never tried cold brew, it's worth ordering a small one alongside a regular iced coffee to taste the difference directly. Most people have a clear preference once they try both side-by-side.
+Both drinks provide a moderate caffeine lift, though the amounts vary based on how the café prepares them.
+
+- **Cold Brew** is often higher in caffeine because the long steeping process and higher coffee-to-water ratio create a concentrated base.
+- **Iced Coffee** usually contains a similar amount of caffeine as a standard hot coffee of the same size.
+
+## How to Order
+
+Both options are standard at most cafés.
+
+**The Standard:**  
+"Can I get a cold brew, please?"  
+"Can I get an iced coffee, please?"
+
+**Customizing:**  
+If cold brew tastes too strong, you can ask for extra water or milk to reduce the strength. If iced coffee tastes too light, some cafés offer the option of adding an espresso shot.

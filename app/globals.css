@@ -2,14 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  font-family: var(--font-lora), Georgia, serif;
-  font-size: 18px;
-  @apply bg-stone-50 text-stone-900;
-}
+@layer base {
+  html {
+    font-size: 18px; /* text-base = 18px site-wide */
+  }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-playfair), Georgia, serif;
+  body {
+    font-family: var(--font-lora), Georgia, serif;
+    /* font-size intentionally NOT set here — inherits from html */
+    line-height: 1.7; /* leading-relaxed equivalent */
+    @apply bg-stone-50 text-stone-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-playfair), Georgia, serif;
+  }
 }
 
 /* Custom scrollbar for coffee aesthetic */
@@ -30,16 +37,33 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #4A2E22; /* espresso */
 }
 
-  /* JavaHatch editorial link style */
-a.link-jh {
-  color: #4A2E22;
-  text-decoration: none;   /* ← remove underline by default */
-  transition: color 150ms ease, text-decoration-color 150ms ease;
+/* JavaHatch editorial link style */
+a.link-jh,
+.prose a {
+  color: #8B5E3C;
+  text-decoration: underline;
+  text-decoration-color: rgba(139, 94, 60, 0.35);
+  text-underline-offset: 3px;
 }
 
-a.link-jh:hover {
-  text-decoration-line: underline;
-  text-decoration-color: #C6A46A;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 2px;
+a.link-jh:hover,
+.prose a:hover {
+  text-decoration-color: #8B5E3C;
+}
+
+/* ─── Typography utilities ─────────────────────────────────────
+   Hierarchy is created through spacing and weight — not by
+   shrinking font size. text-sm is reserved for captions,
+   helper labels, nav items, and metadata only.
+   ─────────────────────────────────────────────────────────── */
+@layer components {
+  /* Captions, helper labels, metadata, nav items */
+  .text-secondary {
+    @apply text-sm text-stone-500;
+  }
+
+  /* Legal, microcopy only — use sparingly */
+  .text-micro {
+    @apply text-xs text-stone-400;
+  }
 }

@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import BottomCTA from '@/components/BottomCTA'
 
 export const metadata: Metadata = {
   title: 'How to Order & Customize Café Drinks: The Complete Guide | JavaHatch',
@@ -10,17 +11,6 @@ export const metadata: Metadata = {
 
 const spokes = [
   {
-    emoji: '🍯',
-    title: 'Sweetness',
-    levelTag: 'Great for Seekers',
-    levelColor: 'text-seeker',
-    description:
-      'From unsweetened to extra sweet — how to adjust coffee sweetness levels, understand pump counts, and order sugar-free alternatives with confidence.',
-    href: '/make-it-yours/sweetness',
-    status: 'live' as const,
-    cta: 'Learn how to adjust coffee sweetness levels',
-  },
-  {
     emoji: '🥛',
     title: 'Milk Options',
     levelTag: 'Essential for Navigators',
@@ -28,8 +18,27 @@ const spokes = [
     description:
       'Dairy vs. oat vs. almond vs. soy — how each choice changes the taste, texture, and foam of your drink. Includes dairy-free ordering guidance.',
     href: '/make-it-yours/milk',
-    status: 'live' as const,
     cta: 'Explore dairy and plant-based milk options',
+  },
+  {
+    emoji: '🍯',
+    title: 'Sweetness',
+    levelTag: 'Great for Seekers',
+    levelColor: 'text-seeker',
+    description:
+      'From unsweetened to extra sweet — how to adjust coffee sweetness levels, understand pump counts, and order sugar-free alternatives with confidence.',
+    href: '/make-it-yours/sweetness',
+    cta: 'Learn how to adjust coffee sweetness levels',
+  },
+  {
+    emoji: '🌿',
+    title: 'Flavor Add-Ons',
+    levelTag: 'Perfect for Adventurers',
+    levelColor: 'text-adventurer',
+    description:
+      'Vanilla, hazelnut, lavender, brown sugar — a guide to the most common café syrups and how to use them without overwhelming the drink.',
+    href: '/make-it-yours/flavor-add-ons',
+    cta: 'Explore flavor add-ons',
   },
   {
     emoji: '✨',
@@ -39,19 +48,7 @@ const spokes = [
     description:
       'Toppings, dusting, drizzles, and special requests — the small details that make a drink feel entirely like yours.',
     href: '/make-it-yours/finishing-touches',
-    status: 'coming-soon' as const,
-    cta: 'Coming Soon',
-  },
-  {
-    emoji: '🍮',
-    title: 'Flavored Syrups',
-    levelTag: 'Perfect for Adventurers',
-    levelColor: 'text-adventurer',
-    description:
-      'Vanilla, hazelnut, lavender, brown sugar — a guide to the most common café syrups and how to use them without overwhelming the drink.',
-    href: '/make-it-yours/flavored-syrups',
-    status: 'coming-soon' as const,
-    cta: 'Coming Soon',
+    cta: 'Explore finishing touches',
   },
 ]
 
@@ -59,29 +56,42 @@ const steps = [
   {
     number: '1',
     title: 'Hot or Iced',
-    description: 'Decide your temperature first. "Iced" means cold brew or chilled over ice. "Hot" is the default at most cafés — you can skip saying it, but it helps to be explicit.',
+    description:
+      'Decide your temperature first. "Iced" means cold brew or chilled over ice. "Hot" is the default at most cafés — you can skip saying it, but it helps to be explicit.',
   },
   {
     number: '2',
     title: 'Size',
-    description: "Small, medium, or large — or the café's own names like tall, grande, or venti. When in doubt, \"medium\" works everywhere.",
+    description:
+      'Small, medium, or large — or the café\'s own names like tall, grande, or venti. When in doubt, "medium" works everywhere.',
   },
   {
     number: '3',
     title: 'Drink Name',
-    description: 'Name what you want — "latte", "matcha latte", "chai latte", "cappuccino". This is the core of the order. Everything before and after supports it.',
+    description:
+      'Name what you want — "latte", "matcha latte", "chai latte", "cappuccino". This is the core of the order. Everything before and after supports it.',
   },
   {
     number: '4',
     title: 'Customization',
-    description: "Milk type, sweetness level, syrups, toppings, or extra shots. Add only what you want changed — you don't need to specify everything.",
+    description:
+      "Milk type, sweetness level, syrups, toppings, or extra shots. Add only what you want changed — you don't need to specify everything.",
   },
 ]
 
+function SectionHeader({ title, subtitle }: { title: string; subtitle?: string }) {
+  return (
+    <div className="mb-8">
+      <h2 className="text-2xl md:text-3xl font-bold text-espresso">{title}</h2>
+      <div className="w-14 h-0.5 bg-roasted-gold/50 mt-3 mb-3" />
+      {subtitle ? <p className="text-stone-600">{subtitle}</p> : null}
+    </div>
+  )
+}
+
 export default function MakeItYoursPage() {
   return (
-    <div>
-
+    <div id="top">
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
         <Image
@@ -104,39 +114,32 @@ export default function MakeItYoursPage() {
         </div>
       </section>
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-
-        {/* Intro */}
-        <div className="max-w-2xl mx-auto text-center mb-12">
-          <p className="text-lg text-stone-700 leading-relaxed">
+      {/* Intro + editorial content: max-w-4xl */}
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        {/* Intro — centered per style guide */}
+        <div className="max-w-4xl mx-auto text-center mb-12">
+          <h2 className="text-2xl md:text-3xl font-bold text-espresso mb-4">
+            Customize Your Drink with Confidence
+          </h2>
+          <p className="text-lg text-stone-600 leading-relaxed">
             Café drinks aren't fixed recipes — they're starting points. Knowing how to adjust sweetness, milk, and
             finishing details turns ordering from guesswork into something you actually enjoy every time.
           </p>
         </div>
+      </div>
 
-        {/* Spoke cards */}
+      {/* Spoke cards: standard section (wider) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-16">
-          <h2 className="text-2xl font-bold text-espresso mb-1">
-            Key Ways to Customize Your Drink
-          </h2>
-          <div className="w-12 h-0.5 bg-roasted-gold mb-3" />
-          <p className="text-stone-600 mb-8">
-            Each guide below focuses on one dimension of customization — start with whichever feels most relevant to you.
-          </p>
+          <SectionHeader
+            title="Key Ways to Customize Your Drink"
+            subtitle="Each guide focuses on one dimension of customization — start with whichever feels most relevant to you."
+          />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            {spokes.map((spoke) => {
-              const isLive = spoke.status === 'live'
-              const cardContent = (
-                <div
-                  className={`
-                    h-full bg-white border rounded-xl p-8 flex flex-col transition
-                    ${isLive
-                      ? 'border-stone-200 hover:border-roasted-gold hover:shadow-lg cursor-pointer'
-                      : 'border-stone-200 opacity-60 cursor-default'
-                    }
-                  `}
-                >
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {spokes.map((spoke) => (
+              <Link key={spoke.title} href={spoke.href} className="group h-full">
+                <div className="h-full bg-white border border-stone-200 rounded-xl p-7 flex flex-col transition hover:border-roasted-gold hover:shadow-lg">
                   <div className="flex items-start justify-between mb-4">
                     <span className="text-4xl">{spoke.emoji}</span>
                     <span className={`text-xs font-semibold uppercase tracking-wider ${spoke.levelColor}`}>
@@ -147,40 +150,23 @@ export default function MakeItYoursPage() {
                   <p className="text-stone-600 leading-relaxed flex-1 mb-6">
                     {spoke.description}
                   </p>
-                  <span
-                    className={`text-base font-semibold transition ${
-                      isLive
-                        ? 'text-roasted-gold group-hover:text-espresso'
-                        : 'text-stone-400'
-                    }`}
-                  >
-                    {isLive ? `${spoke.cta} →` : spoke.cta}
+                  <span className="text-base font-semibold text-roasted-gold group-hover:text-espresso transition">
+                    {spoke.cta} →
                   </span>
                 </div>
-              )
-
-              return isLive ? (
-                <Link key={spoke.title} href={spoke.href} className="group h-full">
-                  {cardContent}
-                </Link>
-              ) : (
-                <div key={spoke.title}>
-                  {cardContent}
-                </div>
-              )
-            })}
+              </Link>
+            ))}
           </div>
         </div>
+      </div>
 
-        {/* The Universal Coffee Ordering Formula */}
+      {/* Universal formula: back to max-w-4xl for readability */}
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-16">
-          <h2 className="text-2xl font-bold text-espresso mb-1">
-            The Universal Coffee Ordering Formula
-          </h2>
-          <div className="w-12 h-0.5 bg-roasted-gold mb-3" />
-          <p className="text-stone-600 mb-8">
-            There's a simple formula that works at any café, anywhere in the world.
-          </p>
+          <SectionHeader
+            title="The Universal Coffee Ordering Formula"
+            subtitle="There's a simple formula that works at any café, anywhere in the world."
+          />
 
           {/* Formula box */}
           <div className="bg-espresso rounded-xl px-8 py-7 mb-8 text-center">
@@ -198,8 +184,13 @@ export default function MakeItYoursPage() {
           </p>
           <div className="flex flex-col gap-3 mb-8">
             {steps.map((step) => (
-              <div key={step.number} className="bg-white border border-stone-200 rounded-xl px-6 py-5 flex gap-5 items-start">
-                <span className="text-roasted-gold font-bold text-lg shrink-0 w-5 mt-0.5">{step.number}.</span>
+              <div
+                key={step.number}
+                className="bg-white border border-stone-200 rounded-xl px-6 py-5 flex gap-5 items-start"
+              >
+                <span className="text-roasted-gold font-bold text-lg shrink-0 w-5 mt-0.5">
+                  {step.number}.
+                </span>
                 <div>
                   <p className="font-bold text-espresso mb-1">{step.title}</p>
                   <p className="text-stone-600 leading-relaxed">{step.description}</p>
@@ -213,55 +204,36 @@ export default function MakeItYoursPage() {
             <p className="text-xs font-semibold tracking-widest text-stone-400 uppercase mb-3">
               Example Order — Ready to Use
             </p>
-            <p className="font-bold text-espresso text-lg mb-1">"Iced medium oat milk latte, one pump vanilla."</p>
+            <p className="font-bold text-espresso text-lg mb-1">
+              "Iced medium oat milk latte, one pump vanilla."
+            </p>
             <p className="text-stone-500">
               Hot/Iced → size → drink name → customization. Four parts, one sentence.
             </p>
           </div>
         </div>
 
-        {/* Bottom dual CTA */}
-        <div>
-          <h2 className="text-2xl font-bold text-espresso text-center mb-8">
-            Where would you like to go next?
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-
-            <div className="bg-cream rounded-xl p-8 flex flex-col">
-              <div className="text-3xl mb-4">☕</div>
-              <h3 className="text-xl font-bold text-espresso mb-3">
-                Browse Drinks
-              </h3>
-              <p className="text-stone-700 leading-relaxed flex-1 mb-6">
-                Explore café drinks organized by experience level — from easy and approachable to bold and adventurous.
-              </p>
-              <Link
-                href="/cafe-journey"
-                className="inline-block bg-roasted-gold text-white px-6 py-3 rounded-lg font-semibold hover:bg-espresso transition text-center"
-              >
-                View All Drinks →
-              </Link>
-            </div>
-
-            <div className="bg-white border border-stone-200 rounded-xl p-8 flex flex-col">
-              <div className="text-3xl mb-4">🌍</div>
-              <h3 className="text-xl font-bold text-espresso mb-3">
-                Curious to Try Something New?
-              </h3>
-              <p className="text-stone-700 leading-relaxed flex-1 mb-6">
-                Explore emerging café drinks from around the world — and what makes them unique.
-              </p>
-              <Link
-                href="/discovery"
-                className="inline-block bg-white border-2 border-roasted-gold text-roasted-gold px-6 py-3 rounded-lg font-semibold hover:bg-roasted-gold hover:text-white transition text-center"
-              >
-                Visit Discovery →
-              </Link>
-            </div>
-
-          </div>
-        </div>
-
+        {/* Bottom CTA */}
+        <BottomCTA
+          subtext="Continue building your café confidence."
+          topAnchor="#top"
+          cards={[
+            {
+              href: '/cafe-journey',
+              icon: '☕',
+              title: 'Browse Drinks',
+              description:
+                'Explore café drinks organized by experience level — from easy and approachable to bold and adventurous.',
+            },
+            {
+              href: '/discovery',
+              icon: '🌍',
+              title: 'Discover Something New',
+              description:
+                'Explore emerging café drinks from around the world — and what makes them unique.',
+            },
+          ]}
+        />
       </div>
     </div>
   )

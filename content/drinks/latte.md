@@ -2,17 +2,12 @@
 title: Latte
 seo_title: "What Is a Latte? Understanding the Café Classic"
 slug: latte
-level: seeker
-strength: mild
-texture: creamy
-served: hot or iced
-base: Coffee
 hero_image: /images/drinks/latte.jpg
-ratio_image: /images/ratios/latte.svg
 summary_one_liner: Espresso with lots of steamed milk and a light foam top—smooth, creamy, and approachable.
 seo_description: Discover what a latte tastes like, how it compares to other espresso drinks, and what to expect when ordering one at a café.
 try_next: [cappuccino, flat-white]
 
+ratio_caption: "Latte proportions (top to bottom: milk foam, milk, espresso)"
 ---
 
 ## What It Tastes Like
@@ -75,3 +70,13 @@ Cappuccinos use less milk and more foam, which makes the coffee flavor feel stro
 ## Try Next
 
 If you enjoy the smooth, creamy balance of a latte, a **cappuccino** offers a stronger coffee presence, while a **flat white** feels more espresso-forward while staying velvety and balanced.
+
+## Popular Latte Variations
+
+Many café drinks are variations of the classic latte. These versions keep the same espresso-and-milk structure while adding flavor, milk alternatives, or temperature changes.
+
+- [Vanilla Latte](/drinks/vanilla-latte)
+- [Oat Latte](/drinks/oat-latte)
+- [Iced Latte](/drinks/iced-latte)
+- [Iced Oat Latte](/drinks/iced-oat-latte)
+- [Pistachio Latte](/drinks/pistachio-latte)

@@ -1,21 +1,24 @@
 <svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- Cappuccino: equal parts foam, milk, espresso -->
-  
-  <!-- Foam (top third - light and airy) -->
-  <rect x="15" y="10" width="70" height="63" fill="#FEFDFB"/>
-  
+  <!-- Cappuccino: thick foam / steamed milk / espresso, 6oz ceramic cup -->
+
+  <!-- Thick Foam (~33%) -->
+  <rect x="15" y="105" width="70" height="31" fill="#FEFDFB"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="73" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Steamed Milk (middle third) -->
-  <rect x="15" y="75" width="70" height="62" fill="#F5E6D3"/>
-  
+  <rect x="15" y="136" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Steamed Milk (~33%) -->
+  <rect x="15" y="138" width="70" height="31" fill="#F5E6D3"/>
+
   <!-- JavaHatch Line -->
-  <rect x="15" y="137" width="70" height="2" fill="#C6A46A"/>
-  
-  <!-- Espresso (bottom third) -->
-  <rect x="15" y="139" width="70" height="61" fill="#5D4037"/>
-  
-  <!-- Cup outline -->
-  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+  <rect x="15" y="169" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Espresso (~33%) -->
+  <rect x="15" y="171" width="70" height="29" fill="#5D4037"/>
+
+  <!-- Ceramic cup outline -->
+  <path d="M 15 105 L 15 200 L 85 200 L 85 105 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+
+  <!-- Handle -->
+  <path d="M 85 130 Q 98 152 85 174" fill="none" stroke="#3D2817" stroke-width="2"/>
 </svg>

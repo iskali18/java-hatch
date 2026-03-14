@@ -1,0 +1,21 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Steamer: steamed milk with flavored syrup -->
+
+  <!-- Foam (thin top layer) -->
+  <rect x="15" y="10" width="70" height="18" fill="#FBF7F0"/>
+
+  <!-- JavaHatch Line -->
+  <rect x="15" y="28" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Steamed Milk -->
+  <rect x="15" y="30" width="70" height="144" fill="#F5E6D3"/>
+
+  <!-- JavaHatch Line -->
+  <rect x="15" y="174" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Flavored Syrup -->
+  <rect x="15" y="176" width="70" height="24" fill="#C6A46A"/>
+
+  <!-- Cup outline -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+</svg>

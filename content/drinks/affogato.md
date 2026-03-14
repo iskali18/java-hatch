@@ -1,96 +1,102 @@
 ---
 title: Affogato
 slug: affogato
-level: adventurer
-strength: strong
-texture: creamy
-served: hot espresso over cold ice cream
-base: Coffee
 hero_image: /images/drinks/affogato.jpg
-ratio_image: /images/ratios/affogato.svg
-summary_one_liner: Hot espresso poured over vanilla ice cream—part dessert, part coffee, entirely delicious.
-seo_description: Learn what an affogato is, how to order it, and why it's the perfect coffee dessert.
+ratio_alt: "Diagram showing a scoop of vanilla ice cream in a glass with hot espresso poured over the top, creating a melting coffee-and-cream mixture."
+summary_one_liner: "Hot espresso poured over vanilla ice cream — a simple Italian dessert that blends coffee and ice cream in one cup."
+seo_title: "What Is an Affogato? The Classic Italian Coffee Dessert Explained"
+seo_description: "Learn what an affogato is, how it’s served, and what to expect when ordering this espresso-and-ice-cream dessert."
 try_next: [espresso, cortado]
+ratio_caption: "Affogato proportions (top to bottom: espresso, ice cream)"
 ---
 
 ## What It Tastes Like
 
-An affogato is rich, intense, and decadent—hot espresso poured over cold vanilla ice cream (or gelato). The espresso melts the ice cream, creating a creamy, sweet-bitter combination that's part beverage, part dessert.
+An affogato starts with a scoop of vanilla ice cream or gelato (Italian-style ice cream) and a shot of hot espresso poured over it.
 
-You taste the sharp, bold espresso first, then the sweet, creamy vanilla as it melts. It's a study in contrasts: hot and cold, bitter and sweet, liquid and solid.
+At first, the espresso sits around the scoop, creating bites that taste like strong coffee alongside cold vanilla. As the ice cream softens, the two begin to mix together. The drink gradually turns into a creamy blend of espresso and melted ice cream.
+
+Because espresso is concentrated, the coffee flavor stays noticeable even as the ice cream melts. Early bites feel more like ice cream with espresso, while later spoonfuls resemble a lightly sweet coffee mixture.
+
+### 💡 Behind the Cup
+
+The drink works because of the contrast between **hot espresso and cold ice cream**.
+
+When the espresso is poured over the scoop, the heat immediately begins melting the surface. The melting ice cream blends with the espresso, creating a mixture that becomes smoother and more liquid as it melts.
+
+Many cafés serve the espresso on the side so you can pour it over the ice cream yourself.
 
 ## How to Order
 
-**Simple version:**
-"I'll have an affogato, please"
+**Simple version:**  
+"I'll have an affogato, please."
 
-**Note:** Affogatos are most common at:
-- Italian restaurants and cafés
-- Gelaterias
-- Specialty coffee shops
-- Dessert-focused establishments
+Affogatos are most often found at:
 
-Mainstream coffee chains typically don't serve them.
+- Italian restaurants and cafés  
+- Gelaterias  
+- Specialty coffee shops  
+- Dessert-focused cafés  
 
-**Traditional serving:**
-Served immediately after preparation so you can watch the espresso melt the ice cream. Eat it quickly before it becomes soup.
+Large coffee chains usually don’t offer them because the drink is meant to be served and eaten immediately.
+
+**Traditional serving:**  
+A scoop of vanilla ice cream or gelato topped with a shot of hot espresso. It’s usually served in a small bowl or glass and eaten with a spoon.
 
 ## Customize It
 
-**Ice cream base:**
-- **Vanilla gelato** = traditional Italian style
-- **Vanilla ice cream** = common American version
-- **Other flavors** = chocolate, hazelnut, coffee (less traditional but delicious)
+**Ice cream base**
 
-**Espresso:**
-- **Single shot** = standard
-- **Double shot (doppio)** = more intense, more bitter
-- **Ristretto** = sweeter, more concentrated espresso
+- **Vanilla gelato** = traditional Italian version  
+- **Vanilla ice cream** = common alternative  
+- **Other flavors** = chocolate, hazelnut, or coffee (less traditional)
 
-**Additions:**
-- **Liqueur** = add amaretto, Frangelico, or Kahlúa (adult version)
+**Espresso**
+
+- **Single shot** = standard  
+- **Double shot (doppio — a double espresso shot)** = stronger coffee presence
+
+**Additions**
+
+- **Liqueur** = a sweet flavored alcoholic spirit sometimes added to desserts, such as amaretto (almond), Frangelico (hazelnut), or Kahlúa (coffee)
 - **Chocolate shavings** = sprinkled on top
-- **Biscotti** = served on the side for dipping
+- **Whipped cream (con panna — Italian for “with cream”)** = occasionally added
+- **Biscotti** = sometimes served alongside
 
-**Temperature note:**
-The espresso must be hot, the ice cream must be cold. This contrast is essential to the drink.
+**Temperature**
+
+The drink depends on the contrast between **hot espresso and cold ice cream**.
+
+### ☕ Café Language
+
+**Affogato**  
+An Italian dessert made by pouring a shot of hot espresso over a scoop of vanilla ice cream or gelato.
+
+**Gelato**  
+Italian-style ice cream that is denser and contains less air than typical ice cream.
+
+**Con panna**  
+Italian for “with cream.” On café menus it usually means whipped cream added on top of a drink or dessert.
+
+### 📌 Good to Know
+
+**Is an Affogato Coffee or Dessert?**
+
+In Italy, affogato is usually treated as a dessert and appears on restaurant dessert menus.
+
+In cafés, it may be ordered as a small coffee treat rather than a full dessert. Because the ice cream melts quickly, it’s usually eaten right away rather than carried around like a typical coffee drink.
 
 ## Common Confusion
 
-**"Is this a drink or a dessert?"**
-Both! In Italy, it's considered a dessert that happens to involve coffee. You eat it with a spoon, sipping the melted coffee-cream mixture as you go.
+**"Do I eat it or drink it?"**  
+Most people start with a spoon, eating the ice cream with espresso. As the ice cream melts, the mixture becomes more liquid and can also be sipped.
 
-**"Do I eat it or drink it?"**
-Start with a spoon to eat the ice cream with espresso. As it melts, you can sip the coffee-cream mixture. There's no wrong way—just enjoy it quickly before it becomes too liquid.
+**"Can I get it iced?"**  
+Not really. The drink depends on hot espresso melting the ice cream. Without that contrast, it becomes a completely different dessert.
 
-**"Can I get it iced?"**
-That doesn't make sense—the whole point is the hot/cold contrast. If you want cold coffee with ice cream, that's more like a coffee milkshake.
-
-**"Is it very caffeinated?"**
-Same as a regular espresso shot (~75mg caffeine for a single, ~150mg for a double). The ice cream doesn't reduce the caffeine.
-
-## Etymology
-
-"Affogato" means "drowned" in Italian—the ice cream is "drowned" in espresso.
-
-## Regional Variations
-
-- **Classic Italian** = espresso + vanilla gelato, nothing else
-- **American versions** = may include whipped cream, chocolate sauce, cookies
-- **Affogato al caffè** = traditional name in Italy
-- **Con panna** = with whipped cream added
-
-## When to Order
-
-**Best times:**
-- After dinner as a light dessert
-- Hot afternoon when you want both coffee and ice cream
-- Special treat when you're at an Italian restaurant
-
-**Not ideal for:**
-- Morning coffee run (too indulgent, meant to be savored)
-- On-the-go (must be eaten immediately with a spoon)
+**"Is it very caffeinated?"**  
+The caffeine is about the same as a regular espresso shot — roughly **75 mg for a single shot** or **150 mg for a double**.
 
 ## Try Next
 
-If you like the espresso intensity, try **espresso** straight or a **cortado** for a less sweet coffee experience. If you love the dessert aspect, explore tiramisu or coffee-flavored desserts.
+If you enjoy the espresso flavor in an affogato, try **espresso** for the same concentrated coffee on its own, or a **cortado** if you’d like espresso balanced with a small amount of milk.

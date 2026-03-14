@@ -1,16 +1,11 @@
 ---
 title: London Fog
 slug: london-fog
-level: seeker
-strength: mild
-texture: creamy
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/london-fog.jpg
-ratio_image: /images/ratios/london-fog.svg
 summary_one_liner: Earl Grey tea with steamed milk and vanilla—soft, creamy, and gently citrus-floral.
 seo_description: Learn what a London Fog tastes like, what makes Earl Grey unique, and what to expect before ordering one at a café.
 try_next: [chai-latte, latte]
+ratio_caption: "London Fog proportions (top to bottom: milk foam, milk, Earl Grey tea)"
 ---
 
 ## What It Tastes Like

@@ -1,45 +1,58 @@
 ---
 title: "Latte vs Cappuccino: What's the Difference?"
 slug: latte-vs-cappuccino
-seo_description: Lattes and cappuccinos use the same ingredients — espresso and milk — but the ratio and texture make them completely different drinks.
+seo_description: |
+  Lattes and cappuccinos use the same ingredients—espresso and milk—but differ in ratio and texture. Learn which is creamier and which is foamier.
 left_drink_slug: latte
 right_drink_slug: cappuccino
-intro: If you've ever stared at a café menu wondering whether to order a latte or a cappuccino, you're not alone. They use exactly the same ingredients — espresso and milk — but the proportions and texture are different enough to change the experience entirely.
-prep_a: Espresso with a large pour of steamed milk and a thin layer of microfoam on top.
-prep_b: Equal thirds of espresso, steamed milk, and thick milk foam.
-flavor_a: Creamy, mild, milk-forward — coffee flavor is present but gentle
-flavor_b: Bold, balanced, foamy — coffee flavor comes through more clearly
-best_for_a: First-time café visitors, people who prefer a milder coffee taste, customization
-best_for_b: People who want more coffee flavor with a light, airy texture
-key_difference: A latte is mostly milk — the espresso is there, but the large volume of steamed milk softens it considerably. A cappuccino is equal parts espresso, steamed milk, and foam, which means the coffee flavor is much more present and the texture feels lighter and airier despite the similar ingredients.
+intro: |
+  Lattes and cappuccinos are the two most common espresso-based milk drinks. While they use the same two ingredients—espresso and milk—the way the milk is prepared and the amount used creates two different drinks. The choice mostly depends on whether you prefer a milky texture or a thicker foam layer.
+prep_a: A shot of espresso topped with a large volume of steamed milk and a thin layer of microfoam.
+prep_b: Equal parts espresso, steamed milk, and airy milk foam.
+flavor_a: Mild and creamy — milk softens the espresso flavor
+flavor_b: Balanced and espresso-forward — the foam creates a lighter texture
+best_for_a: People who prefer a mild coffee flavor or enjoy adding syrups
+best_for_b: People who enjoy a lighter, foamier texture and a more noticeable espresso flavor
+key_difference: |
+  A latte is defined by a high volume of steamed milk, making it creamy and mild. A cappuccino uses less milk and a significantly thicker layer of foam, which allows the espresso flavor to stand out more.
 choose_a:
-  - You prefer a creamy, smooth drink where the coffee isn't too strong
-  - You like to add syrups or flavors — the larger milk volume holds them well
-  - You want a bigger drink to sip over time
-  - You're new to espresso-based drinks
+  - "You prefer a large, creamy drink that stays warm longer"
+  - "You want a mild coffee flavor that isn't sharp"
+  - "You enjoy adding flavors like vanilla or caramel"
+  - "You prefer a smooth liquid texture over airy foam"
 choose_b:
-  - You want to taste the espresso more clearly
-  - You enjoy a lighter, foamier texture
-  - You prefer a smaller, more concentrated drink
-  - You've had lattes and want to try something with a bit more character
+  - "You want to taste the espresso more clearly"
+  - "You enjoy a light, frothy texture on top of your drink"
+  - "You prefer a smaller, more concentrated beverage"
+  - "You like the traditional aesthetic of a thick foam cap"
 ---
 
-## Same Ingredients, Different Experience
+## Proportions and Volume
 
-Both drinks are made with espresso and steamed milk. That's where the similarity ends.
+The primary difference between a latte and a cappuccino is the ratio of milk to coffee.
 
-A **latte** is typically one or two shots of espresso topped with a large amount of steamed milk — usually around 200–250ml total. The milk is smooth and velvety, with just a thin layer of microfoam on top. The result is creamy, gentle, and approachable. The coffee is present but the milk volume means it never feels sharp or intense.
+A **Latte** is built to be a milk-forward drink. It typically uses one or two shots of espresso combined with 8oz to 12oz of steamed milk. The milk is integrated throughout the drink, with only a thin layer of **microfoam** (very fine milk foam with tiny bubbles) on the surface. Because of the high milk volume, lattes are among the largest espresso-based drinks on the menu.
 
-A **cappuccino** follows a strict ratio: one-third espresso, one-third steamed milk, one-third foam. The total volume is smaller — usually around 150–180ml — and the large layer of dry, airy foam on top gives it a completely different texture. Because there's less milk diluting the espresso, the coffee flavor is considerably stronger.
+A **Cappuccino** is smaller, usually served in a 6oz cup. It follows a traditional "rule of thirds": one-third espresso, one-third steamed milk, and one-third airy foam. Because there is less total milk to dilute the espresso, the coffee flavor stands out more than in a latte, even though both might use the same amount of espresso.
 
-## Size
+## The Texture of the Foam
 
-This is something beginners often miss. A standard latte is noticeably larger than a cappuccino. If you order a cappuccino expecting a latte-sized drink, you'll be surprised by the small cup that arrives.
+Texture is the most distinctive feature of a cappuccino.
 
-## Foam
+In a **Latte**, the milk is steamed to be wet and liquid. It has a smooth, liquid texture that pours easily. This is why lattes are the most common choice for **latte art** designs.
 
-Latte foam is minimal — just a thin silky layer on top, sometimes used for latte art. Cappuccino foam is thick and airy. Some cappuccinos are "dry," meaning even more foam and less steamed milk. If a barista asks if you want a dry or wet cappuccino, dry means more foam, wet means closer to a latte.
+In a **Cappuccino**, the milk is stretched further during steaming to create dry foam. This foam is light and airy and sits on top of the drink. When you take a sip, you first encounter the foam layer before the liquid coffee and milk.
 
-## Which to Try First
+### Good to Know: "Wet" vs. "Dry"
 
-If you're new to espresso drinks, start with a latte. It's forgiving, customizable, and the large milk volume makes it gentle. Once you're comfortable, try a cappuccino to understand what espresso tastes like with less dilution.
+When ordering a cappuccino, you may hear people specify "wet" or "dry." This refers to the foam-to-milk ratio.
+
+A **Dry Cappuccino** has more foam and less liquid steamed milk, which makes the espresso flavor stand out more.
+
+A **Wet Cappuccino** has more steamed milk and less foam, bringing it closer to the texture of a small latte. If you are unsure, a standard cappuccino provides an equal balance of both.
+
+## Which to Order
+
+If you are looking for a creamy drink that you can sip slowly, the **Latte** is a common choice. Its high milk content makes it easy to customize with different milk types or sweeteners.
+
+If you prefer a drink where the espresso flavor stands out more while still having a frothy texture, the **Cappuccino** is a strong option.

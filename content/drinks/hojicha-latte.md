@@ -2,17 +2,12 @@
 title: Hojicha Latte
 seo_title: "What Is a Hojicha Latte? The Roasted Japanese Tea Drink Explained"
 slug: hojicha-latte
-level: navigator
-strength: mild
-texture: creamy
-served: hot or iced
-base: Tea
 hero_image: /images/drinks/hojicha-latte.jpg
-ratio_image: /images/ratios/hojicha-latte.svg
 ratio_alt: 'Diagram showing a Hojicha Latte: layers of roasted hojicha at the bottom, steamed milk in the middle, and light foam on top.'
 summary_one_liner: A roasted Japanese green tea latte with a warm, toasty flavor — lower in caffeine and surprisingly comforting.
 seo_description: Learn what a hojicha latte is, how it differs from a matcha latte, and how to order one at a café.
 try_next: [matcha-latte, london-fog]
+ratio_caption: "Hojicha Latte proportions (top to bottom: milk foam, milk, hojicha)"
 ---
 
 ## What It Tastes Like

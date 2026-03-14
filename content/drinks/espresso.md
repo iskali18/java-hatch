@@ -1,17 +1,12 @@
 ---
 title: Espresso
 slug: espresso
-level: navigator
-strength: strong
-texture: velvety
-served: hot
-base: Coffee
 hero_image: /images/drinks/espresso.jpg
-ratio_image: /images/ratios/espresso.svg
 ratio_alt: 'Diagram showing espresso extraction: pressurized hot water forced through finely ground coffee to produce a concentrated shot with crema.'
 summary_one_liner: Concentrated coffee shot—the foundation of all espresso drinks, served in a tiny cup.
 seo_description: Learn what espresso is, how it's made, how to pronounce common café terms, and how to order it with confidence.
 try_next: [americano, cortado]
+ratio_caption: "Espresso proportions (top to bottom: crema, espresso)"
 ---
 
 ## What It Tastes Like

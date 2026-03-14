@@ -1,17 +1,12 @@
 ---
 title: Macchiato
 slug: macchiato
-level: navigator
-strength: strong
-texture: foam-capped
-served: hot
-base: Coffee
 hero_image: /images/drinks/macchiato.jpg
-ratio_image: /images/ratios/macchiato.svg
 ratio_alt: 'Diagram showing a traditional macchiato: espresso marked with a small dollop of milk foam'
 summary_one_liner: Espresso "marked" with a small amount of milk—intense coffee flavor with just a touch of softness.
 seo_description: Learn what a traditional macchiato is, how it differs from lattes and caramel macchiatos, and how to order one confidently.
 try_next: [espresso, cortado]
+ratio_caption: "Macchiato proportions (top to bottom: milk foam, espresso)"
 ---
 
 ## What It Tastes Like
