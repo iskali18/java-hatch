@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 interface RatioGraphicProps {
   drink: string
   alt?: string
@@ -6,17 +8,21 @@ interface RatioGraphicProps {
 }
 
 export default function RatioGraphic({ drink, alt, size = 'md', className = '' }: RatioGraphicProps) {
-  const sizeClasses = {
-    sm: 'w-16 h-24',
-    md: 'w-32 h-48',
-    lg: 'w-48 h-64',
+  const sizeDims = {
+    sm: { cls: 'w-16 h-24', w: 64,  h: 96  },
+    md: { cls: 'w-32 h-48', w: 128, h: 192 },
+    lg: { cls: 'w-48 h-64', w: 192, h: 256 },
   }
-  
+
+  const { cls, w, h } = sizeDims[size]
+
   return (
-    <div className={`${sizeClasses[size]} ${className}`}>
-      <img 
+    <div className={`${cls} ${className}`}>
+      <Image
         src={`/images/ratios/${drink}.svg`}
         alt={alt || `${drink} ratio graphic`}
+        width={w}
+        height={h}
         className="w-full h-full object-contain"
       />
     </div>

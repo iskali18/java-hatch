@@ -5,7 +5,7 @@ import PageIntro from '@/components/PageIntro'
 import BottomCTA from '@/components/BottomCTA'
 
 export const metadata = {
-  title: 'Start Here: How to Order at a Café — JavaHatch',
+  title: 'Start Here: How to Order at a Café',
   description:
     'New to café drinks? Learn the difference between espresso and drip coffee, how to read a café menu, and simple ordering scripts you can use anywhere.',
 }
@@ -77,9 +77,9 @@ export default function StartHerePage() {
           { label: 'How to Order', href: '#ordering-scripts' },
           { label: 'Best Drinks to Start', href: '#what-to-order-first' },
           { label: 'How Menus Work', href: '#how-menus-work' },
-          { label: 'Ratio Diagrams', href: '#drink-diagrams' },
           { label: 'Espresso vs Coffee', href: '#espresso-vs-drip' },
           { label: 'Customize Your Drink', href: '#customize' },
+          { label: 'Ratio Diagrams', href: '#drink-diagrams' },
         ]}
       />
 

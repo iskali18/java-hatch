@@ -3,7 +3,7 @@ import { getDrinksByLevel } from '@/lib/content'
 import CafeJourneyClient from '@/components/CafeJourneyClient'
 
 export const metadata = {
-  title: 'Coffee Drink Guide: Explore Café Drinks by Experience Level — JavaHatch',
+  title: 'Coffee Drink Guide: Explore Café Drinks by Experience Level',
   description:
     'Explore café drinks by experience level. Start with familiar drinks, then branch out when you\u2019re ready.',
 }

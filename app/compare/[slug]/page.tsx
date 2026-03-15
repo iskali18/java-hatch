@@ -3,6 +3,7 @@
 import { getComparisonBySlug, getAllComparisons, getDrinkBySlugOptional, getDrinkMetaBySlug } from '@/lib/content'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import LevelBadge from '@/components/LevelBadge'
 import fs from 'fs'
 import path from 'path'
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const comparison = (await getComparisonBySlug(slug)) as any
   return {
-    title: `${comparison.title} | JavaHatch`,
+    title: `${comparison.title}`,
     description: comparison.seo_description,
   }
 }
@@ -63,9 +64,11 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       <div className="flex items-end justify-center gap-8 mb-12">
         <div className="flex flex-col items-center gap-3">
           <div className="w-24 h-36">{leftRatio ? (
-            <img
+            <Image
               src={leftRatio}
               alt={`${leftTitle} ratio diagram`}
+              width={96}
+              height={144}
               className="w-full h-full object-contain"
             />
           ) : null}</div>
@@ -76,9 +79,11 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
 
         <div className="flex flex-col items-center gap-3">
           <div className="w-24 h-36">{rightRatio ? (
-            <img
+            <Image
               src={rightRatio}
               alt={`${rightTitle} ratio diagram`}
+              width={96}
+              height={144}
               className="w-full h-full object-contain"
             />
           ) : null}</div>

@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 import LevelBadge from './LevelBadge'
 
 interface DrinkCardProps {
@@ -36,9 +37,11 @@ export default function DrinkCard({
             <LevelBadge level={level} size="sm" />
           </div>
           <div className="ml-4 flex-shrink-0 w-16 h-24">
-            <img 
-              src={ratio_image} 
+            <Image
+              src={ratio_image}
               alt={`${title} ratio`}
+              width={64}
+              height={96}
               className="w-full h-full object-contain"
             />
           </div>

@@ -276,7 +276,7 @@ export default function DiscoveryPage() {
                   className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
                 >
                   <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
-                    <img src={drink.ratio_image} alt={drink.title} className="h-28 w-auto" />
+                    <Image src={drink.ratio_image} alt={drink.title} width={112} height={112} className="h-28 w-auto object-contain" />
                   </div>
                   <div className="p-4">
                     <h4 className="text-base font-semibold tracking-tight text-espresso mb-1">{drink.title}</h4>
@@ -387,7 +387,7 @@ export default function DiscoveryPage() {
                   className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
                 >
                   <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
-                    <img src={drink.ratio_image} alt={drink.title} className="h-28 w-auto" />
+                    <Image src={drink.ratio_image} alt={drink.title} width={112} height={112} className="h-28 w-auto object-contain" />
                   </div>
                   <div className="p-4">
                     <div className="flex items-start justify-between gap-2 mb-1">

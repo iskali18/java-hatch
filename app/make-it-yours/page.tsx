@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 import BottomCTA from '@/components/BottomCTA'
 
 export const metadata: Metadata = {
-  title: 'How to Order & Customize Café Drinks: The Complete Guide | JavaHatch',
+  title: 'How to Order & Customize Café Drinks: The Complete Guide',
   description:
     'Learn how to customize any café drink — sweetness levels, dairy-free milk alternatives, syrups, and finishing touches. The complete guide to ordering with confidence.',
 }
@@ -129,14 +129,14 @@ export default function MakeItYoursPage() {
       </div>
 
       {/* Spoke cards: standard section (wider) */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-16">
           <SectionHeader
             title="Key Ways to Customize Your Drink"
             subtitle="Each guide focuses on one dimension of customization — start with whichever feels most relevant to you."
           />
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {spokes.map((spoke) => (
               <Link key={spoke.title} href={spoke.href} className="group h-full">
                 <div className="h-full bg-white border border-stone-200 rounded-xl p-7 flex flex-col transition hover:border-roasted-gold hover:shadow-lg">

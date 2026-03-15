@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | JavaHatch',
-  description: 'JavaHatch privacy policy. We use Google Analytics to understand site traffic. We do not collect personal information, run forms, or sell data.',
+  title: 'Privacy Policy',
+  description:
+    'JavaHatch privacy policy. We use Google Analytics to understand site traffic. We do not offer accounts, forms, or newsletters.',
 }
 
 export default function PrivacyPolicyPage() {
@@ -16,7 +17,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="text-lg text-stone-600 leading-relaxed">
-            Last updated: 2026
+            Last updated: March 2026
           </p>
         </div>
       </section>
@@ -26,19 +27,27 @@ export default function PrivacyPolicyPage() {
         <div className="space-y-8 text-stone-700 leading-relaxed text-base">
 
           <p>
-            JavaHatch is a free educational reference site. We take your privacy seriously and keep our data practices as minimal as possible.
+            JavaHatch is a free educational reference site. We keep data collection as limited as possible.
           </p>
 
           <h2 className="text-2xl font-bold text-espresso mt-12 mb-4">
-            What we collect
+            Information you provide directly
           </h2>
 
           <p>
-            JavaHatch does not collect personal information. We have no user accounts, no sign-up forms, no contact forms, and no newsletter subscriptions. We do not ask for your name, email address, or any other identifying information.
+            JavaHatch does not offer user accounts, sign-up forms, contact forms, or newsletter subscriptions. We do not ask visitors to submit their name, email address, or other personal details through the site.
+          </p>
+
+          <h2 className="text-2xl font-bold text-espresso mt-12 mb-4">
+            Information collected automatically
+          </h2>
+
+          <p>
+            We use <strong>Google Analytics</strong> to understand how visitors use the site, such as which pages are visited, how long visitors spend on them, and general traffic patterns.
           </p>
 
           <p>
-            We use <strong>Google Analytics</strong> to understand how visitors use the site — which pages are visited, how long people spend on them, and general traffic patterns. Google Analytics uses cookies and may collect anonymized data such as your approximate location, device type, and browser. This data is aggregated and not linked to any individual.
+            Google Analytics may collect technical and usage information automatically, such as approximate location, device type, browser, pages viewed, and interactions with the site. This information is used in aggregated reporting to help us understand site traffic and improve the site.
           </p>
 
           <h2 className="text-2xl font-bold text-espresso mt-12 mb-4">
@@ -46,7 +55,7 @@ export default function PrivacyPolicyPage() {
           </h2>
 
           <p>
-            The only cookies on JavaHatch are set by Google Analytics. These are used solely for traffic measurement. No advertising cookies, tracking pixels, or third-party marketing tools are present on this site.
+            JavaHatch currently uses Google Analytics cookies for traffic measurement. We do not currently use advertising cookies, marketing pixels, or third-party ad trackers.
           </p>
 
           <h2 className="text-2xl font-bold text-espresso mt-12 mb-4">
@@ -54,14 +63,14 @@ export default function PrivacyPolicyPage() {
           </h2>
 
           <p>
-            We use Google Analytics (operated by Google LLC). Google's privacy policy governs how they handle data collected through their Analytics service. You can learn more at{' '}
+            JavaHatch uses Google Analytics, a service provided by Google LLC. Google may process data collected through Analytics according to its own privacy practices. You can learn more in Google&apos;s{' '}
             <a
               href="https://policies.google.com/privacy"
               target="_blank"
               rel="noopener noreferrer"
               className="link-jh"
             >
-              policies.google.com/privacy
+              Privacy Policy
             </a>.
           </p>
 
@@ -82,7 +91,7 @@ export default function PrivacyPolicyPage() {
           </h2>
 
           <p>
-            We do not sell, rent, or share your data with any third parties beyond what is described above (Google Analytics aggregated traffic data). We have no advertising partnerships or data brokers.
+            JavaHatch does not sell or rent visitor data. We do not run advertising partnerships or use data brokers. Site usage data is processed only as described in this policy, including through Google Analytics.
           </p>
 
           <h2 className="text-2xl font-bold text-espresso mt-12 mb-4">
@@ -90,7 +99,7 @@ export default function PrivacyPolicyPage() {
           </h2>
 
           <p>
-            This page will be updated to reflect any change in data practices.
+            This policy may be updated from time to time to reflect changes in site features, analytics, or data practices. If JavaHatch adds features such as forms, accounts, newsletters, ads, or affiliate tools in the future, this policy will be updated accordingly.
           </p>
 
         </div>

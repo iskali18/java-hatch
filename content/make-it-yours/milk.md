@@ -25,11 +25,11 @@ Milk choice affects both the taste and texture of your drink. In café terms, mi
 
 **Key principle:** Less creamy doesn’t mean healthier — it simply means the coffee flavor stands out more. If you're new to espresso drinks, start with creamier milk.
 
-<div className="my-8 flex justify-center">
+<div class="my-8 flex justify-center">
   <img
     src="/images/milk-creaminess-chart.webp"
     alt="Visual guide comparing café milk options by creaminess and mouthfeel, from almond milk (lightest) to half and half (richest)"
-    className="w-full max-w-2xl rounded-xl"
+    class="w-full max-w-2xl rounded-xl"
   />
 </div>
 

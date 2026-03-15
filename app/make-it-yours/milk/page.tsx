@@ -6,7 +6,7 @@ import BottomCTA from '@/components/BottomCTA'
 import MilkCreaminessChart from '@/components/MilkCreaminessChart'
 
 export const metadata: Metadata = {
-  title: 'Coffee Milk Guide: Dairy vs. Plant-Based Alternatives | JavaHatch',
+  title: 'Coffee Milk Guide: Dairy vs. Plant-Based Alternatives',
   description:
     'Oat, almond, soy, or whole milk? Learn how each milk option changes the taste, texture, and foam of your café drink — and how to order dairy-free with confidence.',
 }

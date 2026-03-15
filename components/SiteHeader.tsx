@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { useState, useRef, useEffect } from 'react'
 
 export default function SiteHeader() {
@@ -56,10 +57,15 @@ export default function SiteHeader() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2 shrink-0" onClick={() => setMobileOpen(false)}>
-            <span className="text-2xl">☕</span>
+            <Image
+              src="/images/favicon/favicon.svg"
+              alt="JavaHatch logo"
+              width={36}
+              height={36}
+              className="w-9 h-9"
+            />
             <span className="text-xl font-bold text-espresso">JavaHatch</span>
           </Link>
-
           {/* Desktop nav */}
           <div className="hidden md:flex items-center space-x-8">
 
