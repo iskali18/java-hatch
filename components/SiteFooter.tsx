@@ -83,7 +83,7 @@ export default function SiteFooter() {
 
       {/* Copyright */}
       <div className="text-center text-sm text-stone-500 mt-12">
-        © {new Date().getFullYear()} JavaHatch. Coffee education for everyone.
+        © {new Date().getFullYear()} JavaHatch. Decode the café menu.
       </div>
 
     </footer>
