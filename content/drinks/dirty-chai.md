@@ -1,89 +1,83 @@
 ---
 title: Dirty Chai
 slug: dirty-chai
-hero_image: /images/drinks/dirty-chai.jpg
+hero_image: /images/drinks/dirty-chai-guide.jpg
 ratio_alt: 'Diagram showing a dirty chai build: spiced chai tea, steamed milk, and an added espresso shot'
-summary_one_liner: Chai latte with an espresso shot—spiced tea meets espresso for a balanced café crossover.
-seo_title: " "
-seo_description: Learn what a dirty chai is, how tea and espresso work together, caffeine levels, and how to confidently order one.
+summary_one_liner: A spiced tea latte with an added shot of espresso for a balanced café crossover.
+seo_title: "Dirty Chai Guide: What It Is, Caffeine, and How to Order"
+seo_description: Master the café menu with our Dirty Chai guide. Learn about the espresso-to-chai balance, caffeine levels, and how to customize with oat milk or half-sweet options.
 try_next: [chai-latte, latte]
 ratio_caption: "Dirty Chai proportions (top to bottom: milk foam, milk, chai, espresso)"
 ---
 
 ## What It Tastes Like
 
-A dirty chai combines spiced black tea with espresso and steamed milk. Warm spices like cinnamon, cardamom, and ginger lead the flavor, while espresso adds depth and a gentle roasted finish.
+A dirty chai is a spiced tea latte with an added shot of espresso. The flavor blends warm spices like cinnamon and ginger with the toasted, slightly bitter notes of coffee, creating a drink that is richer than a chai latte but smoother than straight espresso.
 
-The drink sits between tea and coffee rather than replacing either one. Chai provides familiarity and aroma, while espresso increases intensity and structure.
+Compared to a [chai latte](/drinks/chai-latte), the espresso adds depth and a subtle bitterness, while the spices remain at the center of the flavor.
 
-For many people, this is the drink where café menus start to feel flexible — not divided between “coffee” and “not coffee,” but connected by preparation and balance.
+*Note: Chai is "spiced," not spicy-hot. The warmth comes from aromatics like cinnamon, though some blends include black pepper for a slight bite.*
 
 ### 💡 Behind the Cup
 
-Chai delivers flavor through **spice infusion**, while espresso is created through **pressure extraction**. When combined, the espresso doesn’t overpower the tea — it reinforces body and adds bitterness that balances the chai’s natural sweetness.
+Most cafés prepare this drink using a chai concentrate—a blend of black tea, spices, and sugar—which is then combined with steamed milk. A shot of espresso is added last, increasing the body of the drink and balancing the sweetness of the tea.
 
-This contrast is why a dirty chai tastes more layered than either drink on its own.
+The spices lead, while the espresso adds depth and a subtle bitterness that balances the sweetness.
 
 ## How to Order
 
-**Simple version:**  
-"I'll have a dirty chai, please."
+**Simple version:** "I'll have a dirty chai, please."
 
 **With customization:**
 - "Can I get an iced dirty chai?"
 - "I'd like a dirty chai, half sweet."
 - "Dirty chai with oat milk and an extra shot, please."
 
-**Note:** “Dirty” simply means espresso added to chai.  
-If a café doesn’t recognize the term, order:  
-"Chai latte with a shot of espresso, please."
+**Note:** “Dirty” is simply café shorthand for adding espresso to chai. If a café does not recognize the term, you can order a **"Chai latte with a shot of espresso."**
 
 ## Customize It
 
 **Espresso shots**
-- **Single dirty** = 1 espresso shot (standard)
-- **Double dirty** = 2 shots (stronger coffee presence)
-- **Triple dirty** = 3 shots (very intense)
+- **Single dirty** = 1 espresso shot added to the chai (the standard balance)
+- **Double dirty** = 2 espresso shots (more pronounced coffee flavor)
+- **Triple dirty** = 3 espresso shots (espresso becomes dominant)
 
 **Sweetness**
-Most chai concentrates are already sweet, while espresso introduces bitterness. Adjusting sweetness helps balance both:
-- **Standard** = sweet chai as served
-- **Half sweet** = less chai concentrate
-- **Extra sweet** = more chai or added vanilla  
+Most chai is made from a sweetened concentrate. Because espresso has a naturally bitter edge, adjusting the sweetness can help balance the drink:
+- **Standard** = default sweetness from the chai concentrate
+- **Half sweet** = uses less chai concentrate, reducing both sweetness and spice intensity
+- **Extra sweet** = includes more chai or a splash of vanilla  
 See [sweetness options](/make-it-yours/sweetness).
 
 **Milk**
-Whole milk creates the creamiest texture. Oat milk works especially well because its natural sweetness softens both spice and espresso.  
+Whole milk creates a rich, velvety texture. Oat milk is a popular choice, as its toasted flavor complements both the spices and the espresso.  
 See [milk choices](/make-it-yours/milk).
 
 **Temperature**
-- **Hot** = aromatic and cozy
-- **Iced** = refreshing, with clearer separation between spice and espresso notes
+- **Hot** = the warmth softens the spices, creating a smooth, blended flavor  
+- **Iced** = served over ice, creating a sharper profile where the spice and espresso stand out more distinctly  
 
 ## Common Confusion
 
+**"Is 'chai tea' the correct term?"**  
+"Chai" is the Hindi word for tea. Saying "chai tea" literally translates to "tea tea." In most Western cafés, "chai" refers to **Masala Chai**, a spiced black tea with milk.
+
 **"Is this more coffee or more tea?"**  
-It remains primarily a chai latte (tea-based) with espresso added. The spices lead, while espresso adds richness and caffeine.
+It remains primarily tea-based. The spices lead, while the espresso adds richness and body.
 
 **"How much caffeine does it have?"**  
-More than chai alone, but similar to or slightly stronger than a latte:
-- **Dirty chai** ≈ 110–140mg caffeine  
-- **Chai latte** ≈ 40–70mg  
-- **Latte** ≈ 75–150mg (depending on shots)
-
-**"Can I make it dirtier?"**  
-Yes — ask for a **double dirty** or **triple dirty**. Each espresso shot adds roughly 75mg caffeine and a stronger roasted character.
-
-**"Is chai spicy?"**  
-Chai is *spiced*, not spicy-hot. The warmth comes from aromatic spices like cinnamon and ginger — not chili heat.
-
-**How do you pronounce chai?**  
-**Chai (CHYE — rhymes with “sky”)**
+A **250 ml (≈8.5 oz)** serving typically contains **110–135 mg of caffeine**, coming from both the tea and the espresso.
 
 ## Why It's Called "Dirty"
 
-Adding espresso darkens both the color and flavor of a chai latte — the shot visually and flavorfully “dirties” the drink. The playful name became standard café shorthand.
+The name comes from how the dark espresso swirls into the lighter, milky tea—giving the drink a “dirty” appearance.
+
+*Not sure if you want the espresso? See our [Chai Latte vs. Dirty Chai](/compare/chai-latte-vs-dirty-chai) guide.*
+
+## 📌 Good to Know
+
+Most café chai concentrates are pre-sweetened, so a dirty chai is naturally on the sweeter side. To adjust this, you can order it **"half-sweet,"** which reduces the amount of concentrate used. Pairing this with **oat milk** can also create a creamy texture that complements the espresso without the heaviness of dairy.
 
 ## Try Next
 
-If you enjoy the tea-coffee crossover, return to a **[chai latte](/drinks/chai-latte)** for a calmer version, or try a **[latte](/drinks/latte)** to experience espresso and milk without the spices. You may also encounter a **dirty matcha**, which applies the same idea to a matcha latte.
+If you enjoy the tea-coffee crossover, return to a **[chai latte](/drinks/chai-latte)** for a version without coffee, or try a **[latte](/drinks/latte)** to experience espresso and milk without the spices.

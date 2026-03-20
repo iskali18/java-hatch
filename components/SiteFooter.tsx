@@ -47,15 +47,13 @@ export default function SiteFooter() {
       <div className="text-center mb-12">
         <Link href="/">
           <Image
-            src="/images/javahatch-logo.svg"
-            alt="JavaHatch logo"
-            width={150}
-            height={150}
-            className="mx-auto mb-4"
+            src="/images/javahatch-logo-tagline.png"
+            alt="JavaHatch — café drink literacy"
+            width={280}
+            height={112}
+            className="mx-auto"
           />
         </Link>
-        <h3 className="text-xl font-semibold text-espresso">JavaHatch</h3>
-        <p className="text-stone-600 mt-2">Decode the Café Menu</p>
       </div>
 
       {/* Nav columns */}

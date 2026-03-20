@@ -12,19 +12,17 @@ ratio_caption: "Cortado proportions (top to bottom: milk, espresso)"
 
 ## What It Tastes Like
 
-A cortado *(kor-TAH-doh)* is a small espresso drink made with equal parts espresso and steamed milk.
+A cortado *(kor-TAH-doh)* is a small espresso drink made with equal parts espresso and steamed milk. You taste the espresso clearly, while the milk softens the edges and adds body.
 
-You taste the espresso clearly, while the milk softens sharp edges and adds a smooth texture. The result is a drink that feels balanced without becoming milky.
-
-It is stronger than a latte, smaller than a flat white, and less intense than straight espresso.
+The drink stays concentrated without becoming milky. It is stronger than a latte but less intense than straight espresso.
 
 ### 💡 Behind the Cup
 
-A cortado works because of its ratio. Equal amounts of espresso and milk keep the drink concentrated while reducing the sharpness of straight espresso.
+A cortado works because of its ratio. Equal parts espresso and milk keep the drink concentrated while softening the sharper edges of straight espresso.
 
-The milk is lightly textured, meaning it is steamed until smooth but not very foamy. Instead of forming a thick foam layer, the milk blends directly with the espresso.
+The milk is lightly textured, meaning it is steamed until smooth but not very foamy. Instead of forming a thick foam layer, it blends directly with the espresso.
 
-Because the drink stays small, the balance between coffee and milk remains clear from the first sip to the last.
+Because the drink is small, the balance between coffee and milk remains consistent from the first sip to the last.
 
 ## How to Order
 
@@ -46,14 +44,14 @@ Cortados are usually served hot in a small **4–5 oz glass or cup**.
 
 **Milk**  
 Whole milk is most common because it creates a smoother texture.  
-Alternative milks work, though thinner milks may change the texture slightly.  
+Alternative milks work, though thinner options may change the texture slightly.  
 See [milk options](/make-it-yours/milk).
 
 **Strength**  
-Want more intensity? Ask for an extra shot — cafés will usually keep the same balanced style.
+For more intensity, ask for an extra shot — cafés will usually keep the same balanced style.
 
 **Sweetness**  
-Not sweet by default. Sugar can be added, but many people enjoy cortados plain to taste the espresso clearly.  
+Not sweet by default. Sugar can be added, but many people prefer it plain to taste the espresso clearly.  
 See [sweetness guide](/make-it-yours/sweetness).
 
 ## Common Confusion
@@ -65,29 +63,24 @@ Both are strong milk drinks, but size and ratio differ:
 - **Flat white** ≈ 5–6 oz, more milk with a thin microfoam layer  
 
 A cortado tastes stronger because it contains less milk.  
-Compare with a [flat white](/drinks/flat-white).
+Compare a **[cortado vs flat white](/compare/cortado-vs-flat-white)** to see how they differ.
+
 
 **"What about a macchiato?"**  
-A macchiato is mostly espresso with just a small amount of foam.  
+A macchiato is mostly espresso with a small amount of foam.  
 A cortado mixes milk and espresso evenly for balance.  
 See how a cortado compares to a [macchiato](/drinks/macchiato).
 
-**"Why is it served in a glass?"**  
-Traditionally, the small glass highlights the drink’s size and balance. Larger cups would change the intended ratio.
-
 **"Can I get it iced?"**  
-Some cafés will make one, but cortados are traditionally served hot. If you want something similar cold, try a small iced latte.
+Some cafés will make one, but cortados are traditionally served hot. For something similar cold, try a small iced latte.
+
+**"How much caffeine does it have?"**  
+A 250 ml (≈8.5 oz) serving typically contains **~80–150 mg of caffeine**, depending on how many espresso shots are used.
 
 ## 📌 Good to Know
 
 **Is a cortado stronger than a latte?**  
-In terms of flavor, yes. Both drinks often use a double shot of espresso, but a cortado contains much less milk. This makes the coffee taste more direct.
-
-**How much caffeine is in a cortado?**  
-A typical cortado contains about **80–150 mg of caffeine**, depending on the espresso used. This is similar to a latte because both drinks usually contain the same amount of espresso.
-
-**Why might it come with sparkling water?**  
-Some cafés serve a small glass of sparkling water alongside espresso drinks. This helps cleanse the palate before tasting the coffee.
+In terms of flavor, yes. Both drinks often use a double shot of espresso, but a cortado contains less milk, so the coffee comes through more clearly.
 
 ## Regional Note
 
@@ -97,6 +90,4 @@ Some specialty cafés use the name **Gibraltar (jih-BRAWL-ter)**. The name refer
 
 ## Try Next
 
-If you enjoy this balance but want slightly more milk, try a **[flat white](/drinks/flat-white)**.
-
-If you want espresso intensity without milk, explore an **[americano](/drinks/americano)**.
+If you enjoy the balance of espresso and milk in a cortado, try a **[flat white](/drinks/flat-white)** for a slightly milkier version. If you want espresso without milk, try an **[americano](/drinks/americano)**.

@@ -1,79 +1,82 @@
 ---
 title: Latte
-seo_title: "What Is a Latte? Understanding the Café Classic"
+seo_title: "What Is a Latte? Ratio, Taste, and How to Order"
 slug: latte
 hero_image: /images/drinks/latte.jpg
-summary_one_liner: Espresso with lots of steamed milk and a light foam top—smooth, creamy, and approachable.
-seo_description: Discover what a latte tastes like, how it compares to other espresso drinks, and what to expect when ordering one at a café.
+summary_one_liner: Espresso with a large amount of steamed milk and a light foam layer—smooth texture with a less intense coffee flavor.
+seo_description: "What is a latte? Discover the mechanical difference between espresso and microfoam, the standard caffè latte ratio, and how it differs from a cappuccino." 
 try_next: [cappuccino, flat-white]
-
 ratio_caption: "Latte proportions (top to bottom: milk foam, milk, espresso)"
 ---
 
 ## What It Tastes Like
 
-In most cafés, many drinks are simply different balances of espresso and milk. The latte sits on the gentler, milk-forward end of that range, which is why it’s often one of the easiest and most familiar drinks to order.
+A latte is an espresso-based drink defined by its high volume of steamed milk, typically following a **1:3 to 1:5 ratio of espresso to milk**. The flavor is smooth and balanced, with the milk softening the intensity of the coffee.
 
-**A latte is an espresso-based drink made with a large amount of steamed milk and a thin layer of soft foam on top.**
+Compared to drinks like a [cappuccino](/drinks/cappuccino) or [flat white](/drinks/flat-white), a latte has a lighter, less concentrated coffee flavor because of the higher milk ratio.
 
-The result tastes smooth, creamy, and mild. The coffee flavor is present but softened by the milk, creating a drink that feels comforting rather than intense. Served hot, it feels warm and slow-sipping. Served iced, the same balance feels lighter and more refreshing.
-
-A thin layer of foam rests on top, adding texture without making the drink feel dry or airy.
+The result is a creamy, approachable drink where the espresso adds depth without overpowering the milk.
 
 ### 💡 Behind the Cup
 
-Many cafés prepare lattes using roughly three to five parts milk for every one part espresso. Because the milk makes up most of the drink, the coffee flavor spreads out and feels softer instead of sharp. This is why a latte tastes gentle and smooth even though it uses the same espresso found in stronger drinks like cappuccinos or flat whites.
+A typical latte uses 1–2 shots of **espresso** (*ess-PRESS-oh*) combined with steamed milk in a ratio of about 1:3 to 1:5.
 
-Once you know what to expect from a latte, it starts to feel like one of the easiest drinks on the menu.
+The milk is textured using a **steam wand** —an espresso machine nozzle that heats milk—to create **microfoam**, a fine, velvety texture that blends smoothly into the drink.
+
+Because the milk and espresso are fully integrated, a latte has a consistent texture from the first sip to the last.
 
 ## How to Order
 
 **Simple version:**  
-"Could I get a latte, please?"
+"I'll have a latte, please."
 
-Most cafés will then ask for a size and whether you’d like it hot or iced.
+Most cafés will ask for a size and whether you'd like it hot or iced.
 
 **With customization:**
 - "I'd like an iced latte with oat milk"
-- "Can I have a latte with one pump of vanilla?"
+- "Can I get a latte with one pump of vanilla?"
 - "I'll take a latte, half sweet"
-
-If you’re unsure about size, starting with a medium is usually a comfortable choice.
 
 ## Customize It
 
 **Sweetness**  
-Lattes are not sweet by default. Many cafés offer flavor syrups such as vanilla, caramel, or hazelnut if you prefer a sweeter drink. Learn more about [sweetness options](/make-it-yours/sweetness).
+Lattes are not sweet by default, but syrups like vanilla, caramel, or hazelnut can be added.  
+See [sweetness options](/make-it-yours/sweetness).
 
 **Milk**  
-Whole milk is commonly used because it creates a fuller, creamier texture, though oat, almond, soy, or skim milk are widely available. Lighter milks may allow the espresso flavor to come through a little more clearly. See [milk options](/make-it-yours/milk).
+Whole milk creates a fuller, creamier texture. Oat, almond, soy, and skim milk are widely available and can slightly change both texture and flavor.  
+See [milk options](/make-it-yours/milk).
 
 **Temperature**  
-Ordering it hot creates a cozy, slow-sipping drink, while iced versions feel cooler and more refreshing.
-
-### ☕ Café Language
-
-**Espresso**  
-A small, concentrated coffee used as the base for many café drinks. It’s often ordered as a single or double shot.
-
-**Microfoam**  
-Very fine milk foam that feels smooth and creamy rather than bubbly.
+- **Hot** = more blended, creamy texture  
+- **Iced** = lighter feel with more separation between milk and espresso  
 
 ## Common Confusion
 
 **"Is a latte just coffee with milk?"**  
-Not quite. A latte uses espresso rather than regular brewed coffee. Mixing espresso with steamed milk changes both the texture and flavor, making it smoother and less sharp than adding milk to drip coffee.
+No. A latte uses espresso, not brewed coffee. This creates a smoother texture and a more balanced flavor.
 
 **"What's the difference between a latte and a cappuccino?"**  
-Cappuccinos use less milk and more foam, which makes the coffee flavor feel stronger and the texture lighter. See the full [latte vs cappuccino comparison](/compare/latte-vs-cappuccino).
+A cappuccino uses less milk and more foam, making the coffee flavor more pronounced. See the full [latte vs cappuccino comparison](/compare/latte-vs-cappuccino).
+
+**"What's the difference between a latte and a macchiato?"**  
+A latte is mostly milk with espresso mixed in. A macchiato is mostly espresso with a small amount of milk added, resulting in a stronger coffee flavor.
+
+**"Does 'latte' mean coffee?"**  
+In Italian, *latte* means milk. "Caffè latte" means "coffee and milk." In most English-speaking cafés, it’s shortened to "latte"—but in Italy, ordering a "latte" will get you a glass of milk, not a coffee drink.
+
+**"How much caffeine does it have?"**  
+A **250 ml (≈8.5 oz)** serving typically contains **60–80 mg of caffeine**, depending on the number of espresso shots.
+
+## 📌 Good to Know
+
+A latte’s flavor depends heavily on its **milk-to-espresso ratio**. As the drink size increases, more milk is added, which can dilute the coffee flavor unless an extra shot of espresso is included. This is why larger lattes often taste milder unless adjusted.
 
 ## Try Next
 
-If you enjoy the smooth, creamy balance of a latte, a **cappuccino** offers a stronger coffee presence, while a **flat white** feels more espresso-forward while staying velvety and balanced.
+If you want a stronger coffee flavor with less milk, try a **[cappuccino](/drinks/cappuccino)**. For a more espresso-forward drink with a similar texture, try a **[flat white](/drinks/flat-white)**.
 
 ## Popular Latte Variations
-
-Many café drinks are variations of the classic latte. These versions keep the same espresso-and-milk structure while adding flavor, milk alternatives, or temperature changes.
 
 - [Vanilla Latte](/drinks/vanilla-latte)
 - [Oat Latte](/drinks/oat-latte)

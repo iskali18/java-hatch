@@ -3,17 +3,29 @@ title: Espresso
 slug: espresso
 hero_image: /images/drinks/espresso.jpg
 ratio_alt: 'Diagram showing espresso extraction: pressurized hot water forced through finely ground coffee to produce a concentrated shot with crema.'
-summary_one_liner: Concentrated coffee shot—the foundation of all espresso drinks, served in a tiny cup.
-seo_description: Learn what espresso is, how it's made, how to pronounce common café terms, and how to order it with confidence.
+summary_one_liner: Concentrated coffee shot—the foundation of many espresso drinks, served in a small cup.
+seo_description: Learn what espresso is, how it's made, how to order it, and how it compares to other coffee drinks.
 try_next: [americano, cortado]
 ratio_caption: "Espresso proportions (top to bottom: crema, espresso)"
 ---
 
 ## What It Tastes Like
 
-Espresso is intense, concentrated, and complex—thick, rich coffee with a layer of golden crema on top. It's bold but not necessarily bitter (good espresso is smooth with notes of chocolate, caramel, or fruit).
+Espresso is a concentrated coffee brewed by forcing hot water through finely ground coffee under pressure.
 
-You drink it in 2–3 sips from a tiny cup. The flavor is powerful, the caffeine arrives quickly, and the experience is short but memorable. It's coffee in its most concentrated form.
+The result is bold and full-bodied, with a thicker, almost syrup-like texture compared to drip coffee. The flavor can range from smooth and chocolatey to bright or slightly bitter, depending on the beans and preparation.
+
+A thin layer of **crema** (*KREH-mah*)—a golden-brown foam—rests on top, adding aroma and a soft, slightly textured finish.
+
+Because of its small volume, espresso is typically finished in just a few sips.
+
+### 💡 Behind the Cup
+
+Espresso is made using pressure rather than gravity. Water is pushed through tightly packed, finely ground coffee, extracting flavor quickly and creating a concentrated shot.
+
+This process pulls out oils and dissolved solids that give espresso its heavier texture and distinctive crema.
+
+Because the shot is small and concentrated, even slight changes in grind size, timing, or pressure can significantly affect the flavor.
 
 ## How to Order
 
@@ -21,57 +33,65 @@ You drink it in 2–3 sips from a tiny cup. The flavor is powerful, the caffeine
 "I'll have an espresso, please." (you get one shot)
 
 **With customization:**
-- "Double espresso" or **Doppio** (*DOH-pee-oh*) — 2 shots
-- "Triple espresso" — 3 shots, for the brave
+- "Double espresso" or **Doppio** (*DOH-pee-oh*)  
+- "Triple espresso"
 
 **Note:** Espresso is served in a **demitasse** (*DEH-mee-tass*) cup, usually 2–3 oz.  
 A single shot is about 1 oz, while a doppio is about 2 oz.
 
 **Traditional serving:**  
-In Italy, espresso often comes with a small glass of water to cleanse your palate before or after drinking.
+In Italy, espresso is often served with a small glass of water.
 
 ## Customize It
 
-**Minimal customization:**  
-Espresso is meant to showcase the coffee beans themselves, so heavy customization changes the purpose of the drink.
+Espresso is usually ordered as-is, since the goal is to taste the coffee itself.
 
-**Shots:**
-- **Single** = 1 shot (~1 oz)
-- **Doppio** = 2 shots (~2 oz) — most common
-- **Triple** = 3 shots (~3 oz)
+**Shots**
+- **Single** = 1 shot (~1 oz)  
+- **Doppio** = 2 shots (~2 oz) — most common  
+- **Triple** = 3 shots (~3 oz)  
 
-**Extraction styles:**
-- **Ristretto** (*ree-STRET-toh*) — shorter extraction, more concentrated and often sweeter
-- **Lungo** (*LOON-goh*) — longer extraction, slightly more diluted and sometimes more bitter
+**Extraction styles**
+- **Ristretto** (*ree-STRET-toh*) = shorter extraction, more concentrated  
+- **Lungo** (*LOON-goh*) = longer extraction, more diluted  
 
-**Additions:**
-- **Sugar** — traditional in Italy
-- **Macchiato** (*mah-kee-AH-toh*) — espresso “marked” with a small amount of foam
+**Additions**
+- **Sugar** = commonly added in some regions  
 
-**Temperature:**  
-Espresso is almost always served hot. If you want it cold, ask for **espresso over ice** or a shaken espresso drink.
+**Temperature**  
+Espresso is almost always served hot. For a cold version, it can be served over ice or used in shaken espresso drinks.
 
 ## Common Confusion
 
 **"Is espresso stronger than coffee?"**  
-Yes and no. Espresso contains more caffeine per ounce (~60–75 mg per shot), but you drink much less of it. A full cup of drip coffee often contains more total caffeine than a single espresso.
+- **Per ounce:** Yes — espresso has more caffeine per ounce  
+- **Per serving:** No — a full cup of drip coffee usually has more total caffeine  
+
+The stronger taste comes from concentration, not dramatically higher caffeine.
 
 **"Why is it so small?"**  
-Espresso is designed to highlight concentration and balance. The small size keeps flavors intense without becoming overwhelming.
+It’s brewed in a small volume to keep the flavor concentrated and balanced.
 
-**"What's the crema (*KREH-mah*)?"**  
-The golden-brown foam on top of espresso. It forms when pressurized brewing emulsifies (ee-MULL-sih-fize — meaning it blends tiny droplets of coffee oils into the liquid, creating a thicker, smoother texture) the coffee’s natural oils, which gives espresso its rich body and crema.
+**"What's the crema?"**  
+Crema is the golden-brown foam on top of espresso, formed when pressurized brewing extracts oils and gases from the coffee.
 
 **"Can I add milk?"**  
-You can — but then it becomes another drink:
-- **Macchiato** = espresso with foam
-- **Cortado (*kor-TAH-do*)** = espresso with equal milk
-- **Latte** = espresso with lots of milk
+You can—but then it becomes another drink:
+- **[Macchiato](/drinks/macchiato)** = espresso with foam  
+- **[Cortado](/drinks/cortado)** = espresso with equal milk  
+- **[Latte](/drinks/latte)** = espresso with more milk  
 
-## Regional Note
+**"How much caffeine does it have?"**  
+A **250 ml (≈8.5 oz)** serving typically contains **120–160 mg of caffeine**, depending on the number of shots.
 
-In Italy, espresso is simply called *caffè*. It's often consumed quickly while standing at the bar, usually after a meal. Ordering milk-heavy drinks later in the day is less common there, though perfectly normal elsewhere.
+## 📌 Good to Know
+
+Many people assume “espresso” refers to a specific type of coffee bean. In reality, it describes the brewing method. Any coffee can be used to make espresso, though cafés often choose blends designed to taste balanced under pressure.
+
+## 🌍 Regional Note
+
+In Italy, espresso is simply called *caffè*. It’s often enjoyed quickly while standing at the bar. Milk-based drinks later in the day are less common there, though they’re typical in many other places.
 
 ## Try Next
 
-If espresso feels too intense, try an **americano** for more volume or a **cortado** for a smoother, milk-balanced experience.
+If espresso feels too concentrated, try an **[americano](/drinks/americano)** for more volume or a **[cortado](/drinks/cortado)** for a smoother, milk-balanced experience.

@@ -12,9 +12,9 @@ ratio_caption: "Babyccino proportions (top to bottom: cocoa dusting, milk foam, 
 
 ## What It Tastes Like
 
-**A babyccino (*bay-bee-CHEE-no*) is a small cup of warm milk foam served for children, with no coffee, tea, or caffeine.**
+**A babyccino (*bay-bee-CHEE-no*) is a small cup of warm milk with a thick layer of foam, served for children with no coffee, tea, or caffeine.**
 
-The drink is made primarily of milk foam with a small amount of warm steamed milk underneath. Some cafés add a light dusting of cocoa powder or cinnamon on top.
+The drink is made primarily of milk foam with a small amount of warm steamed milk underneath. Some cafés add a light dusting of cocoa powder or cinnamon on top. 
 
 The flavor is mild and milky, with the foam creating a light texture on the surface while the steamed milk provides warmth below.
 
@@ -33,7 +33,7 @@ In some regions, cafés may simply describe the drink as a small cup of steamed 
 ## How to Order
 
 **Simple version:**  
-"Can I get a babyccino, please?"
+"I'll have a babyccino, please."
 
 In regions where babyccinos are common — particularly Australia, New Zealand, and the UK — most cafés will understand and prepare one without further explanation.
 
@@ -61,35 +61,28 @@ Any milk works. Whole milk and oat milk are common choices, and cafés can usual
 **Syrup**  
 Some cafés offer a small amount of flavored syrup on request — vanilla being the most common — for a slightly sweeter drink.
 
-### ☕ Café Language
+## 📌 Good to Know
 
-**Milk Foam**  
-The light, airy layer created when steam is introduced into milk, producing bubbles that rise to the surface. In a babyccino, foam makes up most of the drink.
+**Why isn’t a babyccino served as hot as a latte?**
 
-**Steamed Milk**  
-Milk heated with pressurized steam. In a babyccino, a small amount of steamed milk sits below the foam.
+Babyccinos are typically served at a lower temperature than standard milk drinks. While a latte is made very hot, a babyccino is prepared warm enough to drink right away.
 
-**Dusting**  
-A light sprinkle of powder — usually cocoa or cinnamon — applied to the surface of a drink as a finishing touch.
-
-### 📌 Good to Know
-
-**Are babyccinos free?**
-
-Pricing varies by café and region. In some countries — especially Australia and the UK — cafés often provide babyccinos at no charge when a parent orders a drink. In other cafés they may appear on the menu with a small fee.
+If needed, you can ask for "kids’ temperature" or "lukewarm" when ordering.
 
 ## Common Confusion
 
 **"Is there any caffeine in a babyccino?"**  
-No. A babyccino contains only milk and optional toppings. There is no coffee, no tea, and no espresso involved.
+No. A babyccino contains only milk and optional toppings. There is no coffee, tea, or espresso.
+
+**"Is it hot?"**  
+It’s usually served warm rather than hot so it can be enjoyed right away.
+
+**"What’s the difference between a babyccino and a steamer?"**  
+A babyccino is typically a small cup with mostly milk foam. A steamer is a larger drink made with steamed milk and often includes flavored syrup.
 
 **"Why isn't it on every menu?"**  
-Babyccinos are most common in Australia, New Zealand, and the UK. In other regions, cafés may not list them by name, but most can prepare one on request if you describe it.
-
-**"Is it the same everywhere?"**  
-No. Preparation varies — some cafés add syrup, some add a dusting, some serve it completely plain. It's worth specifying what you'd like when you order.
+Babyccinos are most common in Australia, New Zealand, and the UK. In other regions, cafés may not list them by name, but most can prepare one if you describe it.
 
 ## Try Next
 
-If a babyccino is the starting point, a **steamer** is a natural next step — flavored steamed milk that works equally well for children or adults.  
-A **hot chocolate** introduces a richer flavor while staying completely caffeine-free.
+If you want a similar warm, milk-based drink with more flavor options, try a **[steamer](/drinks/steamer)**. For a richer, chocolate-based version that’s still caffeine-free, try a **[hot chocolate](/drinks/hot-chocolate)**.

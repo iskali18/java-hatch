@@ -14,19 +14,15 @@ ratio_caption: "Caramel Macchiato proportions (top to bottom: caramel drizzle, m
 
 A caramel macchiato (*MAH-kee-AH-toh*) is smooth, sweet, and milk-forward. It starts with vanilla-flavored milk, finished with espresso and a caramel **drizzle** (a thick sauce poured over the top).
 
-**A caramel macchiato starts with vanilla-flavored milk, then espresso is poured on top, creating visible layers rather than a fully mixed drink.**
+The first sip often tastes sweet and caramel-forward, while later sips reveal more coffee flavor as the layers blend together.
 
-The first sip often tastes sweet and caramel-forward, while later sips reveal more coffee flavor as the layers blend together. The result is sweet but still easy to drink—especially for people easing into coffee.
-
-In an iced caramel macchiato, the cold milk and ice keep the layers visible much longer, making it one of the easiest layered drinks to recognize on a café menu.
+In an iced caramel macchiato, the cold milk and ice keep the layers visible longer, making it one of the easiest layered drinks to recognize on a café menu.
 
 ### 💡 Behind the Cup
 
 In a caramel macchiato, the espresso is poured over the milk rather than mixed in right away. Because espresso is denser and hotter than the milk beneath it, it settles into the drink slowly instead of blending immediately.
 
 This creates a drink where sweetness and coffee flavor appear in stages as the layers gradually mix.
-
-With that in mind, here’s how people usually order one at a café.
 
 ## How to Order
 
@@ -46,7 +42,7 @@ Most cafés will ask for size and whether you’d like it hot or iced.
 
 **Sweetness**
 
-Caramel macchiatos are sweet by default because they include vanilla syrup and caramel drizzle.
+Caramel macchiatos are sweet by default due to vanilla syrup and caramel drizzle.
 
 - **Standard** — vanilla + caramel  
 - **Half sweet** — less vanilla syrup  
@@ -75,21 +71,20 @@ Very close. It uses the same core ingredients as a [latte](/drinks/latte)—espr
 **"What does ‘macchiato’ mean here?"**  
 In Italian, *macchiato* means “marked.” Traditionally, an espresso macchiato is a small espresso drink “marked” with a little milk foam. A caramel macchiato uses the opposite approach—the milk is “marked” with espresso poured on top.
 
+**"Is this the same as a macchiato?"**  
+No. A caramel macchiato is a large, milk-based drink with vanilla and caramel. An espresso macchiato is a small espresso “marked” with a little milk foam. Despite the shared name, they are very different drinks.
+
 **"Why is the caramel on top?"**  
 The drizzle creates a sweet first sip and highlights the layered look. If you prefer it mixed, simply ask for it stirred or upside down.
 
 **"How sweet is it?"**  
 Sweeter than most espresso drinks. Asking for half sweet is a common adjustment if you want balance without losing the flavor.
 
-🔍 **A Note on the Two Macchiatos**
+**"Why does it use vanilla syrup?"**  
+Despite the name, the milk is usually flavored with vanilla syrup. The caramel flavor mainly comes from the drizzle on top. If you want caramel flavor throughout the drink, ordering a caramel latte is often closer to that profile.
 
-On some café menus, the word *macchiato* can refer to two very different drinks.
-
-Caramel macchiato - A larger drink made with vanilla-flavored milk, espresso poured on top, and caramel drizzle.
-
-Espresso macchiato - A small espresso drink “marked” with a little milk foam.
-
-Despite sharing the same name, these drinks are prepared differently and served in very different sizes.
+**"How much caffeine does it have?"**  
+A 250 ml (≈8.5 oz) serving typically contains **~80–150 mg of caffeine**, depending on how many espresso shots are used.
 
 ### 📌 Good to Know
 
@@ -97,12 +92,8 @@ Despite sharing the same name, these drinks are prepared differently and served 
 
 Caramel macchiatos are usually served with visible layers. If you drink it without stirring, the first sips taste sweeter while the espresso flavor becomes stronger near the end.
 
-Stirring the drink mixes everything together, creating a flavor closer to a caramel latte. Both ways are common, so it mostly depends on whether you prefer layered or blended flavor.
-
-**Why does it use vanilla syrup?**
-
-Despite the name, the milk in a caramel macchiato is usually flavored with vanilla syrup. The caramel flavor mainly comes from the drizzle on top. If you want caramel flavor throughout the drink, ordering a caramel latte is often closer to that profile.
+Stirring mixes everything together, creating a flavor closer to a caramel latte. Both ways are common, so it comes down to whether you prefer layered or blended flavor.
 
 ## Try Next
 
-If you enjoy the sweetness but want a more balanced coffee flavor, try a **vanilla latte**. For something simpler and less sweet, explore a classic **latte**.
+If you enjoy the sweetness but want a more balanced coffee flavor, try a **[vanilla latte](/drinks/vanilla-latte)**. If you want something simpler and less sweet, try a **[latte](/drinks/latte)**.

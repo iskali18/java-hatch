@@ -56,15 +56,15 @@ export default function SiteHeader() {
         <div className="flex justify-between items-center h-16">
 
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 shrink-0" onClick={() => setMobileOpen(false)}>
+          <Link href="/" className="shrink-0" onClick={() => setMobileOpen(false)}>
             <Image
-              src="/images/favicon/favicon.svg"
+              src="/images/javahatch-logo-01.png"
               alt="JavaHatch logo"
-              width={36}
-              height={36}
-              className="w-9 h-9"
+              width={160}
+              height={52} 
+              className="h-10 w-auto"
+              priority
             />
-            <span className="text-xl font-bold text-espresso">JavaHatch</span>
           </Link>
           {/* Desktop nav */}
           <div className="hidden md:flex items-center space-x-8">

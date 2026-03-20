@@ -4,89 +4,84 @@ seo_title: "What Is a Hojicha Latte? The Roasted Japanese Tea Drink Explained"
 slug: hojicha-latte
 hero_image: /images/drinks/hojicha-latte.jpg
 ratio_alt: 'Diagram showing a Hojicha Latte: layers of roasted hojicha at the bottom, steamed milk in the middle, and light foam on top.'
-summary_one_liner: A roasted Japanese green tea latte with a warm, toasty flavor — lower in caffeine and surprisingly comforting.
+summary_one_liner: A roasted Japanese green tea latte with a toasty flavor—lower in caffeine and focused on earthy notes.
 seo_description: Learn what a hojicha latte is, how it differs from a matcha latte, and how to order one at a café.
-try_next: [matcha-latte, london-fog]
+try_next: [matcha-latte, chai-latte]
 ratio_caption: "Hojicha Latte proportions (top to bottom: milk foam, milk, hojicha)"
 ---
 
 ## What It Tastes Like
 
-**Hojicha (*hoh-JEE-cha*)** is a Japanese green tea that has been roasted over charcoal, which transforms its flavor completely. Where matcha is grassy and vibrant, hojicha is warm, toasty, and almost caramel-like. Made into a latte, it becomes one of the most comforting tea drinks you can order.
+Hojicha (*hoh-JEE-cha*) is a Japanese green tea that has been roasted, transforming its flavor completely. Where [matcha](/drinks/matcha-latte) is grassy and vibrant, hojicha is toasty and earthy with notes of caramel.
 
-**A hojicha latte is made by whisking or steaming roasted hojicha tea with milk, creating a warm, earthy drink with notes of caramel, roasted grain, and a hint of smokiness. It's naturally lower in caffeine than most tea lattes.**
+A hojicha latte is made by whisking or steeping this roasted tea with milk, creating a smooth drink with notes of toasted grain, caramel, and a hint of smokiness. It is naturally lower in caffeine than most tea lattes.
 
-The roasting process reduces caffeine and softens bitterness, which is why hojicha is often chosen as an evening-friendly tea drink. If matcha feels too grassy or intense, hojicha tends to feel gentler and warmer in flavor.
+The roasting process softens the sharpness found in other green teas and creates a more grounded, approachable profile. If matcha feels too intense or grassy, hojicha offers a gentler alternative.
 
 ### 💡 Behind the Cup
 
-Hojicha comes from the same tea plant as green tea and matcha, but the leaves — and often the stems — are roasted at high heat after harvesting. Many hojicha blends include stems (*kukicha*), which naturally contain less caffeine.
+Hojicha comes from the same tea plant as green tea and matcha, but the leaves—and often the stems—are roasted at high heat after harvesting.
 
-Roasting changes how the tea tastes. Similar to coffee roasting, heat reduces bitterness while developing deeper aromas and sweetness. Instead of grassy notes, hojicha develops flavors closer to toasted grain, caramel, and warm wood.
+Roasting transforms the flavor. Instead of fresh, grassy notes, hojicha develops deeper, toasted flavors like caramel and warm grain.
 
-The result is unusual within the green tea family: low bitterness, lower caffeine, and a naturally comforting profile.
+This process also reduces caffeine and softens bitterness, which is why hojicha tends to taste smoother and feel lighter than other green teas.
 
-![Infographic of the Tea Roast Scale showing the transition from unroasted green tea to deep roasted hojicha. The scale highlights three zones: Zone 1 (Green/Unaltered) featuring Gyokuro and Matcha with grassy notes; Zone 2 (Mid-Toast) featuring Genmaicha with nutty notes; and Zone 3 (Deep Roast) featuring Hojicha with caramel and wood-smoke flavor profiles.](/images/tea/tea-roast-scale-hojicha.webp)
+![Infographic of the Tea Roast Scale showing the transition from unroasted green tea to deep roasted hojicha.](/images/tea/tea-roast-scale-hojicha.webp)
 
-*Roasting moves hojicha away from grassy green tea flavors toward warm, toasted notes.*
-
-**Why the Roast Matters**
-
-**Lower Caffeine:** Roasting reduces caffeine levels, which is why hojicha is often enjoyed later in the day.
-
-**Reduced Bitterness:** Heat breaks down many of the compounds responsible for sharpness in green tea, creating a smoother cup.
-
-**Flavor Development:** The same browning reactions that give toasted bread or roasted coffee their aroma also create hojicha’s signature roasted character.
+*Roasting moves hojicha away from grassy green tea flavors toward toasted notes.*
 
 ## How to Order
 
-**Simple version:**
-"Can I get a hojicha latte, please?"
+**Simple version:**  
+"I’ll have a hojicha latte, please."
 
-Not all cafés carry hojicha — it's more common at specialty tea shops and Japanese-inspired cafés. If you don't see it on the menu, it's worth asking.
+Hojicha is more common at specialty tea shops and Japanese-inspired cafés. If you don’t see it on the menu, it’s worth asking if they carry hojicha powder.
 
 **With customization:**
 - "Iced hojicha latte with oat milk"
 - "Hot hojicha latte, no sugar"
-- "Hojicha latte with a little vanilla"
+- "Hojicha latte with vanilla"
 
 ## Customize It
 
 **Sweetness**  
-Hojicha has a natural toasty sweetness from roasting, so many people enjoy it without added sugar.
+Hojicha has a natural toasty sweetness, so it’s often enjoyed without added sugar. If you prefer a sweeter drink, you can adjust it to taste.  
+See [sweetness options](/make-it-yours/sweetness).
 
 **Milk**  
-Oat milk pairs especially well with hojicha because its natural sweetness complements the roasted flavor. Whole milk creates a richer texture.
+Oat milk pairs well with hojicha because its grain-like sweetness complements the roasted flavor. Whole milk creates a richer texture.  
+See [milk options](/make-it-yours/milk).
 
 **Temperature**  
-Hojicha lattes work beautifully both hot and iced. Iced versions feel clean and refreshing; hot versions feel warming and cozy.
-
-### ☕ Café Language
-
-**Hojicha**  
-A Japanese roasted green tea. Pronounced "hoh-JEE-cha." Roasting gives it a brown color and warm, toasty flavor distinct from other green teas.
-
-**Roasting**  
-Applying heat to dried tea leaves or stems to change flavor, reduce bitterness, and lower caffeine — similar to coffee roasting.
+- **Hot** = emphasizes the toasted aroma  
+- **Iced** = lighter and more refreshing  
 
 ## Common Confusion
 
-**"Is hojicha the same as matcha?"**
-No — both come from the same plant but are processed very differently.
+**"Is hojicha the same as matcha?"**  
+No—both come from the same plant but are processed differently.
 
 | Feature | Matcha Latte | Hojicha Latte |
 |---|---|---|
 | Flavor | Grassy, umami, vibrant | Toasty, caramel, earthy |
 | Color | Bright green | Deep brown/amber |
-| Caffeine | Higher (≈60–80 mg) | Low (≈15–30 mg) |
-| Best For | Morning energy | Afternoon or evening comfort |
+| Caffeine (250 ml / ≈8.5 oz) | Higher (≈60–80 mg) | Low (≈15–30 mg) |
 
-**"Does hojicha have caffeine?"**
-Yes, but much less than most teas. Roasting and stem content both contribute to its lower caffeine level.
+**"How is hojicha different from matcha?"**  
+Hojicha is roasted, which gives it a toasty flavor and lower caffeine. Matcha is unroasted and more vibrant, with a stronger, more grassy taste.
 
-**"Why is hojicha brown if it's a green tea?"**
-Roasting changes the leaf color, just as roasting coffee beans darkens them. Despite the color, it is still classified as a green tea.
+**"Does hojicha have caffeine?"**  
+Yes, but much less than most teas. A **250 ml (≈8.5 oz)** serving typically contains **15–30 mg of caffeine**.
+
+**"Why is hojicha brown if it is a green tea?"**  
+Roasting changes the leaf color, similar to how roasting darkens coffee beans.
+
+## 📌 Good to Know
+
+Not all hojicha lattes are prepared the same way. Some cafés use steeped tea, which creates a lighter, thinner drink. Others use hojicha powder (similar to matcha), which produces a darker color and fuller texture.
+
+If your hojicha latte feels especially rich or bold, it’s likely made with powder rather than steeped tea.
 
 ## Try Next
 
-If you enjoy the creamy tea latte experience, a **matcha latte** offers a brighter, grassier contrast, while a **London Fog** provides a floral, vanilla-forward take on tea.
+If you enjoy the roasted, low-caffeine profile, try a **[matcha latte](/drinks/matcha-latte)** for a brighter contrast. If you prefer a more spiced flavor, explore a **[chai latte](/drinks/chai-latte)**.

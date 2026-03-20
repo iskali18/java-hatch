@@ -4,6 +4,7 @@ slug: matcha-latte
 hero_image: /images/drinks/matcha-latte.jpg
 ratio_alt: 'Diagram showing matcha powder whisked into milk, creating a suspended green tea drink rather than a brewed extraction.'
 summary_one_liner: Whisked green tea powder with steamed milk—earthy, smooth, and naturally vibrant.
+seo_title: "What Is a Matcha Latte? Taste, Caffeine, and How It’s Made"
 seo_description: Learn what a matcha latte is, how it differs from regular green tea, and why its preparation changes flavor and caffeine experience.
 try_next: [chai-latte, latte]
 ratio_caption: "Matcha Latte proportions (top to bottom: milk foam, milk, matcha)"
@@ -15,23 +16,21 @@ A matcha (*MAH-chah*) latte is smooth, creamy, and gently earthy, with a fresh g
 
 **A matcha latte is made by whisking powdered green tea directly into milk rather than brewing tea leaves in water.**
 
-Because the entire tea leaf is consumed, the flavor feels fuller and more rounded. Many people notice soft grassy notes balanced by natural sweetness and a subtle savory depth often described as *umami*.
+Because the entire tea leaf is consumed, the flavor feels fuller and more rounded. Many people notice soft grassy notes balanced by natural sweetness and a subtle savory depth often described as **umami** (*oo-MAH-mee*).
 
 Served hot, matcha feels calm and grounding. Served iced, it becomes bright and refreshing while keeping its creamy texture.
 
 ### 💡 Behind the Cup
 
-Most tea — and coffee — is made through **extraction**, where water pulls flavor out of leaves or grounds and then leaves them behind.
+Most tea — and coffee — is made through extraction, where water pulls flavor from leaves or grounds and then leaves them behind.
 
-Matcha works differently. The tea leaves are ground into an ultra-fine powder and whisked directly into the drink, meaning nothing is filtered out. You’re drinking the whole leaf suspended in liquid rather than a clear brewed infusion.
+Matcha works differently. The tea leaves are ground into an ultra-fine powder and whisked directly into the drink, meaning nothing is filtered out.
 
-This difference explains both the appearance and the experience:
-- Brewed green tea looks clear and light.
-- Matcha appears opaque and creamy because the tea particles remain in the drink.
+This is why matcha looks opaque and creamy instead of clear. You’re drinking the whole leaf suspended in liquid, not a brewed infusion.
 
-Shade-growing the tea plants before harvest increases a compound called **L-theanine** — a naturally occurring amino acid in tea that promotes a calm, focused feeling. This same growing process also deepens matcha’s gentle savory quality, often described as **umami**, which gives the drink its rounded, almost broth-like depth rather than sharp bitterness.
+Shade-growing the tea plants before harvest deepens matcha’s flavor and contributes to its smooth, slightly savory character.
 
-Once you understand that matcha isn’t brewed but mixed, the drink starts to make much more sense.
+Matcha is also sensitive to temperature. If water is too hot, it can create a bitter taste. Many cafés prepare matcha at slightly lower temperatures to preserve its smooth, naturally sweet flavor.
 
 ## How to Order
 
@@ -48,37 +47,20 @@ Once you understand that matcha isn’t brewed but mixed, the drink starts to ma
 ## Customize It
 
 **Sweetness**
-- **Standard** = lightly sweetened
-- **Unsweetened** = more traditional and earthy
+- **Standard** = lightly sweetened  
+- **Unsweetened** = more traditional and earthy  
 - **Vanilla matcha** = sweeter and more dessert-like  
 See [sweetness guide](/make-it-yours/sweetness).
 
 **Milk**
-- **Whole milk** = richest texture
-- **Oat milk** = popular pairing that complements matcha’s natural sweetness
+- **Whole milk** = richest texture  
+- **Oat milk** = complements matcha’s natural sweetness  
 - **Almond milk** = lighter and slightly nutty  
-Learn more about [milk options](/make-it-yours/milk).
-
-**Navigator Tip**  
-Trying matcha unsweetened helps you notice differences in quality and flavor more clearly.
-
-**Quality Note**  
-Higher-quality matcha appears bright green and tastes smoother. Lower-quality matcha can look dull and taste chalky or bitter. You may also see labels like **ceremonial grade** (intended for drinking) and **culinary grade** (often used for baking). Most cafés use a latte-specific or ceremonial-style blend.
+See [milk options](/make-it-yours/milk).
 
 **Temperature**
-- **Hot** = traditional and grounding
-- **Iced** = refreshing and very popular
-
-### ☕ Café Language
-
-**Dirty Matcha**  
-A matcha latte with an added espresso shot. The espresso adds roasted depth while keeping matcha’s creamy texture.
-
-**Extraction**
-Brewing method where water pulls flavor from leaves or grounds and then removes them from the drink.
-
-**Suspension**
-A mixing method where fine particles remain in the liquid — how matcha is prepared.
+- **Hot** = traditional and grounding  
+- **Iced** = refreshing and very popular  
 
 ## Common Confusion
 
@@ -91,16 +73,25 @@ A mixing method where fine particles remain in the liquid — how matcha is prep
 | Fuller body | Light texture |
 | Steadier caffeine feel | Faster caffeine release |
    
-Regular green tea is steeped and removed from the water. Matcha is powdered tea whisked directly into the drink, making it more concentrated in flavor and caffeine experience.
+Regular green tea is steeped and removed from the water. Matcha is powdered tea whisked directly into the drink, making it more concentrated in both flavor and caffeine experience.
 
 **"Is it caffeinated?"**  
-Yes. A typical matcha latte contains about **60–80 mg of caffeine** — similar to a single espresso shot — but many people feel the energy builds more gradually.
+Yes. A **250 ml (≈8.5 oz)** matcha latte typically contains **60–80 mg of caffeine**.
 
 **"Is there coffee in a matcha latte?"**  
 No. It’s entirely tea-based unless you order a **dirty matcha**, which adds espresso.
 
+**"What kind of matcha do cafés use?"**  
+Many cafés use a blend designed specifically for lattes. While high-end ceremonial matcha can be too delicate and lower-grade matcha can taste bitter, latte-focused blends are made to balance well with milk while keeping a smooth flavor and vibrant color.
+
 **"Why is it so green?"**  
-The vibrant color comes from chlorophyll-rich tea leaves grown in shade before harvest. Bright green usually signals fresher, higher-quality matcha.
+The vibrant color comes from shade-grown tea leaves. Bright green usually signals fresher, higher-quality matcha.
+
+## 📌 Good to Know
+
+Matcha often feels different from coffee, even though it contains caffeine. That’s because it also contains **L-theanine** (*el-THEE-uh-neen*), a naturally occurring compound in tea.
+
+L-theanine slows how your body absorbs caffeine, leading to a steadier, more gradual energy. Instead of a sharp spike and crash, many people experience a more sustained, calm focus over several hours.
 
 ## Try Next
 

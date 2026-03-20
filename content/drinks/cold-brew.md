@@ -6,25 +6,23 @@ ratio_alt: "Diagram showing cold brew coffee served over ice in a tall glass, wi
 summary_one_liner: Coffee steeped in cold water for 12–24 hours—smooth, strong, and naturally mellow without bitterness.
 seo_title: "What Is Cold Brew Coffee? Why It Tastes Smoother and Stronger"
 seo_description: "Learn what cold brew coffee is, how it differs from iced coffee, and what to expect when ordering it."
-try_next: [latte, cappuccino]
+try_next: [iced-latte, iced-coffee]
 ratio_caption: "Cold Brew proportions: coffee; ice throughout"
 ---
 
 ## What It Tastes Like
 
-Cold brew feels different from most café drinks because the flavor begins with how the coffee is brewed, not what is added afterward.
-
-**Cold brew is coffee steeped slowly in cold water for many hours instead of brewed with heat.**
+Cold brew is coffee steeped slowly in cold water for many hours instead of brewed with heat.
 
 The result is bold and full-bodied, often with chocolatey or nutty flavors and far less sharpness than hot coffee served cold.
 
-Because cafés often brew cold brew as a **concentrate (a strong coffee base meant to be diluted with water or milk before drinking)**, it is usually served over ice or mixed with water or milk. Even when diluted, it often tastes fuller and more concentrated than traditional iced coffee.
+Because many cafés brew cold brew as a **concentrate** (a strong coffee base meant to be diluted), it is usually served over ice or mixed with water or milk. Even when diluted, it tends to taste smoother and more rounded than traditional iced coffee.
 
 ### 💡 Behind the Cup
 
-Hot water pulls flavors from coffee quickly, including the bright acids that can make coffee taste sharp or bitter. Cold water extracts those compounds more slowly, emphasizing deeper flavors while reducing bitterness and acidity.
+Hot water extracts flavors quickly, including the bright acids that can make coffee taste sharp or bitter. Cold water extracts more slowly, emphasizing deeper flavors while reducing acidity.
 
-This slower extraction is why cold brew tastes smoother even though it often contains more caffeine than regular brewed coffee. The brewing method shapes the flavor before milk or sweetness are ever added.
+This slower extraction is why cold brew tastes smoother, even though it is often stronger in both flavor and caffeine.
 
 ## How to Order
 
@@ -38,52 +36,47 @@ Most cafés serve cold brew over ice and may ask if you want it black or with mi
 - "Can I get a cold brew with oat milk?"
 - "Nitro cold brew, if you have it."
 
-**Size note:** Cold brew is often stronger than expected. A small size can contain more caffeine than a large iced coffee.
+**Size note:** Cold brew is often stronger than expected. A smaller size can contain more caffeine than a larger iced coffee.
 
 ## Customize It
 
 **Strength**
-- **Straight cold brew** — bold and concentrated
-- **With milk** — softens intensity while keeping the coffee flavor
-- **Diluted** — ask for extra water or light ice if it feels too strong
+- **Straight cold brew** = bold and concentrated  
+- **With milk** = softens intensity while keeping the coffee flavor  
+- **Diluted** = ask for extra water or light ice if it feels too strong  
+
+**Milk**  
+Adding milk or cream softens the flavor and reduces perceived bitterness.  
+See [milk options](/make-it-yours/milk).
 
 **Sweetness**  
-Cold brew often tastes naturally mellow because of the brewing process, but it isn’t sugary. Syrups like vanilla or caramel can add sweetness if desired. See [sweetness options](/make-it-yours/sweetness).
+Cold brew tastes naturally mellow, but it isn’t sweet. Syrups like vanilla or caramel can be added if desired.  
+See [sweetness options](/make-it-yours/sweetness).
 
 **Additions**
-- **Cream or milk** — softens the coffee flavor
-- **Sweet cream** — a popular café addition
-- **Nitro** — cold brew infused with nitrogen, creating a creamy texture without milk
-
-### ☕ Café Language
-
-**Cold Extraction**  
-Brewing coffee using cool water over a long period instead of hot water.
-
-**Nitro Cold Brew**  
-Cold brew infused with nitrogen gas, producing a cascading effect and a creamy mouthfeel similar to a stout beer.
+- **Cream or milk** = smoother, less intense  
+- **Sweet cream** = a popular café addition  
+- **Nitro** = infused with nitrogen for a creamy texture without milk  
 
 ## Common Confusion
 
 **"Is this the same as iced coffee?"**  
-No. Iced coffee is brewed hot and then cooled over ice. Cold brew is never heated, creating a smoother, less acidic flavor. See the [cold brew vs iced coffee comparison](/compare/cold-brew-vs-iced-coffee) for a side-by-side breakdown.
+No. Iced coffee is brewed hot and then cooled over ice. Cold brew is never heated, resulting in a smoother, less acidic flavor. See the [cold brew vs iced coffee comparison](/compare/cold-brew-vs-iced-coffee).
 
 **"Why is it more expensive?"**  
-Cold brew takes 12–24 hours to prepare and typically uses more coffee grounds, which increases both time and ingredient cost.
+Cold brew takes 12–24 hours to prepare and typically uses more coffee grounds, increasing both time and cost.
 
 **"How much caffeine does it have?"**  
-Usually more than regular coffee. Because it’s concentrated, even a small cup can feel strong. If you’re sensitive to caffeine, start small or ask for it diluted.
+A **250 ml (≈8.5 oz)** serving typically contains **120–200 mg of caffeine**, depending on the strength and dilution.
 
-### 📌 Good to Know
+## 📌 Good to Know
 
-**Why does cold brew taste smoother?**
+Most cafés brew cold brew as a **concentrate** rather than at its final drinking strength. This is a highly potent base with a high coffee-to-water ratio (often around 1:4 to 1:8).
 
-Cold brew is made using cold water instead of hot water. Because of this, fewer sharp acids are extracted from the coffee grounds. The result is a drink many people perceive as smoother and less bitter than traditional hot-brewed coffee.
+Before serving, the concentrate is diluted with water or milk—typically around a 1:1 ratio—to create a balanced drink.
 
-**Why is cold brew sometimes so strong?**
-
-Many cafés brew cold brew as a **concentrate** — a very strong base meant to be diluted before serving. When it’s poured over ice or mixed with water or milk, the flavor becomes more balanced. If your cold brew tastes extremely strong, it may simply need a little dilution.
+This two-step process allows cafés to keep flavor and caffeine levels consistent across every cup. If your cold brew tastes unusually heavy or syrupy, it likely hasn’t been diluted as much, resulting in a stronger, higher-caffeine drink.
 
 ## Try Next
 
-If cold brew feels too strong, try an **iced latte** for a smoother, creamier experience. If you enjoy bold coffee flavors, explore **espresso over ice** for a more intense but shorter drink.
+If cold brew feels too strong, try an **[iced latte](/drinks/iced-latte)** for a smoother, creamier option. If you want a similar cold coffee with a lighter body, try **[iced coffee](/drinks/iced-coffee)**.

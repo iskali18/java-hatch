@@ -11,111 +11,81 @@ ratio_caption: "Protein Coffee proportions (top to bottom: protein foam, milk, e
 
 ## What It Tastes Like
 
-Protein coffee—often called **Proffee** online—usually tastes like a cold coffee drink with added protein. Some versions include a thick cold foam topping, while others blend the protein directly into the drink.
+Protein coffee—often called **proffee**—tastes like a cold coffee drink with added richness and body.
 
-Texture can vary depending on how the protein is added. When cafés use protein cold foam, it is denser than standard cold foam and tends to sit on top of the drink as a thick layer.
+Some versions use a thick protein cold foam on top, creating a layered drink where each sip blends coffee with a dense, creamy topping. Others mix the protein directly into the drink, resulting in a smoother, more uniform texture.
 
-In foam-topped versions, each sip combines the coffee base with the protein foam.
-
-When protein cold foam is used, it often looks **opaque and matte**, while standard cold foam tends to appear lighter and slightly translucent.
-
-Blended versions are smoother, with coffee flavor distributed throughout the drink.
+Compared to standard iced coffee drinks, protein coffee often feels heavier and more filling.
 
 ### 💡 Behind the Cup
 
-Protein coffee grew in popularity through social media and fitness communities, where people began combining cold brew or espresso with ready-to-drink protein shakes. Cafés later developed menu versions using protein powder blended into cold foam or shaken directly into iced coffee.
+Protein coffee combines brewed coffee with protein powder, either blended into the drink or whipped into a cold foam.
 
-The café version typically follows this structure:
+Most café versions follow a simple structure:
 
 - **Base:** Cold brew, iced coffee, or espresso over ice  
-- **Protein layer:** Cold foam made by blending milk and protein powder until thick and airy  
-- **Optional:** Flavored syrup, a drizzle of caramel or chocolate, or a dusting of cinnamon  
+- **Protein layer:** Cold foam made by blending milk and protein powder  
+- **Optional:** Syrup, chocolate, or cinnamon for added flavor  
 
-The result is a drink that combines brewed coffee with added protein in a single cup.
-
-### 📌 Good to Know: Protein Foam Texture
-
-When cafés use **protein cold foam**, the texture is usually thicker than standard cold foam because protein powder acts as a stabilizer. The foam tends to stay layered on top instead of dissolving quickly into the drink.
-
-This layered structure lets you control how much foam mixes with the coffee as you drink. If the foam feels too thick, a quick stir will blend it more evenly into the coffee.
-
-Other versions of protein coffee blend the protein directly into the drink, creating a smoother texture without a foam layer.
+Cold brew is commonly used because its lower acidity and smoother flavor pair well with protein.
 
 ## How to Order
 
 Protein coffee is not on every café menu yet, but it is becoming more common.
 
-**If it's on the menu:**
+**If it's on the menu:**  
+"I'll have a protein coffee, please."
 
-"Can I get a protein coffee, please?"
+**If it's not listed:**  
+"Can I get a cold brew with protein cold foam on top?"
 
-**If it's not listed:**
+Some cafés may ask which protein flavor you prefer.
 
-"Can I get a cold brew with a protein cold foam on top?"
-
-Most cafés that carry flavored cold foam can adapt the recipe if you ask. Some may ask which protein powder flavor you prefer.
-
-**Common protein foam flavors:**
-
-- Vanilla (most common)  
+**Common options:**
+- Vanilla  
 - Chocolate  
-- Unflavored (lets the coffee taste come through cleanest)
+- Unflavored  
 
 ## Customize It
 
-**Coffee Base**
+**Coffee Base**  
+Cold brew is the most common base because it blends smoothly with protein. Espresso over ice is another option.  
+See [cold brew](/drinks/cold-brew).
 
-Cold brew is the most common base because its smooth, lower-acid profile pairs well with the richness of protein foam. Espresso over ice also works well.  
-See [cold brew](/drinks/cold-brew) for more on how it differs from iced coffee.
+**Protein Flavor**  
+Vanilla adds sweetness, while unflavored keeps the coffee taste more prominent.
 
-**Protein Flavor**
+**Sweetness**  
+Many protein powders are already sweetened. You can ask for **no added sweetener** if you want to keep the drink simple.  
+See [sweetness guide](/make-it-yours/sweetness).
 
-Vanilla-flavored protein foam often adds sweetness without needing syrup. Unflavored foam lets the coffee flavor stand out more clearly.
-
-**Sweetness**
-
-If your protein powder is already sweetened, you may not need additional sugar. Ask for "no added sweetener" if you want to keep the drink simple.  
-See the [sweetness guide](/make-it-yours/sweetness).
-
-**Milk**
-
-Whole milk and oat milk usually produce the most stable protein foam. Oat milk is especially popular because its natural proteins help support the foam structure.  
+**Milk**  
+Whole milk and oat milk usually create the most stable foam.  
 See [milk options](/make-it-yours/milk).
 
-### ☕ Café Language
-
-**Proffee**
-
-A casual term for protein coffee—a blend of "protein" and "coffee." More common online and in home preparation than on café menus.
-
-**Cold Foam**
-
-Milk frothed cold (without heat) into a thick, pourable layer. Denser than steamed foam and designed to sit on top of iced drinks.
-
-**Protein Cold Foam**
-
-Cold foam made with protein powder blended in. Thicker and more filling than standard cold foam.
+**Temperature**
+- **Iced** = standard preparation  
+- **Hot** = less common and harder to mix smoothly  
 
 ## Common Confusion
 
-**"Is this the same as a protein shake?"**
+**"Is this the same as a protein shake?"**  
+No. A protein shake uses milk or water as the base. Protein coffee uses brewed coffee, so it delivers both caffeine and protein while still tasting like coffee.
 
-No. A protein shake is protein powder mixed with water or milk. Protein coffee uses brewed coffee as the base and adds protein through foam or a blended layer, so the drink contains both caffeine and protein while still tasting primarily like coffee.
+**"How much protein does it have?"**  
+It varies, but most versions contain **15–25 grams of protein**.
 
-**"Will I taste the protein powder?"**
+**"How much caffeine does it have?"**  
+It depends on the base. A **250 ml (≈8.5 oz)** serving typically contains **80–160 mg of caffeine**, depending on whether it uses cold brew or espresso.
 
-That depends on the flavor. Vanilla protein foam blends naturally with coffee. Unflavored powder is often difficult to notice. Chocolate-flavored foam gives the drink a dessert-style flavor.
+## 📌 Good to Know
 
-**"How much protein does it have?"**
+**Why protein coffee sometimes turns gritty**
 
-It varies by café and serving size—typically 15–25g of protein per drink, depending on how much protein powder is used. If macros matter to you, ask the barista or check if the café provides nutritional information.
+Coffee is naturally acidic, and protein is sensitive to both heat and acidity. When protein powder is added directly to hot coffee, the proteins can lose their structure and clump together—this is what creates a chalky or curdled texture.
 
-**"Can I get it hot?"**
-
-Protein powder does not foam well when heated and can clump in hot coffee, which is why most protein coffee versions are served iced. A hot coffee with protein powder stirred in is possible but less common and may not mix as smoothly.
+Many cafés avoid this by using **cold brew**, which is less acidic, or by blending the protein into milk first before adding it to the drink.
 
 ## Try Next
 
-If you enjoy the cold brew base, try a straight **[cold brew](/drinks/cold-brew)** to compare it without the protein foam.
-
-If you want a cold foam drink without the protein, a standard **[latte](/drinks/latte)** ordered iced with cold foam is a lighter alternative.
+If you enjoy the cold brew base, try a **[cold brew](/drinks/cold-brew)** to experience it without added protein. If you want a similar iced drink with milk but no protein, try an **[iced latte](/drinks/latte)**.
