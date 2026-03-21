@@ -18,11 +18,12 @@ const sections = [
       { labelA: 'Latte', labelB: 'Cappuccino', href: '/compare/latte-vs-cappuccino' },
       { labelA: 'Flat White', labelB: 'Latte', href: '/compare/flat-white-vs-latte' },
       { labelA: 'Cortado', labelB: 'Flat White', href: '/compare/cortado-vs-flat-white' },
-      { labelA: 'Macchiato', labelB: 'Latte Macchiato', href: '/compare/macchiato-vs-latte-macchiato' },
       { labelA: 'Café au Lait', labelB: 'Latte', href: '/compare/cafe-au-lait-vs-latte' },
       { labelA: 'Spanish Latte', labelB: 'Latte', href: '/compare/spanish-latte-vs-latte' },
+      { labelA: 'Spanish Latte', labelB: 'Vietnamese Iced Coffee', href: '/compare/spanish-latte-vs-vietnamese-iced-coffee' },      
       { labelA: 'Mocha', labelB: 'Hot Chocolate', href: '/compare/mocha-vs-hot-chocolate' },
       { labelA: 'Ristretto', labelB: 'Espresso', href: '/compare/ristretto-vs-espresso' },
+      { labelA: 'Macchiato', labelB: 'Latte Macchiato', href: '/compare/macchiato-vs-latte-macchiato' },
     ],
   },
   {

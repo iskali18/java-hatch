@@ -1,83 +1,74 @@
 ---
 title: Macchiato
+seo_title: "What Is a Macchiato? Taste, Ratio, and How to Order"
 slug: macchiato
 hero_image: /images/drinks/macchiato.jpg
-ratio_alt: 'Diagram showing a traditional macchiato: espresso marked with a small dollop of milk foam'
-summary_one_liner: Espresso "marked" with a small amount of milk—intense coffee flavor with just a touch of softness.
-seo_description: Learn what a traditional macchiato is, how it differs from lattes and caramel macchiatos, and how to order one confidently.
-try_next: [espresso, cortado]
+summary_one_liner: Espresso marked with a small amount of foamed milk—bold, concentrated, and coffee-forward.
+seo_description: "What is a macchiato? Learn the difference between a traditional espresso macchiato and a latte macchiato, and how to order with confidence."
+try_next: [cortado, espresso]
 ratio_caption: "Macchiato proportions (top to bottom: milk foam, espresso)"
 ---
 
 ## What It Tastes Like
 
-A traditional macchiato is mostly espresso with just a small amount of milk added. The flavor is bold and concentrated, but slightly softened compared to straight espresso.
+A macchiato is an espresso-based drink with a small layer of foamed milk on top. The milk softens the first sip without changing the strength of the espresso.
 
-You still taste the coffee first. The milk doesn't make the drink creamy — it simply smooths the sharp edges and adds a lighter texture to each sip.
+The flavor is concentrated and coffee-forward. Unlike a [latte](/drinks/latte) or [flat white](/drinks/flat-white), there is very little milk to balance the espresso.
 
-This makes a macchiato feel like a small step between espresso and milk drinks.
+The foam adds a light, airy texture on the surface, but the drink remains intense.
+
+This is a small drink—typically 2–3 oz—served in a small glass or ceramic demitasse.
 
 ### 💡 Behind the Cup
 
-**Macchiato (mah-kee-AH-toh)** means *"marked"* in Italian.
+*Macchiato* (*mah-kee-AH-toh*) means "marked" in Italian.
 
-The drink is called this because the espresso is "marked" with a spoonful of milk foam. That tiny amount of milk changes how espresso feels without changing its strength very much.
+The name comes from how the drink is made: espresso "marked" with a small amount of milk foam.
 
-Foam contains tiny air bubbles that lighten texture, so even a small amount can make espresso feel smoother while keeping the flavor concentrated.
+A traditional macchiato uses **1–2 shots of espresso** with a thin layer of foam on top—about **90% espresso and 10% milk**. The milk softens the edge of the espresso while keeping the flavor concentrated.
+
+This is different from two commonly confused drinks:
+* **Latte Macchiato:** Steamed milk with espresso added, creating a milk-forward drink.
+* **Caramel Macchiato:** A larger, sweetened drink made with milk, flavored syrup, and caramel drizzle.
 
 ## How to Order
 
-**Simple version:**  
-"I'll have a macchiato, please."
+**Standard version:** "I'll have a macchiato, please."  
+*At specialty cafés, you’ll usually get the traditional small, espresso-forward version.*
 
-**With customization:**
-- "Can I get a double macchiato?"
-- "I'd like an espresso macchiato, please."
-- "Macchiato with a little sugar, please."
-
-**Note:** In many specialty cafés, a macchiato is made with a **double shot by default**.  
-If you prefer less caffeine, ask for a *single macchiato*.
-
-A traditional macchiato is very small (about 2–3 oz) and served hot.
-
-If a café seems unsure, you can say:  
-"An espresso with just a small amount of milk foam."
+**For clarity at larger chains:**  
+* "Can I get a traditional espresso macchiato?"  
+* "I’d like a macchiato—just the small one with espresso and a bit of foam."
 
 ## Customize It
 
-**Shots**
-- **Single** = more intense and shorter
-- **Double (doppio — DOH-pee-oh)** = most common café standard
+**Sweetness:** A macchiato is not sweet by default. Adding syrup will change the drink significantly. See [sweetness options](/make-it-yours/sweetness).
 
-**Milk**
-Traditional macchiatos use only a small spoonful of foam. Some cafés may use lightly textured milk instead.
+**Milk Options:** While the milk amount is small, oat or almond milk can be used for the foam. Plant-based foams may behave slightly differently in small quantities. See [milk options](/make-it-yours/milk).
 
-**Sweetness**
-Not sweet by default. Sugar can be added if you prefer.  
-See [sweetness guide](/make-it-yours/sweetness).
+**Temperature:** Macchiatos are almost always served hot. Iced versions exist but are typically closer to an iced espresso with a small amount of milk.
 
 ## Common Confusion
 
-**"Is this the same as a caramel macchiato?"**  
-No. A traditional macchiato is a tiny espresso drink with a small amount of milk foam.
+| Feature | Espresso Macchiato | Latte Macchiato |
+| :--- | :--- | :--- |
+| **Primary Base** | Espresso | Steamed Milk |
+| **Size** | 2–3 oz | 8–12 oz |
+| **Flavor** | Bold & intense | Mild & creamy |
+| **Structure** | Milk marks the coffee | Coffee marks the milk |
 
-A **[caramel macchiato](/drinks/caramel-macchiato)** is a large, sweet milk drink built more like a flavored latte. The shared name causes a lot of confusion.
+**Macchiato vs. Cortado**  
+A macchiato uses only a small layer of foam. A [cortado](/drinks/cortado) uses equal parts espresso and steamed milk, creating a smoother, more balanced drink.
 
-**"How is this different from a cortado?"**
-- **Macchiato** = mostly espresso with a small amount of milk  
-- **Cortado** = equal parts espresso and milk  
+**"How much caffeine does it have?"**  
+A **60–90 ml (≈2–3 oz)** serving typically contains **60–120 mg of caffeine**, depending on the number of espresso shots.
 
-A cortado feels balanced and smooth, while a macchiato stays intense.
+## 📌 Good to Know
 
-**"Why is it so small?"**  
-Macchiatos are served in a small cup called a **demitasse (DEH-mee-tass)**, designed for espresso drinks. The small size preserves the concentrated flavor.
+"Macchiato" can mean different things depending on the café. At specialty shops, it refers to a small espresso with foam. At larger chains, it may refer to a much larger, milk-heavy drink.
 
-## Regional Note
-
-In Italy, ordering a macchiato almost always means this small espresso drink. Large chain cafés later reused the name for sweeter layered beverages, which is why confusion is common today.
+If you want the traditional version, ask for a **"traditional macchiato"** or **"espresso macchiato."**
 
 ## Try Next
 
-If you want slightly more balance while keeping strong coffee flavor, try a **[cortado](/drinks/cortado)**.
-
-If you're curious about espresso in its pure form, explore **[espresso](/drinks/espresso)**.
+If you want something still coffee-forward but with more balance, try a **[cortado](/drinks/cortado)**. For the pure intensity of coffee with no milk, try an **[espresso](/drinks/espresso)**.
