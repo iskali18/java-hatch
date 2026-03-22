@@ -64,7 +64,7 @@ Cappuccinos have a thick foam layer on top. Flat whites blend the foam into the 
 The surface appears smooth and level, without the raised foam cap seen on cappuccinos.
 
 **"How much caffeine does it have?"**  
-A 250 ml (≈8.5 oz) serving typically contains **~80–150 mg of caffeine**, depending on how many espresso shots are used.
+A **150–180 ml (≈5–6 oz)** serving typically contains **60–120 mg of caffeine**, depending on whether it’s made with a single or double shot of espresso.
 
 ## 📌 Good to Know
 

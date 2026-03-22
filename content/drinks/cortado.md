@@ -75,7 +75,7 @@ See how a cortado compares to a [macchiato](/drinks/macchiato).
 Some cafés will make one, but cortados are traditionally served hot. For something similar cold, try a small iced latte.
 
 **"How much caffeine does it have?"**  
-A 250 ml (≈8.5 oz) serving typically contains **~80–150 mg of caffeine**, depending on how many espresso shots are used.
+A **120–150 ml (≈4–5 oz)** serving typically contains **60–120 mg of caffeine**, depending on whether it’s made with a single or double shot of espresso.
 
 ## 📌 Good to Know
 

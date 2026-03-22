@@ -11,7 +11,7 @@ ratio_caption: "Latte proportions (top to bottom: milk foam, milk, espresso)"
 
 ## What It Tastes Like
 
-A latte is an espresso-based drink defined by its high volume of steamed milk, typically following a **1:3 to 1:5 ratio of espresso to milk**. The flavor is smooth and balanced, with the milk softening the intensity of the coffee.
+A latte is an espresso-based drink with a large proportion of steamed milk. The flavor is smooth and balanced, with the milk softening the intensity of the coffee.
 
 Compared to drinks like a [cappuccino](/drinks/cappuccino) or [flat white](/drinks/flat-white), a latte has a lighter, less concentrated coffee flavor because of the higher milk ratio.
 

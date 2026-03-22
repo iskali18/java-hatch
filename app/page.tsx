@@ -10,10 +10,10 @@ export default async function HomePage() {
   return (
     <div>
       {/* 1. Hero */}
-      <section className="relative h-[500px] overflow-hidden">
+      <section className="relative h-[380px] overflow-hidden">
         <Image
           src="/images/hero-banner.jpg"
-          alt="A variety of espresso-based café drinks including a latte, cappuccino, and flat white on a modern café table"
+          alt="Close-up of a barista pouring steamed milk into a ceramic cup of espresso to create a latte with a leaf-shaped foam pattern."
           fill
           className="object-cover"
           priority
@@ -36,17 +36,24 @@ export default async function HomePage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
 
               <Link
-                href="/start-here"
-                className="bg-roasted-gold text-white px-8 py-3 rounded-lg font-semibold hover:bg-espresso transition"
+                href="/drinks/latte"
+                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
               >
-                Start Here
+                Latte
+              </Link>
+
+              <Link
+                href="/drinks/espresso"
+                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
+              >
+                Espresso
               </Link>
 
               <Link
                 href="/cafe-journey"
-                className="bg-white text-espresso px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-stone-50 transition"
+                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition"
               >
-                Browse Drinks
+                All Drinks
               </Link>
 
             </div>
