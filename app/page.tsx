@@ -19,17 +19,18 @@ export default async function HomePage() {
           priority
         />
         <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50">
-          Photo: Royston D'souza / Pexels
+          {/* Photo: name / site */}
         </p>
-        <div className="relative z-10 h-full flex items-center justify-center bg-espresso/10">
+        <div className="relative z-10 h-full flex items-center justify-center bg-espresso/50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-              Decode the Café Menu
+              JavaHatch 
             </h1>
 
             <p className="text-xl text-white mb-8 max-w-2xl mx-auto font-medium drop-shadow-[0_1px_5px_rgba(0,0,0,0.6)]">
-              Learn what’s in your cup — from espresso drinks to tea and chocolate — and order with confidence. No snobbery required.
+              Learn about coffee, lattes, tea, and how to order at any café.
+              No snobbery required.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

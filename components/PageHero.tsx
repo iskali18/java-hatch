@@ -12,8 +12,8 @@ import type { ReactNode } from 'react'
 //     variant="home"
 //     src="/images/hero-banner.jpg"
 //     alt="Cafe drinks arranged on a table"
-//     title="Decode the Cafe Menu"
-//     subtitle="Learn what cafe drinks actually are..."
+//     title="JavaHatch"
+//     subtitle="Learn about coffee, lattes, tea, and how to order at any cafe."
 //   >
 //     <Link href="/start-here" className="bg-roasted-gold ...">Start Here</Link>
 //     <Link href="/cafe-journey" className="bg-white ...">Browse Drinks</Link>
