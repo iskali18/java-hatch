@@ -4,7 +4,7 @@ import { getDrinkBySlug } from '@/lib/content'
 import DrinkCard from '@/components/DrinkCard'
 
 export default async function HomePage() {
-  const featuredSlugs = ['latte', 'chai-latte', 'flat-white', 'hojicha-latte', 'cortado', 'cold-brew']
+  const featuredSlugs = ['latte', 'chai-latte', 'flat-white', 'matcha-latte', 'cortado', 'cold-brew']
   const popularDrinks = (await Promise.all(featuredSlugs.map((s) => getDrinkBySlug(s)))).filter(Boolean)
 
   return (
@@ -69,7 +69,7 @@ export default async function HomePage() {
         </h2>
 
         <p className="text-stone-600 text-center leading-relaxed max-w-2xl mx-auto">
-          Most café drinks follow simple patterns. JavaHatch organizes them into three experience levels so you can start with what feels familiar and gradually explore new flavors and styles.
+          Café drinks follow simple patterns. JavaHatch groups them into three levels so you can start familiar and explore at your own pace.
         </p>
       </section>
 

@@ -72,8 +72,8 @@ It tastes more concentrated, but it usually contains slightly less caffeine beca
 **"Is it just a smaller espresso?"**  
 No. While it is smaller in volume, a ristretto is stopped earlier during brewing, which changes the flavor balance compared to a standard espresso.
 
-**"Can I order this anywhere?"**  
-Most specialty cafés understand ristretto, though terminology may vary by region.
+**"How much caffeine does it have?"**  
+A **15–30 ml (≈0.5–1 oz)** serving typically contains **50–90 mg of caffeine**, depending on whether it’s made as a single or double ristretto shot.
 
 ## Try Next
 
