@@ -1,3 +1,18 @@
+---
+title: Affogato
+slug: affogato
+level: adventurer
+strength: strong
+texture: creamy
+served: hot espresso over cold ice cream
+base: Coffee
+hero_image: /images/drinks/affogato.jpg
+ratio_image: /images/ratios/affogato.svg
+summary_one_liner: Hot espresso poured over vanilla ice cream—part dessert, part coffee, entirely delicious.
+seo_description: Learn what an affogato is, how to order it, and why it's the perfect coffee dessert.
+try_next: [espresso, cortado]
+---
+
 ## What It Tastes Like
 
 An affogato starts with a scoop of vanilla ice cream or gelato and a shot of hot espresso poured over it. At first, you get contrast — bold, slightly bitter espresso alongside cold, sweet vanilla.
