@@ -19,7 +19,7 @@ export default function RatioGraphic({ drink, alt, size = 'md', className = '' }
   return (
     <div className={`${cls} ${className}`}>
       <Image
-        src={`/images/ratios/${drink}.svg`}
+        src={`/images/ratios/${drink}-ratio-diagram.svg`}
         alt={alt || `${drink} ratio graphic`}
         width={w}
         height={h}

@@ -10,11 +10,26 @@ export const metadata: Metadata = {
     'Confused by "half-sweet" or pump counts? Master coffee sweetness levels from unsweetened to extra sweet — and learn exactly what to say when you order.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Make It Yours', item: 'https://javahatch.com/make-it-yours' },
+    { '@type': 'ListItem', position: 3, name: 'Sweetness' },
+  ],
+}
+
 export default async function SweetnessPage() {
   const page = await getPageBySlug('sweetness', 'make-it-yours') as any
 
   return (
-    <div id="top">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div id="top">
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
         <Image
@@ -98,5 +113,6 @@ export default async function SweetnessPage() {
         />
       </div>
     </div>
+    </>
   )
 }

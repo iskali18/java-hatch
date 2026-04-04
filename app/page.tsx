@@ -1,4 +1,51 @@
 import Link from 'next/link'
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What coffee drink should I try first?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A Latte or Mocha are often the easiest starting points. Both are milk-forward, mildly sweet, and widely available at most cafés.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How do I choose a café experience level?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Seeker drinks are mild and familiar. Navigator drinks highlight espresso flavor and texture. Adventurer drinks emphasize bold coffee flavor or distinctive brewing styles.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I customize the sweetness of café drinks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Many café drinks are unsweetened by default. You can add syrups such as vanilla or caramel, or request half-sweet.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is the difference between a hot and iced version of the same drink?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The ingredients are often similar, but temperature changes the texture, balance, and overall drinking experience. Iced versions are often slightly stronger to account for dilution from ice.',
+      },
+    },
+  ],
+}
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+  ],
+}
 import Image from 'next/image'
 import { getDrinkBySlug } from '@/lib/content'
 import DrinkCard from '@/components/DrinkCard'
@@ -8,55 +55,71 @@ export default async function HomePage() {
   const popularDrinks = (await Promise.all(featuredSlugs.map((s) => getDrinkBySlug(s)))).filter(Boolean)
 
   return (
-    <div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div>
       {/* 1. Hero */}
       <section className="relative h-[380px] overflow-hidden">
         <Image
-          src="/images/hero-banner.jpg"
-          alt="Close-up of a barista pouring steamed milk into a ceramic cup of espresso to create a latte with a leaf-shaped foam pattern."
+          src="/images/modern-cafe-latte-art-microfoam.jpg"
+          alt="Overhead view of a velvety caffe latte with microfoam art in a dark ceramic mug, illustrating a perfectly prepared espresso-based drink on a wooden café table."
           fill
           className="object-cover"
           priority
         />
         <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50">
-          {/* Photo: name / site */}
+          Photo: Zoe on Unsplash
         </p>
         <div className="relative z-10 h-full flex items-center justify-center bg-espresso/50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
-            <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-              JavaHatch 
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
+                Your Guide to the Modern Café Menu
             </h1>
 
             <p className="text-xl text-white mb-8 max-w-2xl mx-auto font-medium drop-shadow-[0_1px_5px_rgba(0,0,0,0.6)]">
-              Learn about coffee, lattes, tea, and how to order at any café.
-              No snobbery required.
+              Understand coffee, tea, and specialty drinks. No snobbery required.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
 
               <Link
-                href="/drinks/latte"
-                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
-              >
-                Latte
-              </Link>
-
-              <Link
-                href="/drinks/espresso"
-                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
-              >
-                Espresso
-              </Link>
-
-              <Link
                 href="/cafe-journey"
+                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
+              >
+                Browse Drinks
+              </Link>
+
+              <Link
+                href="/compare"
                 className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition"
               >
-                All Drinks
+                Compare Drinks
+              </Link>
+
+              <Link
+                href="/start-here"
+                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition"
+              >
+                Start Here
               </Link>
 
             </div>
+            <p className="mt-6 text-sm text-white/60">
+              Trending: {' '}
+              <Link href="/drinks/latte" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Latte</Link>
+              <span className="text-white/30">·</span>
+              <Link href="/drinks/espresso" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Espresso</Link>
+              <span className="text-white/30">·</span>
+              <Link href="/drinks/matcha-latte" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Matcha Latte</Link>
+            </p>
           </div>
         </div>
       </section>
@@ -259,7 +322,7 @@ export default async function HomePage() {
 
             <div>
               <h3 className="text-xl font-semibold text-espresso mb-2">
-                How do I know which experience level to choose?
+                How do I choose a café experience level?
               </h3>
               <p className="text-stone-600 leading-relaxed">
                 Seeker drinks are mild and familiar. Navigator drinks highlight espresso flavor and texture. Adventurer drinks emphasize bold coffee flavor or distinctive brewing styles.
@@ -271,7 +334,7 @@ export default async function HomePage() {
                 Can I customize the sweetness of café drinks?
               </h3>
               <p className="text-stone-600 leading-relaxed">
-                Yes. Most café drinks are unsweetened by default. You can add syrups such as vanilla or caramel, or request half-sweet.
+                Yes. Many café drinks are unsweetened by default. You can add syrups such as vanilla or caramel, or request half-sweet.
               </p>
             </div>
 
@@ -280,8 +343,7 @@ export default async function HomePage() {
                 What is the difference between a hot and iced version of the same drink?
               </h3>
               <p className="text-stone-600 leading-relaxed">
-                The ingredients are usually the same, but temperature changes how the drink feels.
-              </p>
+                The ingredients are often similar, but temperature changes the texture, balance, and overall drinking experience. Iced versions are often slightly stronger to account for dilution from ice.</p>
             </div>
 
           </div>
@@ -331,5 +393,6 @@ export default async function HomePage() {
       </section>
 
     </div>
+    </>
   )
 }

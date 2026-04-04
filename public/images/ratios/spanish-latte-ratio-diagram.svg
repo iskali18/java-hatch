@@ -1,5 +1,10 @@
-<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svgTitle svgDesc">
+
   <!-- Spanish Latte: condensed milk base, espresso, steamed milk -->
+
+  <title id="svgTitle">Spanish Latte Ratio Diagram</title>
+
+  <desc id="svgDesc">Visual build of a Spanish latte showing layers of condensed milk, espresso, and steamed milk.</desc>
 
   <!-- Foam (top) -->
   <rect x="15" y="10" width="70" height="18" fill="#FBF7F0"/>

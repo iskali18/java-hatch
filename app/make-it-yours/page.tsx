@@ -79,6 +79,15 @@ const steps = [
   },
 ]
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Make It Yours', item: 'https://javahatch.com/make-it-yours' },
+  ],
+}
+
 function SectionHeader({ title, subtitle }: { title: string; subtitle?: string }) {
   return (
     <div className="mb-8">
@@ -91,7 +100,12 @@ function SectionHeader({ title, subtitle }: { title: string; subtitle?: string }
 
 export default function MakeItYoursPage() {
   return (
-    <div id="top">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div id="top">
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
         <Image
@@ -236,5 +250,6 @@ export default function MakeItYoursPage() {
         />
       </div>
     </div>
+    </>
   )
 }

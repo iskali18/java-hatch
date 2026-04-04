@@ -2,21 +2,24 @@
 title: Matcha Latte
 slug: matcha-latte
 hero_image: /images/drinks/matcha-latte.jpg
-ratio_alt: 'Diagram showing matcha powder whisked into milk, creating a suspended green tea drink rather than a brewed extraction.'
+ratio_alt: "Technical build diagram of a matcha latte showing the ratio of whisked green tea powder at the base, steamed milk in the center, and milk foam on top."
 summary_one_liner: Whisked green tea powder with steamed milk—earthy, smooth, and naturally vibrant.
 seo_title: "What Is a Matcha Latte? Taste, Caffeine, and How It’s Made"
 seo_description: Learn what a matcha latte is, how it differs from regular green tea, and why its preparation changes flavor and caffeine experience.
 try_next: [chai-latte, latte]
 ratio_caption: "Matcha Latte proportions (top to bottom: milk foam, milk, matcha)"
+
 ---
+
+## What It Is
+
+A matcha latte is a creamy green tea drink made by whisking finely ground **matcha powder** directly into milk. Unlike standard green tea, which is made by steeping leaves and then removing them, a matcha latte uses the entire tea leaf suspended in the liquid. This results in a full-bodied, opaque drink with a vibrant green color and a more concentrated flavor profile than traditionally brewed tea.
 
 ## What It Tastes Like
 
-A matcha (*MAH-chah*) latte is smooth, creamy, and gently earthy, with a fresh green tea flavor that feels richer than regular brewed tea.
+A matcha (*MAH-chah*) latte is smooth, creamy, and vibrantly vegetal, with a fresh green tea flavor that feels richer than regular brewed tea.
 
-**A matcha latte is made by whisking powdered green tea directly into milk rather than brewing tea leaves in water.**
-
-Because the entire tea leaf is consumed, the flavor feels fuller and more rounded. Many people notice soft grassy notes balanced by natural sweetness and a subtle savory depth often described as **umami** (*oo-MAH-mee*).
+Because the entire tea leaf is ground into a powder and whisked into the drink, the flavor is full and rounded. Many people notice a natural sweetness and a subtle savory depth often described as **umami** (*oo-MAH-mee*).
 
 Served hot, matcha feels calm and grounding. Served iced, it becomes bright and refreshing while keeping its creamy texture.
 
@@ -30,7 +33,14 @@ This is why matcha looks opaque and creamy instead of clear. You’re drinking t
 
 Shade-growing the tea plants before harvest deepens matcha’s flavor and contributes to its smooth, slightly savory character.
 
-Matcha is also sensitive to temperature. If water is too hot, it can create a bitter taste. Many cafés prepare matcha at slightly lower temperatures to preserve its smooth, naturally sweet flavor.
+Matcha is also sensitive to temperature. Water that is too hot can create a bitter taste, so it is typically prepared around **175°F (80°C)** to preserve its smooth, naturally sweet flavor.
+
+Before whisking, the powder is often sifted to break up clumps, which helps create a smoother, more even texture.
+
+### The Tool: The Chasen
+While many modern cafés use electric frothers for speed, the traditional way to prepare the matcha base is with a **chasen** (*CHAH-sen*). 
+
+This bamboo whisk is carved from a single piece of wood into 80–100 fine prongs. Its specific shape is designed to create a **suspension** rather than a solution, ensuring the tea powder is evenly aerated and clump-free. Using a chasen is the best way to achieve a light, creamy foam similar to crema (*kreh-mah*).
 
 ## How to Order
 
@@ -48,7 +58,7 @@ Matcha is also sensitive to temperature. If water is too hot, it can create a bi
 
 **Sweetness**
 - **Standard** = lightly sweetened  
-- **Unsweetened** = more traditional and earthy  
+- **Unsweetened** = more traditional and vegetal  
 - **Vanilla matcha** = sweeter and more dessert-like  
 See [sweetness guide](/make-it-yours/sweetness).
 
@@ -61,6 +71,17 @@ See [milk options](/make-it-yours/milk).
 **Temperature**
 - **Hot** = traditional and grounding  
 - **Iced** = refreshing and very popular  
+
+## Nutrition (Approximate)
+
+A standard **250 ml (8.5 oz)** matcha latte varies depending on how it’s prepared, but most fall within this range:
+
+| Measure | Amount |
+| :--- | :--- |
+| **Calories** | ~120–180 |
+| **Sugar** | ~12–20g |
+
+Most of the sugar in a café matcha latte comes from added sweeteners or the milk itself. Pure, unsweetened matcha contains virtually no calories or sugar.
 
 ## Common Confusion
 
@@ -76,7 +97,7 @@ See [milk options](/make-it-yours/milk).
 Regular green tea is steeped and removed from the water. Matcha is powdered tea whisked directly into the drink, making it more concentrated in both flavor and caffeine experience.
 
 **"Is it caffeinated?"**  
-Yes. A **250 ml (≈8.5 oz)** matcha latte typically contains **60–80 mg of caffeine**.
+Yes. A **250 ml (≈8.5 oz)** matcha latte typically contains **60–80 mg of caffeine**, depending on the amount and grade of matcha used.
 
 **"Is there coffee in a matcha latte?"**  
 No. It’s entirely tea-based unless you order a **dirty matcha**, which adds espresso.
@@ -91,8 +112,8 @@ The vibrant color comes from shade-grown tea leaves. Bright green usually signal
 
 Matcha often feels different from coffee, even though it contains caffeine. That’s because it also contains **L-theanine** (*el-THEE-uh-neen*), a naturally occurring compound in tea.
 
-L-theanine slows how your body absorbs caffeine, leading to a steadier, more gradual energy. Instead of a sharp spike and crash, many people experience a more sustained, calm focus over several hours.
+The presence of L-theanine leads to a more gradual caffeine release compared to the quicker spike of espresso. This results in a steadier, more sustained energy often described as a **focused calm** — alertness without the jittery crash.
 
 ## Try Next
 
-If you enjoy tea-based drinks, try a [chai latte](/drinks/chai-latte) for warm spices instead of earthy notes. If you're curious about espresso drinks, a [latte](/drinks/latte) offers a similar creamy texture with coffee instead of tea.
+If you enjoy tea-based drinks, try a [chai latte](/drinks/chai-latte) for warm spices instead of vegetal notes. If you're curious about espresso drinks, a [latte](/drinks/latte) offers a similar creamy texture with coffee instead of tea.

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const comparison = (await getComparisonBySlug(slug)) as any
   return {
-    title: `${comparison.title}`,
+    title: comparison.title,
     description: comparison.seo_description,
   }
 }
@@ -51,9 +51,24 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
 
   const cell = (v: any) => (v === undefined || v === null || v === '' ? '—' : v)
 
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+      { '@type': 'ListItem', position: 2, name: 'Compare', item: 'https://javahatch.com/compare' },
+      { '@type': 'ListItem', position: 3, name: comparison.title },
+    ],
+  }
+
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {/* H1 */}
       <h1 className="text-4xl md:text-5xl font-bold text-espresso mb-4">{comparison.title}</h1>
       {comparison.intro && (
@@ -207,5 +222,6 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         </Link>
       </div>
     </div>
+    </>
   )
 }

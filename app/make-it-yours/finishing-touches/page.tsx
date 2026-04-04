@@ -10,11 +10,26 @@ export const metadata: Metadata = {
     'Whipped cream, cold foam, caramel drizzle, cinnamon dusting — learn what finishing touches do to a drink and how to ask for them with confidence.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Make It Yours', item: 'https://javahatch.com/make-it-yours' },
+    { '@type': 'ListItem', position: 3, name: 'Finishing Touches' },
+  ],
+}
+
 export default async function FinishingTouchesPage() {
   const page = await getPageBySlug('finishing-touches', 'make-it-yours') as any
 
   return (
-    <div id="top">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div id="top">
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
         <Image
@@ -97,5 +112,6 @@ export default async function FinishingTouchesPage() {
         />
       </div>
     </div>
+    </>
   )
 }

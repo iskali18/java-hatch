@@ -10,11 +10,26 @@ export const metadata: Metadata = {
     'Vanilla, hazelnut, lavender, brown sugar — learn how flavored syrups work, how many pumps to ask for, and how to combine flavors with confidence.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Make It Yours', item: 'https://javahatch.com/make-it-yours' },
+    { '@type': 'ListItem', position: 3, name: 'Flavor Add-Ons' },
+  ],
+}
+
 export default async function FlavorAddOnsPage() {
   const page = await getPageBySlug('flavor-add-ons', 'make-it-yours') as any
 
   return (
-    <div id="top">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div id="top">
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
         <Image
@@ -97,5 +112,6 @@ export default async function FlavorAddOnsPage() {
         />
       </div>
     </div>
+    </>
   )
 }

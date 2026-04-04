@@ -11,11 +11,26 @@ export const metadata: Metadata = {
     'Oat, almond, soy, or whole milk? Learn how each milk option changes the taste, texture, and foam of your café drink — and how to order dairy-free with confidence.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Make It Yours', item: 'https://javahatch.com/make-it-yours' },
+    { '@type': 'ListItem', position: 3, name: 'Milk Options' },
+  ],
+}
+
 export default async function MilkPage() {
   const page = await getPageBySlug('milk', 'make-it-yours') as any
 
   return (
-    <div id="top">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div id="top">
 
       {/* Hero */}
       <section className="relative h-[300px] overflow-hidden">
@@ -48,7 +63,7 @@ export default async function MilkPage() {
           <span className="text-stone-600">Milk Options</span>
         </nav>
 
-        {/* Intro — centered per style guide: section intro directly under hero */}
+        {/* Intro */}
         <div className="max-w-2xl mx-auto text-center mb-10">
           <h2 className="text-2xl font-bold text-espresso mb-4">How Milk Shapes Taste and Texture</h2>
           <p className="text-lg text-stone-600 leading-relaxed">
@@ -66,7 +81,7 @@ export default async function MilkPage() {
             prose-h2:text-2xl prose-h2:font-bold prose-h2:text-espresso prose-h2:mt-10 prose-h2:mb-4
             prose-h2:after:block prose-h2:after:w-16 prose-h2:after:h-[2px] prose-h2:after:bg-roasted-gold/40 prose-h2:after:mt-3
             prose-h3:text-lg prose-h3:font-semibold prose-h3:text-espresso prose-h3:mt-7 prose-h3:mb-3
-            prose-p:text-base prose-p:text-base prose-p:text-stone-700 prose-p:leading-relaxed prose-p:mb-4
+            prose-p:text-base prose-p:text-stone-700 prose-p:leading-relaxed prose-p:mb-4
             prose-strong:text-stone-900
             prose-ul:my-4 prose-li:text-base prose-li:text-stone-700 prose-li:my-1
             prose-img:rounded-xl prose-img:my-8 prose-img:w-full"
@@ -95,5 +110,6 @@ export default async function MilkPage() {
 
       </div>
     </div>
+    </>
   )
 }

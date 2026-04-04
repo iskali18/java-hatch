@@ -7,9 +7,23 @@ export const metadata = {
     'JavaHatch explains café drinks with clear guides and visual ratios so you can decode coffee menus and order with confidence anywhere.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'About', item: 'https://javahatch.com/about' },
+  ],
+}
+
 export default function AboutPage() {
   return (
-    <div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div>
       {/* Hero Section */}
       <section className="relative h-[340px] overflow-hidden">
         <Image
@@ -139,5 +153,6 @@ export default function AboutPage() {
 
       </div>
     </div>
+    </>
   )
 }

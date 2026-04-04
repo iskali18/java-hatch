@@ -69,9 +69,9 @@ const cafePassport = {
 // As of: Feb 2026. Rising = month-over-month increase vs. January 2026.
 
 const mostSearchedTop3 = [
-  { title: 'Latte', searches: '12.8M+', ratio_image: '/images/ratios/latte.svg', href: '/drinks/latte' },
-  { title: 'Iced Coffee', searches: '11.4M+', ratio_image: '/images/ratios/iced-coffee.svg', href: '/drinks/iced-coffee' },
-  { title: 'Espresso', searches: '9.7M+', ratio_image: '/images/ratios/espresso.svg', href: '/drinks/espresso' },
+  { title: 'Latte', searches: '12.8M+', ratio_image: '/images/ratios/latte-ratio-diagram.svg', href: '/drinks/latte' },
+  { title: 'Iced Coffee', searches: '11.4M+', ratio_image: '/images/ratios/iced-coffee-ratio-diagram.svg', href: '/drinks/iced-coffee' },
+  { title: 'Espresso', searches: '9.7M+', ratio_image: '/images/ratios/espresso-ratio-diagram.svg', href: '/drinks/espresso' },
 ]
 
 const mostSearchedTable = [
@@ -88,9 +88,9 @@ const mostSearchedTable = [
 ]
 
 const risingTop3 = [
-  { title: 'Protein Coffee',  ratio_image: '/images/ratios/protein-coffee.svg',  href: '/drinks/protein-coffee',  meta: '+420K', level: 'Seeker' as const },
-  { title: 'Pistachio Latte', ratio_image: '/images/ratios/pistachio-latte.svg', href: '/drinks/pistachio-latte', meta: '+185K', level: 'Seeker' as const },
-  { title: 'Hojicha Latte',   ratio_image: '/images/ratios/hojicha-latte.svg',   href: '/drinks/hojicha-latte',   meta: '+155K', level: 'Navigator' as const },
+  { title: 'Protein Coffee',  ratio_image: '/images/ratios/protein-coffee-ratio-diagram.svg',  href: '/drinks/protein-coffee',  meta: '+420K', level: 'Seeker' as const },
+  { title: 'Pistachio Latte', ratio_image: '/images/ratios/pistachio-latte-ratio-diagram.svg', href: '/drinks/pistachio-latte', meta: '+185K', level: 'Seeker' as const },
+  { title: 'Hojicha Latte',   ratio_image: '/images/ratios/hojicha-latte-ratio-diagram.svg',   href: '/drinks/hojicha-latte',   meta: '+155K', level: 'Navigator' as const },
 ]
 
 const risingTable = [
@@ -119,9 +119,23 @@ function tagStyle(tag: string) {
   }
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Discovery', item: 'https://javahatch.com/discovery' },
+  ],
+}
+
 export default function DiscoveryPage() {
   return (
-    <div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div>
       {/* 1. Hero */}
       <PageHero
         src="/images/discover-hero.jpg"
@@ -485,5 +499,6 @@ export default function DiscoveryPage() {
         ]}
       />
     </div>
+    </>
   )
 }

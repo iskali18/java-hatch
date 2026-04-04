@@ -2,7 +2,7 @@
 title: Spanish Latte
 slug: spanish-latte
 hero_image: /images/drinks/spanish-latte.jpg
-ratio_alt: "Diagram showing a Spanish latte: sweetened condensed milk at the base, espresso in the middle, steamed milk on top"
+ratio_alt: "Cross-section diagram of a Spanish latte build: thick sweetened condensed milk at the base, a double shot of espresso in the middle, and textured steamed milk on top."
 summary_one_liner: "A latte made with sweetened condensed milk—naturally sweeter and smoother than a standard latte without needing syrup."
 seo_title: "What Does a Spanish Latte Taste Like? Ingredients and Ratios"
 seo_description: "Discover what a Spanish latte tastes like, what’s in it (condensed milk), and how it differs from a regular latte."
@@ -74,7 +74,7 @@ Adding an extra shot balances the sweetness of the condensed milk if you want th
 
 **Temperature**
 
-The iced version highlights the layered presentation. Hot versions are also common but resemble a traditional latte with added richness. For hot versions, milk is typically steamed to around 140–150°F (60–65°C), which keeps the texture smooth and brings out natural sweetness without overheating the milk.
+The iced version highlights the layered presentation. Hot versions are also common but resemble a traditional latte with added richness. For hot versions, milk is typically steamed to around **140–150°F (60–65°C)**, which keeps the texture smooth and brings out natural sweetness without overheating the milk.
 
 **Milk**
 

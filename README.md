@@ -90,11 +90,11 @@ javahatch/
 ├── public/
 │   └── images/
 │       ├── ratios/              # SVG ratio graphics
-│       │   ├── latte.svg
-│       │   ├── cappuccino.svg
-│       │   ├── mocha.svg
-│       │   ├── flat-white.svg
-│       │   └── cold-brew.svg
+│       │   ├── latte-ratio-diagram.svg
+│       │   ├── cappuccino-ratio-diagram.svg
+│       │   ├── mocha-ratio-diagram.svg
+│       │   ├── flat-white-ratio-diagram.svg
+│       │   └── cold-brew-ratio-diagram.svg
 │       └── drinks/              # Drink photos (add your own)
 │
 └── tailwind.config.js           # Coffee-themed color palette
@@ -113,7 +113,7 @@ strength: mild|medium|strong
 texture: creamy|balanced|bold
 served: hot|iced|both
 hero_image: /images/drinks/latte.jpg
-ratio_image: /images/ratios/latte.svg
+ratio_image: /images/ratios/latte-ratio-diagram.svg
 summary_one_liner: Brief description
 seo_description: SEO meta description
 try_next: [cappuccino, flat-white]

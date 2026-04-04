@@ -1,5 +1,10 @@
-<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svgTitle svgDesc">
+
   <!-- Matcha Latte: vibrant green tea with milk -->
+
+  <title id="svgTitle">Matcha Latte Ratio Diagram</title>
+
+  <desc id="svgDesc">Visual build of a matcha latte showing a base of whisked green tea powder, a center of steamed milk, and a top layer of milk foam.</desc>
   
   <!-- Foam -->
   <rect x="15" y="10" width="70" height="22" fill="#FBF7F0"/>

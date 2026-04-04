@@ -8,6 +8,15 @@ export const metadata = {
     'Explore café drinks by experience level. Start with familiar drinks, then branch out when you\u2019re ready.',
 }
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Café Journey', item: 'https://javahatch.com/cafe-journey' },
+  ],
+}
+
 export default function CafeJourneyPage() {
   const HIDDEN_FROM_JOURNEY = ['vanilla-latte', 'oat-latte', 'iced-latte', 'iced-oat-latte', 'pistachio-latte']
 
@@ -16,7 +25,12 @@ export default function CafeJourneyPage() {
   const adventurerDrinks = getDrinksByLevel('adventurer')
 
   return (
-    <div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div>
 
       {/* Hero */}
       <section className="relative h-[340px] overflow-hidden">
@@ -61,5 +75,6 @@ export default function CafeJourneyPage() {
 
       </div>
     </div>
+    </>
   )
 }

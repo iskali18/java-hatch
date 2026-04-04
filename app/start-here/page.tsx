@@ -58,9 +58,23 @@ const levels = [
   },
 ]
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
+    { '@type': 'ListItem', position: 2, name: 'Start Here', item: 'https://javahatch.com/start-here' },
+  ],
+}
+
 export default function StartHerePage() {
   return (
-    <div>
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <div>
 
       {/* Hero */}
       <PageHero
@@ -448,7 +462,7 @@ export default function StartHerePage() {
             <figure className="mx-auto w-[180px] sm:w-[200px] md:w-[220px] text-center">
 
               <Image
-                src="/images/ratios/spanish-latte.svg"
+                src="/images/ratios/spanish-latte-ratio-diagram.svg"
                 alt="Diagram showing the proportions of a Spanish latte with espresso, milk, and condensed milk"
                 width={400}
                 height={600}
@@ -522,5 +536,6 @@ export default function StartHerePage() {
       />
 
     </div>
+    </>
   )
 }

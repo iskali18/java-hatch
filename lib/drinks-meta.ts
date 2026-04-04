@@ -26,7 +26,7 @@ export interface DrinkMeta {
   texture:       Texture
   served:        Served
   base:          Base
-  ratio_image?:  string         // path to SVG, e.g. "/images/ratios/latte.svg"
+  ratio_image?:  string         // path to SVG, e.g. "/images/ratios/latte-ratio-diagram.svg"
   has_page:      boolean        // false = drink exists in compare data only; no /drinks/ page yet
 }
 
@@ -44,7 +44,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot espresso over cold ice cream',
     base:        'Coffee',
-    ratio_image: '/images/ratios/affogato.svg',
+    ratio_image: '/images/ratios/affogato-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -55,7 +55,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/americano.svg',
+    ratio_image: '/images/ratios/americano-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -67,7 +67,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cappuccino.svg',
+    ratio_image: '/images/ratios/cappuccino-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -78,7 +78,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/caramel-macchiato.svg',
+    ratio_image: '/images/ratios/caramel-macchiato-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -90,7 +90,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'crisp',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/cascara-tea.svg',
+    ratio_image: '/images/ratios/cascara-tea-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -101,7 +101,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/chai-latte.svg',
+    ratio_image: '/images/ratios/chai-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -112,7 +112,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'smooth',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cold-brew.svg',
+    ratio_image: '/images/ratios/cold-brew-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -124,7 +124,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'velvety',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cortado.svg',
+    ratio_image: '/images/ratios/cortado-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -135,7 +135,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/dirty-chai.svg',
+    ratio_image: '/images/ratios/dirty-chai-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -146,7 +146,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/drip-coffee.svg',
+    ratio_image: '/images/ratios/drip-coffee-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -157,7 +157,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot',
     base:        'Tea',
-    ratio_image: '/images/ratios/english-breakfast-tea.svg',
+    ratio_image: '/images/ratios/english-breakfast-tea-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -169,7 +169,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'heavy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/espresso.svg',
+    ratio_image: '/images/ratios/espresso-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -180,7 +180,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'silky',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/flat-white.svg',
+    ratio_image: '/images/ratios/flat-white-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -192,7 +192,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/hojicha-latte.svg',
+    ratio_image: '/images/ratios/hojicha-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -203,7 +203,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/hot-chocolate.svg',
+    ratio_image: '/images/ratios/hot-chocolate-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -214,7 +214,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'crisp',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/iced-coffee.svg',
+    ratio_image: '/images/ratios/iced-coffee-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -225,7 +225,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'crisp',
     served:      'iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/iced-tea.svg',
+    ratio_image: '/images/ratios/iced-tea-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -237,7 +237,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/latte.svg',
+    ratio_image: '/images/ratios/latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -248,7 +248,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/london-fog.svg',
+    ratio_image: '/images/ratios/london-fog-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -260,7 +260,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/macchiato.svg',
+    ratio_image: '/images/ratios/macchiato-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -272,7 +272,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/masala-chai.svg',
+    ratio_image: '/images/ratios/masala-chai-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -284,7 +284,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/matcha-latte.svg',
+    ratio_image: '/images/ratios/matcha-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -295,7 +295,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/mocha.svg',
+    ratio_image: '/images/ratios/mocha-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -306,7 +306,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'velvety',
     served:      'cold',
     base:        'Coffee',
-    ratio_image: '/images/ratios/nitro-cold-brew.svg',
+    ratio_image: '/images/ratios/nitro-cold-brew-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -317,7 +317,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/pour-over.svg',
+    ratio_image: '/images/ratios/pour-over-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -328,7 +328,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/red-eye.svg',
+    ratio_image: '/images/ratios/red-eye-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -340,7 +340,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'heavy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/ristretto.svg',
+    ratio_image: '/images/ratios/ristretto-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -352,7 +352,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/rooibos-latte.svg',
+    ratio_image: '/images/ratios/rooibos-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -363,7 +363,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/thai-iced-tea.svg',
+    ratio_image: '/images/ratios/thai-iced-tea-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -374,7 +374,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/vanilla-latte.svg',
+    ratio_image: '/images/ratios/vanilla-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -386,7 +386,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'heavy',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/vietnamese-iced-coffee.svg',
+    ratio_image: '/images/ratios/vietnamese-iced-coffee-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -398,7 +398,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'crisp',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/yerba-mate.svg',
+    ratio_image: '/images/ratios/yerba-mate-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -409,7 +409,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/iced-latte.svg',
+    ratio_image: '/images/ratios/iced-latte-ratio-diagram.svg',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -421,7 +421,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'smooth',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/iced-oat-latte.svg',
+    ratio_image: '/images/ratios/iced-oat-latte-ratio-diagram.svg',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -433,7 +433,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/pistachio-latte.svg',
+    ratio_image: '/images/ratios/pistachio-latte-ratio-diagram.svg',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -445,7 +445,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/oat-latte.svg',
+    ratio_image: '/images/ratios/oat-latte-ratio-diagram.svg',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -457,7 +457,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/protein-coffee.svg',
+    ratio_image: '/images/ratios/protein-coffee-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -468,7 +468,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/spanish-latte.svg',
+    ratio_image: '/images/ratios/spanish-latte-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -479,7 +479,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/steamer.svg',
+    ratio_image: '/images/ratios/steamer-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -490,7 +490,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/babyccino.svg',
+    ratio_image: '/images/ratios/babyccino-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -501,7 +501,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/lavender-steamer.svg',
+    ratio_image: '/images/ratios/lavender-steamer-ratio-diagram.svg',
     has_page:    true,
   },
   {
@@ -513,7 +513,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/turmeric-latte.svg',
+    ratio_image: '/images/ratios/turmeric-latte-ratio-diagram.svg',
     has_page:    true,
   },
 ]
@@ -532,7 +532,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/lungo.svg',
+    ratio_image: '/images/ratios/lungo-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -543,7 +543,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/bubble-tea.svg',
+    ratio_image: '/images/ratios/bubble-tea-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -555,7 +555,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cafe-au-lait.svg',
+    ratio_image: '/images/ratios/cafe-au-lait-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -567,7 +567,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/macchiato.svg',
+    ratio_image: '/images/ratios/macchiato-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -579,7 +579,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/latte-macchiato.svg',
+    ratio_image: '/images/ratios/latte-macchiato-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -590,7 +590,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/milk-tea.svg',
+    ratio_image: '/images/ratios/milk-tea-ratio-diagram.svg',
     has_page:    false,
   },
   {
@@ -602,7 +602,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'heavy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/turkish-coffee.svg',
+    ratio_image: '/images/ratios/turkish-coffee-ratio-diagram.svg',
     has_page:    false,
   },
 ]
