@@ -1,4 +1,7 @@
 import Link from 'next/link'
+import Image from 'next/image'
+import { getDrinkBySlug } from '@/lib/content'
+import DrinkCard from '@/components/DrinkCard'
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -46,10 +49,6 @@ const breadcrumbSchema = {
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
   ],
 }
-import Image from 'next/image'
-import { getDrinkBySlug } from '@/lib/content'
-import DrinkCard from '@/components/DrinkCard'
-
 export default async function HomePage() {
   const featuredSlugs = ['latte', 'chai-latte', 'flat-white', 'matcha-latte', 'cortado', 'cold-brew']
   const popularDrinks = (await Promise.all(featuredSlugs.map((s) => getDrinkBySlug(s)))).filter(Boolean)
@@ -66,7 +65,7 @@ export default async function HomePage() {
       />
       <div>
       {/* 1. Hero */}
-      <section className="relative h-[380px] overflow-hidden">
+      <section className="relative h-[500px] sm:h-[380px] overflow-hidden">
         <Image
           src="/images/modern-cafe-latte-art-microfoam.jpg"
           alt="Overhead view of a velvety caffe latte with microfoam art in a dark ceramic mug, illustrating a perfectly prepared espresso-based drink on a wooden café table."
@@ -74,39 +73,39 @@ export default async function HomePage() {
           className="object-cover"
           priority
         />
-        <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50">
+        <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50 hidden sm:block">
           Photo: Zoe on Unsplash
         </p>
         <div className="relative z-10 h-full flex items-center justify-center bg-espresso/50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
+            <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
                 Your Guide to the Modern Café Menu
             </h1>
 
-            <p className="text-xl text-white mb-8 max-w-2xl mx-auto font-medium drop-shadow-[0_1px_5px_rgba(0,0,0,0.6)]">
+            <p className="text-base sm:text-xl text-white mb-6 max-w-2xl mx-auto font-medium drop-shadow-[0_1px_5px_rgba(0,0,0,0.6)]">
               Understand coffee, tea, and specialty drinks. No snobbery required.
             </p>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
 
               <Link
                 href="/cafe-journey"
-                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition"
+                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition w-[220px]"
               >
                 Browse Drinks
               </Link>
 
               <Link
                 href="/compare"
-                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition"
+                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition w-[220px]"
               >
                 Compare Drinks
               </Link>
 
               <Link
                 href="/start-here"
-                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition"
+                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition w-[220px]"
               >
                 Start Here
               </Link>
@@ -245,7 +244,7 @@ export default async function HomePage() {
             Choose what sounds most like you:
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
 
             <div className="flex items-start gap-4 bg-white border border-stone-200 rounded-xl px-7 py-5 text-left flex-1">
               <span className="text-2xl shrink-0">☕</span>
@@ -366,7 +365,7 @@ export default async function HomePage() {
           Start with a guided path or dive straight into the drink library.
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+        <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
 
           <Link
             href="/cafe-journey"
