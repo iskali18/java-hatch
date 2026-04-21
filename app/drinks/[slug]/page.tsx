@@ -53,6 +53,21 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
     ],
   }
 
+  const faqSchema = drink.faq?.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: drink.faq.map((item: { question: string; answer: string }) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
+      }
+    : null
+
   const tryNextDrinks = drink.try_next 
     ? (await Promise.all(
         drink.try_next.map(async (s: string) => {
@@ -76,6 +91,14 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
           __html: JSON.stringify(breadcrumbSchema),
         }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(faqSchema),
+          }}
+        />
+      )}
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 

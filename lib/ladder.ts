@@ -3,7 +3,7 @@ export const LADDER = {
     label: "Seeker",
     order: 1,
     emoji: "🌱",
-    description: "Comfortable, approachable drinks that build confidence ordering at cafés",
+    description: "Approachable, easy-to-order drinks that build confidence at cafés",
     color: {
       DEFAULT: "#10B981",
       light: "#D1FAE5",
@@ -14,7 +14,7 @@ export const LADDER = {
     label: "Navigator",
     order: 2,
     emoji: "🧭",
-    description: "Balanced drinks that reveal ratio, preparation, and texture",
+    description: "Balanced drinks that highlight espresso ratio, preparation, and texture",
     color: {
       DEFAULT: "#D97706",
       light: "#FEF3C7",
@@ -25,7 +25,7 @@ export const LADDER = {
     label: "Adventurer",
     order: 3,
     emoji: "🚀",
-    description: "Bold or distinctive drinks that explore brewing methods and intensity",
+    description: "Bold or distinctive drinks that showcase brewing methods and stronger coffee intensity",
     color: {
       DEFAULT: "#7C3AED",
       light: "#EDE9FE",

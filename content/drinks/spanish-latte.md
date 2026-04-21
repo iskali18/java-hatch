@@ -3,11 +3,18 @@ title: Spanish Latte
 slug: spanish-latte
 hero_image: /images/drinks/spanish-latte.jpg
 ratio_alt: "Cross-section diagram of a Spanish latte build: thick sweetened condensed milk at the base, a double shot of espresso in the middle, and textured steamed milk on top."
-summary_one_liner: "A latte made with sweetened condensed milk—naturally sweeter and smoother than a standard latte without needing syrup."
+summary_one_liner: "An espresso drink made with milk and sweetened condensed milk, making it sweeter and richer than a standard latte."
 seo_title: "What Does a Spanish Latte Taste Like? Ingredients and Ratios"
 seo_description: "Discover what a Spanish latte tastes like, what’s in it (condensed milk), and how it differs from a regular latte."
 try_next: [vietnamese-iced-coffee,latte]
 ratio_caption: "Spanish Latte proportions (top to bottom: milk foam, milk, espresso, condensed milk)"
+faq:
+  - question: "What does a Spanish latte taste like?"
+    answer: "A Spanish latte is smooth and creamy with a sweetness that feels built into the drink rather than added on top. The espresso flavor is present but softer than in a standard latte."
+  - question: "Is a Spanish latte the same as Vietnamese iced coffee?"
+    answer: "No. Both use sweetened condensed milk, but Vietnamese iced coffee uses a much stronger robusta coffee base brewed through a phin filter. A Spanish latte uses espresso, making it lighter in flavor."
+  - question: "Is a Spanish latte just a latte with sugar?"
+    answer: "Not exactly. Condensed milk adds both sweetness and a richer, creamier texture. It is thicker than simply adding sugar or syrup to a latte."
 ---
 
 ## What It Is

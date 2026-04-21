@@ -3,11 +3,18 @@ title: Matcha Latte
 slug: matcha-latte
 hero_image: /images/drinks/matcha-latte.jpg
 ratio_alt: "Technical build diagram of a matcha latte showing the ratio of whisked green tea powder at the base, steamed milk in the center, and milk foam on top."
-summary_one_liner: Whisked green tea powder with steamed milk—earthy, smooth, and naturally vibrant.
+summary_one_liner: "A tea-based drink made with matcha (powdered green tea) and milk — contains no coffee and has a more earthy flavor than typical café drinks."
 seo_title: "What Is a Matcha Latte? Taste, Caffeine, and How It’s Made"
 seo_description: Learn what a matcha latte is, how it differs from regular green tea, and why its preparation changes flavor and caffeine experience.
 try_next: [chai-latte, latte]
 ratio_caption: "Matcha Latte proportions (top to bottom: milk foam, milk, matcha)"
+faq:
+  - question: "Is there coffee in a matcha latte?"
+    answer: "No. A matcha latte is entirely tea-based, made from finely ground green tea powder whisked into steamed milk. It does not contain espresso or coffee unless ordered as a dirty matcha."
+  - question: "What does a matcha latte taste like?"
+    answer: "A matcha latte is smooth, creamy, and vegetal with a fresh green tea flavor. Many people notice a natural sweetness and a subtle savory depth often described as umami."
+  - question: "Is a matcha latte caffeinated?"
+    answer: "Yes. A 250 ml serving typically contains 60–80 mg of caffeine depending on the amount of matcha used."
 
 ---
 
