@@ -3,7 +3,7 @@ title: Ube Latte
 seo_title: "What Is an Ube Latte? Taste, Color, and How to Order"
 slug: ube-latte
 hero_image: /images/drinks/ube-latte.jpg
-summary_one_liner: "An ube latte is a naturally purple drink made from ube — a sweet Filipino purple yam — combined with milk and naturally caffeine-free, unlike coffee or tea-based lattes."
+summary_one_liner: "A naturally purple drink made from ube — a sweet Filipino purple yam — combined with milk and naturally caffeine-free, unlike coffee or tea-based lattes."
 seo_description: "What is an ube latte? Learn what ube tastes like, why it's purple, whether it contains caffeine, and how to order one at a café."
 try_next: [matcha-latte, chai-latte]
 ratio_caption: "Ube Latte proportions (top to bottom: milk foam, milk, ube)"
