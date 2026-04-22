@@ -1,0 +1,27 @@
+<svg viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svgTitle svgDesc">
+
+  <!-- Ube Latte: creamy purple yam with steamed milk -->
+
+  <title id="svgTitle">Ube Latte Ratio Diagram</title>
+
+  <desc id="svgDesc">Visual build of an ube latte showing a base of ube purple yam, a center of steamed milk, and a top layer of milk foam.</desc>
+
+  <!-- Foam -->
+  <rect x="15" y="10" width="70" height="22" fill="#FBF7F0"/>
+
+  <!-- JavaHatch Line -->
+  <rect x="15" y="32" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Steamed Milk -->
+  <rect x="15" y="34" width="70" height="110" fill="#F5E6D3"/>
+
+  <!-- JavaHatch Line -->
+  <rect x="15" y="144" width="70" height="2" fill="#C6A46A"/>
+
+  <!-- Ube (deep purple) -->
+  <rect x="15" y="146" width="70" height="54" fill="#7B2FBE"/>
+
+  <!-- Cup outline -->
+  <path d="M 15 10 L 15 200 L 85 200 L 85 10 Z" fill="none" stroke="#3D2817" stroke-width="2"/>
+
+</svg>

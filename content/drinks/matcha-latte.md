@@ -30,6 +30,9 @@ Because the entire tea leaf is ground into a powder and whisked into the drink, 
 
 Served hot, matcha feels calm and grounding. Served iced, it becomes bright and refreshing while keeping its creamy texture.
 
+> **Compare matcha and hojicha side by side:** [Matcha Latte vs Hojicha Latte](/compare/matcha-latte-vs-hojicha-latte).
+
+
 ### 💡 Behind the Cup
 
 Most tea — and coffee — is made through extraction, where water pulls flavor from leaves or grounds and then leaves them behind.
@@ -120,6 +123,10 @@ The vibrant color comes from shade-grown tea leaves. Bright green usually signal
 Matcha often feels different from coffee, even though it contains caffeine. That’s because it also contains **L-theanine** (*el-THEE-uh-neen*), a naturally occurring compound in tea.
 
 The presence of L-theanine leads to a more gradual caffeine release compared to the quicker spike of espresso. This results in a steadier, more sustained energy often described as a **focused calm** — alertness without the jittery crash.
+
+## Compare
+
+Compare matcha and hojicha side by side: **[Matcha Latte vs Hojicha Latte](/compare/matcha-latte-vs-hojicha-latte)**.
 
 ## Try Next
 

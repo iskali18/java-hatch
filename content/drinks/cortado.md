@@ -8,6 +8,17 @@ seo_title: "What Is a Cortado? The 1:1 Espresso and Milk Ratio Explained"
 seo_description: "Discover the cortado: a balanced drink made with equal parts espresso and steamed milk. Learn the taste profile, how to order, and how it differs from a latte."
 try_next: [flat-white, americano]
 ratio_caption: "Cortado proportions (top to bottom: milk, espresso)"
+faq:
+  - question: "Is a cortado stronger than a latte?"
+    answer: "Yes, in terms of flavor. Both typically use a double shot of espresso, but a cortado uses much less milk, so the coffee flavor comes through more clearly and feels more intense."
+  - question: "What is the difference between a cortado and a flat white?"
+    answer: "A cortado is smaller (4–5 oz) with equal parts espresso and lightly steamed milk. A flat white is larger (5–6 oz) with more milk and a velvety microfoam layer. A cortado tastes stronger because it contains less milk."
+  - question: "How much caffeine does a cortado have?"
+    answer: "A standard cortado uses a double shot of espresso, typically containing 60–120 mg of caffeine. Because it is a small drink, the caffeine is more concentrated than in larger milk-based drinks."
+  - question: "Is a cortado served hot or cold?"
+    answer: "A cortado is traditionally served hot. It is a small, quick drink where the milk is lightly steamed to soften the espresso without masking its flavor. Some cafés will make an iced version, but it is not the traditional preparation."
+  - question: "What does a cortado taste like?"
+    answer: "A cortado is balanced and coffee-forward. The espresso flavor is clear and present, while the equal part of steamed milk softens the intensity and adds a light creaminess."
 ---
 
 ## What It Tastes Like

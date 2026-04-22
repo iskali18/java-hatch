@@ -1,3 +1,4 @@
+import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { getDrinkBySlug } from '@/lib/content'
@@ -148,15 +149,15 @@ export default async function HomePage() {
         <div className="flex flex-col md:flex-row items-center justify-center gap-4">
 
           {(['seeker', 'navigator', 'adventurer'] as const).map((level, i) => (
-            <>
+            <React.Fragment key={level}>
               {i > 0 && (
-                <div key={`arrow-${level}`} className="hidden md:flex items-center justify-center w-8 shrink-0">
+                <div className="hidden md:flex items-center justify-center w-8 shrink-0">
                   <svg className="w-6 h-6 text-roasted-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                   </svg>
                 </div>
               )}
-              <Link key={level} href={`/cafe-journey#${level}`} className="group">
+              <Link href={`/cafe-journey#${level}`} className="group">
                 <div className="w-56 h-56 rounded-full border-4 border-roasted-gold bg-white flex flex-col items-center justify-center text-center p-8 transition-all duration-200 hover:shadow-xl hover:scale-105">
                   <span className="text-4xl mb-3">{LADDER[level].emoji}</span>
                   <span className={`text-lg font-bold text-${level} mb-2`}>{LADDER[level].label}</span>
@@ -165,7 +166,7 @@ export default async function HomePage() {
                   </p>
                 </div>
               </Link>
-            </>
+            </React.Fragment>
           ))}
 
         </div>

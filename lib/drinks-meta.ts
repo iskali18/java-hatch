@@ -516,6 +516,18 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     ratio_image: '/images/ratios/turmeric-latte-ratio-diagram.svg',
     has_page:    true,
   },
+  {
+    slug:        'ube-latte',
+    name:        'Ube Latte',
+    pronunciation: 'OO-beh',
+    level:       'adventurer',
+    strength:    'none',
+    texture:     'creamy',
+    served:      'hot or iced',
+    base:        'Milk',
+    ratio_image: '/images/ratios/ube-latte-ratio-diagram.svg',
+    has_page:    true,
+  },
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
