@@ -1,13 +1,13 @@
 ---
 title: Mazagran
-seo_title: "What Is a Mazagran? The Original Iced Coffee, Explained"
+seo_title: "What Is a Mazagran? Lemon Iced Coffee, Explained"
 slug: mazagran
 hero_image: /images/drinks/mazagran.jpg
 hero_alt: "Iced black coffee with a lemon slice garnish in a clear glass."
-hero_caption: "Lemon gives Mazagran a sharp, citrus-forward flavor."
+hero_caption: "Lemon gives Mazagran a sharper, citrus-forward flavor."
 hero_credit: "Zachary Keimig on Unsplash"
 ratio_alt: "Diagram showing strong coffee or espresso poured over ice and lemon juice in a tall glass, with the citrus tinting the dark coffee a lighter amber."
-summary_one_liner: "A cold coffee drink made with strong coffee or espresso, lemon, and ice — tart, citrusy, and one of the earliest iced coffee preparations on record."
+summary_one_liner: "A cold coffee drink made with strong coffee or espresso, lemon, and ice — tart, citrusy, and linked to some of the earliest iced coffee traditions."
 seo_description: "What is a Mazagran? Learn how lemon and coffee combine into a tart, refreshing cold drink, where it comes from, and how to order it at a café."
 try_next: [espresso-tonic, iced-coffee]
 ratio_caption: "Mazagran proportions (top to bottom: lemon juice, coffee or espresso; ice throughout)"
@@ -30,9 +30,9 @@ The result is tart and citrusy, with a sharper edge than plain iced coffee. It i
 
 A Mazagran tastes tart, brisk, and coffee-forward. The lemon adds a clean citric brightness that sits next to the coffee's natural acidity rather than blending into it.
 
-The drink stays light. There is no milk to soften the coffee, and no carbonation to lift the aromatics. Instead, the cold and the lemon do the work — the chill flattens bitterness, and the citrus sharpens what is left.
+The drink stays light. There is no milk to soften the coffee, and no carbonation to lift the aromatics. Instead, the cold and the lemon do the work — the chill softens bitterness, while the citrus sharpens the coffee’s brighter notes.
 
-If you have had an [espresso tonic](/drinks/espresso-tonic), Mazagran will feel related but quieter. Both pair coffee with a bright, acidic element. Mazagran uses still water and more lemon; espresso tonic uses carbonation and quinine.
+If you have had an [espresso tonic](/drinks/espresso-tonic), Mazagran will feel related but quieter. Both pair coffee with a bright, acidic element. Mazagran is still and lemon-forward; espresso tonic is fizzy, bittersweet, and shaped by tonic water.
 
 ### 💡 Behind the Cup
 
@@ -49,7 +49,7 @@ It is often called one of the earliest iced coffee preparations on record. Wheth
 
 Mazagran is most common in Portuguese cafés, French cafés, and specialty shops with a focus on traditional drinks. If the café isn't familiar, you can describe it:
 
-"Strong coffee over ice with lemon, no milk."
+"Strong coffee over ice with lemon, served without milk."
 
 **With customization:**
 - "Mazagran with simple syrup, please."
@@ -95,7 +95,7 @@ Both drinks pair coffee with a bright, acidic element, but the mechanics differ:
 | Sweetness | Usually unsweetened or lightly sweetened | Tonic water is already sweet |
 
 **"Doesn't lemon curdle coffee?"**
-Lemon does not curdle coffee on its own. Curdling happens when acid meets dairy proteins, so a Mazagran made without milk is not at risk. If milk is added, the acid can cause separation.
+Lemon does not curdle black coffee on its own. Curdling happens when acid meets dairy proteins, so a Mazagran made without milk is not at risk. If milk is added, the acid can cause separation.
 
 **"Is it the same as a Portuguese Mazagran?"**
 The drink is especially associated with Portugal, where it is a common summer order. Portuguese versions are usually espresso-based, served in a tall glass over ice with lemon and sometimes sugar. Other countries serve it with brewed coffee instead.
@@ -105,7 +105,7 @@ A **250 ml (≈8.5 oz)** serving typically contains **~80–150 mg of caffeine**
 
 ## 📌 Good to Know
 
-The order in which the drink is built changes the flavor balance. Most cafés add ice, then lemon, then pour the coffee over the top. This lets the coffee cool quickly while the lemon settles into the bottom of the glass, ready to mix in as the drink is stirred.
+The order in which the drink is built can affect how quickly the lemon mixes into the coffee. Most cafés add ice, then lemon, then pour the coffee over the top. This lets the coffee cool quickly while the lemon settles into the bottom of the glass, ready to mix in as the drink is stirred.
 
 If sugar is being added, it dissolves better when stirred into the hot coffee before the coffee is poured over ice. Sugar added at the end tends to settle and not fully dissolve.
 
