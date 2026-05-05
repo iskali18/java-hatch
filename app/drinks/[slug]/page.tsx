@@ -1,5 +1,9 @@
 import { getDrinkBySlug, getDrinkBySlugOptional, getAllDrinks } from '@/lib/content'
 import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import Image from 'next/image'
+import fs from 'fs'
+import path from 'path'
 import DrinkQuickFacts from '@/components/DrinkQuickFacts'
 import TryNextLinks from '@/components/TryNextLinks'
 import CalloutBox from '@/components/CalloutBox'
@@ -13,8 +17,12 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
-  const drink = await getDrinkBySlug(slug) as any
-  
+  const drink = await getDrinkBySlugOptional(slug) as any
+
+  if (!drink) {
+    return { title: 'Drink not found' }
+  }
+
   return {
     title: drink.seo_title || drink.title,
     description: drink.seo_description || drink.summary_one_liner,
@@ -28,14 +36,30 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function DrinkPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
-  const drink = await getDrinkBySlug(slug) as any
+  const drink = await getDrinkBySlugOptional(slug) as any
+
+  // Guard: missing drink file → 404 instead of crash
+  if (!drink) {
+    notFound()
+  }
+
+  // Defensive defaults — protects against YAML errors or missing fields
+  const title = drink.title || 'Untitled Drink'
+  const contentHtml = drink.contentHtml || ''
+  const faqItems = Array.isArray(drink.faq) ? drink.faq : []
+  const tryNextSlugs = Array.isArray(drink.try_next) ? drink.try_next : []
+
+  // Only show hero if the image file actually exists on disk
+  const heroImageExists = drink.hero_image
+    ? fs.existsSync(path.join(process.cwd(), 'public', drink.hero_image))
+    : false
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: drink.seo_title || drink.title,
+    headline: drink.seo_title || title,
     description: drink.seo_description || drink.summary_one_liner,
-    image: drink.hero_image ? `https://javahatch.com${drink.hero_image}` : undefined,
+    image: heroImageExists ? `https://javahatch.com${drink.hero_image}` : undefined,
     author: {
       '@type': 'Organization',
       name: 'JavaHatch',
@@ -49,15 +73,15 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
       { '@type': 'ListItem', position: 2, name: 'Drinks', item: 'https://javahatch.com/cafe-journey' },
-      { '@type': 'ListItem', position: 3, name: drink.title },
+      { '@type': 'ListItem', position: 3, name: title },
     ],
   }
 
-  const faqSchema = drink.faq?.length
+  const faqSchema = faqItems.length
     ? {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
-        mainEntity: drink.faq.map((item: { question: string; answer: string }) => ({
+        mainEntity: faqItems.map((item: { question: string; answer: string }) => ({
           '@type': 'Question',
           name: item.question,
           acceptedAnswer: {
@@ -68,9 +92,9 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
       }
     : null
 
-  const tryNextDrinks = drink.try_next 
+  const tryNextDrinks = tryNextSlugs.length
     ? (await Promise.all(
-        drink.try_next.map(async (s: string) => {
+        tryNextSlugs.map(async (s: string) => {
           const d = await getDrinkBySlugOptional(s) as any
           return d ? { slug: s, title: d.title } : null
         })
@@ -104,10 +128,10 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
 
         {/* Page header — left-aligned per style guide */}
         <h1 className="text-4xl md:text-5xl font-bold text-espresso mb-3">
-          {drink.title}
+          {title}
         </h1>
         <p className="text-lg text-stone-600 mb-8 leading-relaxed">
-          {drink.summary_one_liner}
+          {drink.summary_one_liner || ''}
         </p>
 
         {/* Quick facts block */}
@@ -121,6 +145,36 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
           ratioAlt={drink.ratio_alt}
           ratioCaption={drink.ratio_caption}
         />
+
+        {/* Hero image — floats right inside article on desktop, full-width above article on mobile.
+            Aligns with top of article (matches article's mt-10 spacing).
+            Renders only if file actually exists in public/.
+            Caption and credit render below image when provided in frontmatter. */}
+        {heroImageExists && (
+          <div className="mt-10 md:float-right md:ml-8 md:mb-4 md:w-64">
+            <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-stone-100">
+              <Image
+                src={drink.hero_image}
+                alt={drink.hero_alt || title}
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 256px"
+              />
+            </div>
+            {(drink.hero_caption || drink.hero_credit) && (
+              <div className="mt-2 text-xs text-stone-500 leading-snug">
+                {drink.hero_caption && (
+                  <p className="italic">{drink.hero_caption}</p>
+                )}
+                {drink.hero_credit && (
+                  <p className={drink.hero_caption ? 'mt-1' : ''}>
+                    Photo: {drink.hero_credit}
+                  </p>
+                )}
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Main article content
             - prose-stone handles color
@@ -138,12 +192,12 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
             prose-strong:text-stone-900
             prose-ul:my-4 prose-li:text-stone-700 prose-li:my-1.5
             prose-img:rounded-xl prose-img:my-8 prose-img:mx-auto"
-          dangerouslySetInnerHTML={{ __html: drink.contentHtml }}
+          dangerouslySetInnerHTML={{ __html: contentHtml }}
         />
 
         {/* Regional callout */}
         {drink.regional_notes && (
-          <div className="mt-10">
+          <div className="mt-10 clear-both">
             <CalloutBox title="Regional Note" variant="note">
               <p className="text-sm">{drink.regional_notes}</p>
             </CalloutBox>
@@ -152,7 +206,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
 
         {/* Try next */}
         {tryNextDrinks.length > 0 && (
-          <div className="mt-12 pt-8 border-t border-stone-200">
+          <div className="mt-12 pt-8 border-t border-stone-200 clear-both">
             <TryNextLinks drinks={tryNextDrinks} />
           </div>
         )}
@@ -160,7 +214,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
         {/* Customize section */}
         <div className="mt-12 bg-stone-50 rounded-xl p-6 border border-stone-200">
           <h3 className="text-base font-semibold text-espresso mb-4">
-            Customize Your {drink.title}
+            Customize Your {title}
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <a

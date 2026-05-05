@@ -528,6 +528,29 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     ratio_image: '/images/ratios/ube-latte-ratio-diagram.svg',
     has_page:    true,
   },
+  {
+    slug:        'espresso-tonic',
+    name:        'Espresso Tonic',
+    level:       'navigator',
+    strength:    'medium',
+    texture:     'crisp',
+    served:      'iced',
+    base:        'Coffee',
+    ratio_image: '/images/ratios/espresso-tonic-ratio-diagram.svg',
+    has_page:    true,
+  },
+  {
+    slug:        'mazagran',
+    name:        'Mazagran',
+    pronunciation: 'mah-zah-GRAHN',
+    level:       'adventurer',
+    strength:    'medium',
+    texture:     'crisp',
+    served:      'iced',
+    base:        'Coffee',
+    ratio_image: '/images/ratios/mazagran-ratio-diagram.svg',
+    has_page:    true,
+  },
 ]
 
 // ─────────────────────────────────────────────────────────────────────────────
