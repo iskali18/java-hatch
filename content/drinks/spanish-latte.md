@@ -1,14 +1,16 @@
 ---
 title: Spanish Latte
+seo_title: "What Is a Spanish Latte? Taste, Ingredients, and How It Differs from a Latte"
 slug: spanish-latte
 hero_image: /images/drinks/spanish-latte.jpg
-ratio_alt: "Cross-section diagram of a Spanish latte build: thick sweetened condensed milk at the base, a double shot of espresso in the middle, and textured steamed milk on top."
+ratio_alt: "Cross-section diagram of a Spanish latte build: thick sweetened condensed milk at the base, espresso in the middle, and textured steamed milk on top."
 summary_one_liner: "An espresso drink made with milk and sweetened condensed milk, making it sweeter and richer than a standard latte."
-seo_title: "What Does a Spanish Latte Taste Like? Ingredients and Ratios"
 seo_description: "Discover what a Spanish latte tastes like, what’s in it (condensed milk), and how it differs from a regular latte."
 try_next: [vietnamese-iced-coffee,latte]
 ratio_caption: "Spanish Latte proportions (top to bottom: milk foam, milk, espresso, condensed milk)"
 faq:
+  - question: "What is a Spanish latte?"
+    answer: "A Spanish latte is an espresso drink made with espresso, steamed milk, and sweetened condensed milk. The condensed milk sweetens the drink and gives it a richer, creamier texture than a standard latte, with no flavored syrup needed."
   - question: "What does a Spanish latte taste like?"
     answer: "A Spanish latte is smooth and creamy with a sweetness that feels built into the drink rather than added on top. The espresso flavor is present but softer than in a standard latte."
   - question: "Is a Spanish latte the same as Vietnamese iced coffee?"
@@ -19,7 +21,7 @@ faq:
 
 ## What It Is
 
-A Spanish latte is an espresso drink made with **sweetened condensed milk** and steamed milk. It has a creamier texture and a more integrated sweetness than a standard latte.
+A Spanish latte is a sweetened espresso drink made with espresso, steamed milk, and **sweetened condensed milk**. The condensed milk adds natural sweetness and a richer texture than a standard latte, with no added syrup needed.
 
 ## What It Tastes Like
 
@@ -41,17 +43,23 @@ The typical build:
 
 The layers often remain visible before stirring, which makes the iced version particularly distinctive in a clear glass.
 
-Despite the name, Spanish latte does not have deep roots in Spanish café culture. The drink became widely popular across Southeast Asia—particularly in Singapore, Malaysia, and the Philippines—before appearing in specialty cafés globally. You may also see it called a **condensed milk latte** or **Singapore latte** depending on where you order.
+## Where Does the Spanish Latte Come From?
+
+Despite the name, the Spanish latte does not have deep roots in Spanish café culture. The modern Spanish latte is especially common on café menus in parts of Southeast Asia — including Singapore, Malaysia, and the Philippines — and has since appeared in specialty cafés globally.
+
+You may also see it called a **condensed milk latte** or **Singapore latte** depending on where you order. The "Spanish" name spread through Asian café culture and stuck, even though the drink is more closely associated with Southeast Asian menus than European ones.
+
+If you order a Spanish latte in Spain, you will likely receive a **Café con Leche**: equal parts espresso and scalded milk with no added sweetener. To get the condensed-milk version common in modern cafés, look for a **Café Bombón** instead.
 
 ## Spanish Latte vs Latte
 
 | Feature   | Spanish Latte                              | Latte                              |
 |----------|--------------------------------------------|------------------------------------|
 | Sweetness | Sweetened with condensed milk              | Typically unsweetened              |
-| Texture   | Creamy, sweetness integrated               | Light, layered                     |
+| Texture   | Creamy, sweetness integrated               | Smooth, milk-forward                    |
 | Flavor    | Sweetness and coffee are blended together  | Milk-forward with distinct espresso flavor |
 
-See a full breakdown of a classic [latte](/drinks/latte).
+See a full breakdown of a classic [latte](/drinks/latte), or compare them side by side: **[Spanish Latte vs Latte](/compare/spanish-latte-vs-latte)**.
 
 ## How to Order
 
@@ -85,7 +93,7 @@ The iced version highlights the layered presentation. Hot versions are also comm
 
 **Milk**
 
-Some cafés use condensed milk only, while others combine condensed milk with steamed milk or oat milk. Oat milk pairs well with the sweetness of condensed milk.
+Some cafés rely heavily on condensed milk for sweetness and body, while others balance it with steamed milk or oat milk.
 
 See [milk options](/make-it-yours/milk).
 
@@ -110,11 +118,7 @@ Not exactly. Condensed milk adds both sweetness and a different texture. It is t
 
 **"How sweet is it?"**
 
-A Spanish latte contains sugar because sweetened condensed milk is already sweetened. It is noticeably sweeter than an unsweetened latte—roughly similar to adding one or two pumps of syrup.
-
-**The "Spain" Variable**
-
-If you order a 'Spanish Latte' in Spain, you will likely receive a **Café con Leche**: equal parts espresso and scalded milk with no added sweetener. To get the condensed-milk version common in modern cafés, you must specifically look for a **Café Bombón**.
+A Spanish latte contains sugar because sweetened condensed milk is already sweetened. It is noticeably sweeter than an unsweetened latte — roughly similar to adding one or two pumps of syrup.
 
 **"Why is it called Spanish?"**
 
