@@ -82,7 +82,7 @@ You can—but then it becomes another drink:
 - **[Latte](/drinks/latte)** = espresso with more milk  
 
 **"How much caffeine does it have?"**  
-A **30–60 ml (≈1–2 oz)** serving typically contains **60–120 mg of caffeine**, depending on whether it’s a single or double shot.
+A **1–2 oz (≈30–60 ml)** serving typically contains **60–120 mg of caffeine**, depending on whether it's a single or double shot.
 
 ## 📌 Good to Know
 
