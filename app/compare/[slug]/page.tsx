@@ -41,13 +41,24 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
   const rightTitle = rightDrink?.title ?? formatTitleFromSlug(comparison.right_drink_slug)
 
   const publicRatioPath = (drinkSlug: string) => {
-    const abs = path.join(process.cwd(), 'public', 'images', 'ratios', `${drinkSlug}.svg`)
-    return fs.existsSync(abs) ? `/images/ratios/${drinkSlug}.svg` : null
+    const abs = path.join(process.cwd(), 'public', 'images', 'ratios', `${drinkSlug}-ratio-diagram.svg`)
+    return fs.existsSync(abs) ? `/images/ratios/${drinkSlug}-ratio-diagram.svg` : null
   }
 
   // Ratio SVG should render if an SVG exists, regardless of whether a drink page exists.
   const leftRatio = leftDrink?.ratio_image ?? publicRatioPath(comparison.left_drink_slug)
   const rightRatio = rightDrink?.ratio_image ?? publicRatioPath(comparison.right_drink_slug)
+
+  // Hero photo detection — check declared path in MD frontmatter, then verify file exists on disk.
+  const heroPhotoExists = (drink: any): boolean => {
+    if (!drink?.hero_image) return false
+    const abs = path.join(process.cwd(), 'public', drink.hero_image.replace(/^\//, ''))
+    return fs.existsSync(abs)
+  }
+
+  const leftPhotoOk = heroPhotoExists(leftDrink)
+  const rightPhotoOk = heroPhotoExists(rightDrink)
+  const showPhotosAtTop = leftPhotoOk && rightPhotoOk
 
   const cell = (v: any) => (v === undefined || v === null || v === '' ? '—' : v)
 
@@ -96,36 +107,88 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         <p className="text-lg text-stone-600 mb-10 leading-relaxed">{comparison.intro}</p>
       )}
 
-      {/* Side-by-side SVG diagrams */}
-      <div className="flex items-end justify-center gap-8 mb-12">
-        <div className="flex flex-col items-center gap-3">
-          <div className="w-24 h-36">{leftRatio ? (
-            <Image
-              src={leftRatio}
-              alt={`${leftTitle} ratio diagram`}
-              width={96}
-              height={144}
-              className="w-full h-full object-contain"
-            />
-          ) : null}</div>
-          <span className="text-base font-bold text-espresso">{leftTitle}</span>
+      {/* Which One Should You Order? — recommendation section, Featured Snippet target */}
+      {comparison.quick_answer && (
+        <div id="which-one-should-you-order" className="bg-cream/30 border border-stone-200 rounded-xl px-6 py-5 mb-12">
+          <h2 className="text-xl font-bold text-espresso mb-3">Which One Should You Order?</h2>
+          {comparison.quick_answer
+            .split(/\n\s*\n/)
+            .map((para: string, i: number) => (
+              <p
+                key={i}
+                className="text-base text-stone-700 leading-relaxed mb-3 last:mb-0"
+                dangerouslySetInnerHTML={{
+                  __html: para
+                    .trim()
+                    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'),
+                }}
+              />
+            ))}
         </div>
+      )}
 
-        <span className="text-2xl font-light text-stone-300 pb-8">vs</span>
+      {/* Top visual: hero photos if both available, else ratio diagrams */}
+      {showPhotosAtTop ? (
+        <div className="flex flex-col sm:flex-row items-center sm:items-start justify-center gap-6 sm:gap-8 mb-12">
+          <div className="flex flex-col items-center gap-3 w-full sm:w-auto sm:max-w-xs">
+            <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
+              <Image
+                src={leftDrink.hero_image}
+                alt={leftDrink.hero_alt ?? `${leftTitle}`}
+                width={256}
+                height={341}
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <span className="text-base font-bold text-espresso">{leftTitle}</span>
+          </div>
 
-        <div className="flex flex-col items-center gap-3">
-          <div className="w-24 h-36">{rightRatio ? (
-            <Image
-              src={rightRatio}
-              alt={`${rightTitle} ratio diagram`}
-              width={96}
-              height={144}
-              className="w-full h-full object-contain"
-            />
-          ) : null}</div>
-          <span className="text-base font-bold text-espresso">{rightTitle}</span>
+          <span className="text-2xl font-light text-stone-300 self-center sm:pt-32">vs</span>
+
+          <div className="flex flex-col items-center gap-3 w-full sm:w-auto sm:max-w-xs">
+            <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
+              <Image
+                src={rightDrink.hero_image}
+                alt={rightDrink.hero_alt ?? `${rightTitle}`}
+                width={256}
+                height={341}
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <span className="text-base font-bold text-espresso">{rightTitle}</span>
+          </div>
         </div>
-      </div>
+      ) : (
+        <div className="flex items-end justify-center gap-8 mb-12">
+          <div className="flex flex-col items-center gap-3">
+            <div className="w-24 h-36">{leftRatio ? (
+              <Image
+                src={leftRatio}
+                alt={`${leftTitle} ratio diagram`}
+                width={96}
+                height={144}
+                className="w-full h-full object-contain"
+              />
+            ) : null}</div>
+            <span className="text-base font-bold text-espresso">{leftTitle}</span>
+          </div>
+
+          <span className="text-2xl font-light text-stone-300 pb-8">vs</span>
+
+          <div className="flex flex-col items-center gap-3">
+            <div className="w-24 h-36">{rightRatio ? (
+              <Image
+                src={rightRatio}
+                alt={`${rightTitle} ratio diagram`}
+                width={96}
+                height={144}
+                className="w-full h-full object-contain"
+              />
+            ) : null}</div>
+            <span className="text-base font-bold text-espresso">{rightTitle}</span>
+          </div>
+        </div>
+      )}
 
       {/* Comparison Table */}
       <div className="mb-12 overflow-x-auto">
@@ -143,6 +206,38 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
               { label: 'Flavor Profile', a: comparison.flavor_a, b: comparison.flavor_b, cap: false },
               { label: 'Strength', a: leftDrink?.strength, b: rightDrink?.strength, cap: true },
               { label: 'Texture', a: leftDrink?.texture, b: rightDrink?.texture, cap: true },
+              ...(showPhotosAtTop ? [{
+                label: 'Drink ratio',
+                a: leftRatio ? (
+                  <div className="flex flex-col items-start gap-2">
+                    <Image
+                      src={leftRatio}
+                      alt={`${leftTitle} ratio diagram`}
+                      width={96}
+                      height={144}
+                      className="object-contain"
+                    />
+                    {leftDrink?.ratio_caption && (
+                      <p className="text-xs text-stone-500 italic">{leftDrink.ratio_caption}</p>
+                    )}
+                  </div>
+                ) : null,
+                b: rightRatio ? (
+                  <div className="flex flex-col items-start gap-2">
+                    <Image
+                      src={rightRatio}
+                      alt={`${rightTitle} ratio diagram`}
+                      width={96}
+                      height={144}
+                      className="object-contain"
+                    />
+                    {rightDrink?.ratio_caption && (
+                      <p className="text-xs text-stone-500 italic">{rightDrink.ratio_caption}</p>
+                    )}
+                  </div>
+                ) : null,
+                cap: false,
+              }] : []),
               { label: 'Best For', a: comparison.best_for_a, b: comparison.best_for_b, cap: false },
               {
                 label: 'JavaHatch Level',

@@ -1,20 +1,36 @@
 ---
 title: "Cold Brew vs Iced Coffee: What's the Difference?"
+seo_title: "Cold Brew vs Iced Coffee: What's the Difference? Caffeine, Acidity, Taste"
 slug: cold-brew-vs-iced-coffee
 seo_description: |
-  Understand the difference between cold brew and iced coffee flavor, caffeine levels, and acidity. Find out which cold coffee is best for a sensitive stomach.
+  Cold brew vs iced coffee — understand the difference in flavor, caffeine, and acidity. Find out which cold coffee is best for a sensitive stomach.
 left_drink_slug: cold-brew
 right_drink_slug: iced-coffee
 intro: |
-  While both drinks are served over ice, the methods used to create them result in very different experiences. The brewing temperature is what creates the biggest difference in flavor and texture.
+  Both drinks are served over ice, but they are brewed differently. Cold brew is steeped in cold water for hours, while iced coffee is brewed hot and then chilled. That difference changes the flavor, acidity, texture, and caffeine.
 prep_a: Coarse coffee grounds steeped in cold water for 12–24 hours. Never heated.
 prep_b: Brewed hot using traditional methods, then chilled or poured over ice.
 flavor_a: Smooth and low-acid — often perceived as slightly sweeter than hot-brewed coffee
-flavor_b: Bright and crisp — similar to traditional brewed coffee
+flavor_b: Brighter and more acidic — similar to hot-brewed coffee served cold
 best_for_a: People who prefer a smoother flavor or find hot coffee too acidic
 best_for_b: People who enjoy the brightness of traditional brewed coffee served cold
+quick_answer: |
+  Choose **cold brew** if you want coffee with lower acidity, a smoother flavor, and higher caffeine concentration. It usually tastes less sharp than regular iced coffee.
+
+  Choose **iced coffee** if you want brewed coffee served cold, with a lighter body and more of the brightness of hot-brewed coffee. It is often the lower-cost option at cafés.
 key_difference: |
   Cold brew is steeped in cold water for a long period, which produces a smoother, lower-acid coffee. Iced coffee is brewed hot and then cooled, preserving the brightness and acidity of a traditional cup.
+faq:
+  - question: "What is the difference between cold brew and iced coffee?"
+    answer: "Cold brew is coffee steeped in cold water for 12–24 hours, never heated. Iced coffee is brewed hot using traditional methods and then chilled. The brewing temperature creates very different drinks: cold brew is smoother and less acidic, while iced coffee retains the brightness of hot-brewed coffee."
+  - question: "Is cold brew stronger than iced coffee?"
+    answer: "Often, yes. For a standard 250 ml (≈8.5 oz) serving, cold brew typically contains about 120–180 mg of caffeine, while iced coffee usually contains about 80–120 mg. Cold brew can also taste stronger because it is often made as a concentrate and then diluted before serving."
+  - question: "Which has more caffeine, cold brew or iced coffee?"
+    answer: "Cold brew usually has more caffeine than iced coffee when compared at the same 250 ml (≈8.5 oz) serving size. Cold brew typically contains about 120–180 mg, while iced coffee usually contains about 80–120 mg, depending on brew strength and dilution."
+  - question: "Why is cold brew less acidic than iced coffee?"
+    answer: "Hot water extracts acidic compounds from coffee grounds quickly. Cold brew is never heated, so many of those compounds extract more slowly or not at all. The result is a smoother, less acidic drink — often easier on sensitive stomachs."
+  - question: "Which is better for a sensitive stomach, cold brew or iced coffee?"
+    answer: "Cold brew is generally easier on a sensitive stomach because it has lower acidity. The cold-water brewing process extracts less of the acidic compounds that can cause stomach discomfort, while iced coffee preserves the full acidity of hot-brewed coffee."
 choose_a:
   - "You prefer coffee that is less acidic or harsh"
   - "You enjoy a smooth profile without bitterness"
@@ -22,7 +38,7 @@ choose_a:
   - "You are looking for a higher caffeine concentration"
 choose_b:
   - "You want the familiar taste of a traditional breakfast blend"
-  - "You enjoy the bright, crisp notes of hot-brewed coffee"
+  - "You enjoy the bright notes of hot-brewed coffee"
   - "You prefer a lighter, more refreshing coffee texture"
   - "You want an option that is typically more budget-friendly"
 ---
@@ -35,9 +51,9 @@ The primary difference between these two drinks is the temperature of the water 
 
 **Iced coffee** is brewed hot, just like a standard cup of drip coffee. Once the extraction is complete, the coffee is either cooled in a refrigerator or poured directly over a large amount of ice. The use of hot water extracts more of the acids and aromatic compounds in the coffee, giving the drink a bright and crisp character similar to traditional brewed coffee.
 
-### Good to Know: The Nitro Variation
+## 📌 Good to Know
 
-When browsing a menu, you may see **Nitro Cold Brew** listed near these options. This is standard cold brew that has been infused with **nitrogen gas** through a pressurized tap.
+You may also see **nitro cold brew** on café menus. This is cold brew infused with nitrogen gas through a pressurized tap.
 
 The nitrogen does not significantly change the flavor of the coffee, but it creates a thicker, creamy texture and a cascading visual effect similar to a stout beer. Nitro cold brew is usually served **without ice** so the smooth, velvety texture remains intact.
 
@@ -49,16 +65,18 @@ The nitrogen does not significantly change the flavor of the coffee, but it crea
 
 ## Caffeine Content
 
-Both drinks provide a moderate caffeine lift, though the amounts vary based on how the café prepares them.
+For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
-- **Cold Brew** is often higher in caffeine because the long steeping process and higher coffee-to-water ratio create a concentrated base.
-- **Iced Coffee** usually contains a similar amount of caffeine as a standard hot coffee of the same size.
+- **Cold brew** typically contains **120–180 mg** of caffeine, depending on how concentrated it is and whether the café dilutes it before serving.
+- **Iced coffee** typically contains **80–120 mg** of caffeine in the same serving size, depending on brew strength.
+
+In real café sizes, cold brew is often served as a concentrate that may be diluted with water, milk, or ice. That means the total caffeine can vary more than iced coffee.
 
 ## How to Order
 
 Both options are standard at most cafés.
 
-**The Standard:**  
+**Simple version:**  
 "Can I get a cold brew, please?"  
 "Can I get an iced coffee, please?"
 
