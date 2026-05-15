@@ -3,6 +3,8 @@ title: Espresso Tonic
 seo_title: "What Is an Espresso Tonic? A Guide to Taste, Caffeine, and Ordering"
 slug: espresso-tonic
 hero_image: /images/drinks/espresso-tonic.jpg
+hero_alt: "Espresso tonic in a tall glass with ice, showing a dark espresso layer over clear tonic water."
+hero_caption: "Espresso tonic combines espresso, tonic water, and ice, often served layered before stirring."
 ratio_alt: "Diagram showing espresso poured over tonic water and ice in a tall glass, with dark espresso sitting on top of the clear, fizzy tonic."
 summary_one_liner: "Espresso poured over tonic water and ice — fizzy, bittersweet, and bright, with no alcohol despite the cocktail-style look."
 seo_description: "Learn what espresso tonic is, why it isn't alcoholic, and how tonic water lifts coffee's brighter, fruitier flavors. A simple guide to ordering at a café."

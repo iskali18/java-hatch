@@ -3,9 +3,9 @@ title: Mazagran
 seo_title: "What Is a Mazagran? Lemon Iced Coffee, Explained"
 slug: mazagran
 hero_image: /images/drinks/mazagran.jpg
-hero_alt: "Iced black coffee with a lemon slice garnish in a clear glass."
-hero_caption: "Lemon gives Mazagran a sharper, citrus-forward flavor."
-hero_credit: "Zachary Keimig on Unsplash"
+hero_alt: "Iced Mazagran coffee in a tall glass with citrus garnish, served over ice."
+hero_caption: "Mazagran is an iced coffee drink often served with lemon or citrus for a sharper coffee flavor."
+hero_credit:
 ratio_alt: "Diagram showing strong coffee or espresso poured over ice and lemon juice in a tall glass, with the citrus tinting the dark coffee a lighter amber."
 summary_one_liner: "A cold coffee drink made with strong coffee or espresso, lemon, and ice — tart, citrusy, and linked to some of the earliest iced coffee traditions."
 seo_description: "What is a Mazagran? Learn how lemon and coffee combine into a tart, refreshing cold drink, where it comes from, and how to order it at a café."
