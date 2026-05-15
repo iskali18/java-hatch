@@ -53,7 +53,7 @@ Sweetened condensed milk is thicker and denser than regular milk, and it contain
 
 The name "Spanish latte" can be misleading — it doesn't have deep roots in Spanish café culture the way café con leche does. The term is especially common on café menus in parts of Southeast Asia, including Singapore, Malaysia, and the Philippines, and has also appeared in Western specialty cafés. You may also see it called a "Singapore latte" or a "condensed milk latte" depending on the café.
 
-A Spanish latte is also distinct from a traditional Spanish **[café con leche](/drinks/cafe-con-leche)**, which uses scalded milk and may be sweetened separately rather than relying on condensed milk. The two drinks share the espresso-and-milk format but produce noticeably different flavors and textures.
+A Spanish latte is also distinct from a traditional Spanish **café con leche**, which uses scalded milk and may be sweetened separately rather than relying on condensed milk. The two drinks share the espresso-and-milk format but produce noticeably different flavors and textures.
 
 ## How Does a Spanish Latte Taste Compared to a Regular Latte?
 
