@@ -54,7 +54,7 @@ The intensity of the tea is controlled by steep time.
 ## Common Confusion
 
 **"Is English Breakfast the same as 'regular' black tea?"**  
-English Breakfast is a specific style of black tea blend. While it is the standard black tea in many cafés, other varieties like [Earl Grey](/drinks/earl-grey) or Darjeeling have very different flavor profiles.
+English Breakfast is a specific style of black tea blend. While it is the standard black tea in many cafés, other varieties like **Earl Grey** or Darjeeling have very different flavor profiles.
 
 **"What is the difference between English Breakfast and Earl Grey?"**  
 English Breakfast is a pure black tea blend. Earl Grey is a black tea flavored with bergamot oil, giving it a distinct citrus aroma and flavor.
