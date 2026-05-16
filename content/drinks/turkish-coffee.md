@@ -6,14 +6,14 @@ hero_image: /images/drinks/turkish-coffee.jpg
 hero_alt: "Small cup of Turkish coffee with foam on top, served with grounds settled at the bottom."
 hero_caption: "Turkish coffee is served small, bold, and unfiltered, with the grounds left to settle at the bottom of the cup."
 hero_credit:
-ratio_alt: "Diagram of Turkish coffee in a small demitasse-style cup, showing foam on top, coffee in the middle, and settled grounds at the bottom."
+ratio_alt: "Diagram of Turkish coffee in a small cup, with foam on top, coffee in the middle, and a settled layer of grounds at the bottom."
 summary_one_liner: "Small, bold coffee brewed with ultra-fine grounds in a cezve — served unfiltered, with the grounds settled at the bottom."
 seo_description: "What is Turkish coffee? Learn how it is brewed in a cezve, how much caffeine it has, why it tastes thicker than espresso, and how to order it."
 try_next: [espresso, americano]
-ratio_caption: "Turkish coffee in a small demitasse-style cup: foam on top, coffee in the middle, settled grounds at the bottom."
+ratio_caption: "Turkish Coffee proportions (top to bottom: foam, coffee, settled grounds)"
 faq:
   - question: "What is Turkish coffee?"
-    answer: "Turkish coffee is a method of preparing coffee where very finely ground coffee is heated with water in a small pot called a cezve, a long-handled coffee pot. It is served unfiltered, so the grounds settle at the bottom of the cup. The drink is concentrated, textured, and traditionally served without milk."
+    answer: "Turkish coffee is a method of preparing coffee where very finely ground coffee is heated with water in a small pot called a cezve. It is served unfiltered, so the grounds settle at the bottom of the cup. The drink is small, bold, and traditionally served without milk."
   - question: "How much caffeine is in Turkish coffee?"
     answer: "A typical 2 oz (≈60 ml) cup of Turkish coffee has about 40–60 mg of caffeine. Some cups may be closer to 50–70 mg depending on serving size, coffee dose, and preparation."
   - question: "Is Turkish coffee stronger than espresso?"
@@ -26,7 +26,7 @@ faq:
     answer: "The main differences are pressure and filtration. Espresso is brewed under high pressure through fine grounds in a tightly packed basket, with the grounds filtered out. Turkish coffee is heated slowly with ultra-fine grounds and water in a cezve, with the grounds poured directly into the cup."
 ---
 
-Turkish coffee is a concentrated coffee made by heating very finely ground coffee with water in a small pot called a **cezve** *(JEZ-vuh, a small long-handled coffee pot)* or **ibrik** *(IB-rik, another name often used for the same brewing pot)*. It is served unfiltered, so the grounds settle at the bottom of the cup, which gives the drink a thicker texture than drip coffee or espresso.
+Turkish coffee is a small, bold coffee made by heating very finely ground coffee with water in a small pot called a **cezve** *(JEZ-vuh)* or **ibrik**. It is served unfiltered, so the grounds settle at the bottom of the cup, which gives the drink a thicker texture than drip coffee or espresso.
 
 It is not a large coffee drink and it is usually served without milk. The serving is small, the flavor is concentrated, and the texture is very different from most café drinks.
 
@@ -50,7 +50,7 @@ Unlike espresso, Turkish coffee is not brewed under pressure. Unlike drip coffee
 
 The defining technical detail of Turkish coffee is the grind. The coffee must be ground into an ultra-fine, powder-like consistency — finer than espresso, closer to flour or confectioner's sugar.
 
-That fine grind helps create the drink's thick body, supports the foam on top, and allows the grounds to settle at the bottom of the cup. If the grind is too coarse, the drink may taste thinner, the foam may be weaker, and the grounds may feel gritty instead of settling into the smooth layer Turkish coffee is known for.
+This grind is what allows the foam to form on top and the grounds to settle smoothly at the bottom. If the grind is too coarse, the particles will float, the foam will not develop properly, and the texture will feel gritty instead of velvety.
 
 ## How Much Caffeine Is in Turkish Coffee?
 
@@ -87,7 +87,7 @@ Turkish coffee is served in a small cup, often on a saucer with a small glass of
 Sugar is added during brewing, not after. Choose your sweetness level when you order. Sade, az şekerli, orta şekerli, or çok şekerli.
 
 **Spice**
-Some preparations include a small amount of **cardamom** *(KAR-duh-mum, a warm citrusy spice often used in Middle Eastern coffee traditions)*. This is more common in some regions than others.
+Some preparations include a small amount of **cardamom** *(KAR-duh-mum)*, which adds a light citrusy aroma. This is more common in some regions than others.
 
 **Serving size**
 Turkish coffee is traditionally small. Asking for a larger cup usually means more coffee is brewed at the same ratio rather than a watered-down version.
@@ -101,10 +101,10 @@ Turkish coffee can taste stronger because it is unfiltered and has a heavier tex
 No. The grounds form a thick layer at the bottom of the cup and are not meant to be swallowed. Sip slowly from the top and stop before reaching the sediment.
 
 **When do you add sugar to Turkish coffee?**
-Sugar is usually added directly to the cezve with the cold water and coffee grounds before brewing. Because the drink is not usually stirred after pouring, adding sugar at the end would disturb the settled grounds and change the texture.
+Sugar must be added directly to the cezve with the cold water and coffee grounds before brewing. Because the drink is not stirred after pouring, sugar added at the end would disturb the settled grounds and change the texture.
 
 **Can you make Turkish coffee with regular coffee grounds?**
-Standard drip, pour-over, or French press grinds are too coarse. The grounds will not form a proper foam layer and will not settle smoothly, which changes both the texture and the flavor.
+Standard drip, pour-over, or French press grinds are usually too coarse. The grounds will not form a proper foam layer and will not settle smoothly, which changes both the texture and the flavor.
 
 **Does Turkish coffee have milk?**
 Traditional Turkish coffee does not have milk. Some modern cafés may offer variations, but the standard drink is coffee and water with optional sugar.
@@ -113,7 +113,7 @@ Traditional Turkish coffee does not have milk. Some modern cafés may offer vari
 
 Turkish coffee has a long history across the Middle East, Eastern Europe, and parts of Central Asia. It is associated with hospitality, slow conversation, and shared rituals. The drink is often served with a small glass of water and sometimes with a small sweet on the side.
 
-In some traditions, the grounds left in the cup are used for fortune-telling after the coffee is finished. While that is a cultural practice rather than part of the café experience, it reflects how central Turkish coffee is in the regions where it has been part of daily life and social tradition.
+In some traditions, the grounds left in the cup are used for fortune-telling after the coffee is finished. While that is a cultural practice rather than part of the café experience, it reflects how central Turkish coffee is in the regions where it originated.
 
 ## Try Next
 
