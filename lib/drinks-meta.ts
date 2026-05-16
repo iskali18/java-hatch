@@ -17,6 +17,15 @@ export type Level    = 'seeker' | 'navigator' | 'adventurer'
 export type Base     = 'Coffee' | 'Tea' | 'Milk'
 export type Served   = 'hot' | 'iced' | 'cold' | 'hot or iced' | 'hot or cold' | string
 
+// Caffeine level vocabulary (locked): None | Low | Medium | Medium-High | High
+// Ranges (based on caffeine_max):
+//   None: 0 mg
+//   Low: 1–50 mg
+//   Medium: 51–100 mg
+//   Medium-High: 101–150 mg
+//   High: 151+ mg
+export type CaffeineLevel = 'None' | 'Low' | 'Medium' | 'Medium-High' | 'High'
+
 export interface DrinkMeta {
   slug:          string
   name:          string
@@ -28,6 +37,15 @@ export interface DrinkMeta {
   base:          Base
   ratio_image?:  string         // path to SVG, e.g. "/images/ratios/latte-ratio-diagram.svg"
   has_page:      boolean        // false = drink exists in compare data only; no /drinks/ page yet
+  variant_of?:   string         // slug of parent drink, e.g. 'latte' for vanilla-latte
+
+  // Caffeine reference data — populated for drinks included in the /caffeine hub.
+  // Drinks without these fields are excluded from the hub.
+  caffeine_min?:    number        // mg, lower bound of typical range
+  caffeine_max?:    number        // mg, upper bound of typical range
+  caffeine_level?:  CaffeineLevel // matches caffeine_max via the ranges above
+  serving_label?:   string        // human-readable, e.g. "250 ml (≈8.5 oz)" or "5–6 oz (≈150–180 ml)"
+  why_varies?:      string        // short explanation, e.g. "Higher if made with a double shot"
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -45,6 +63,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot espresso over cold ice cream',
     base:        'Coffee',
     ratio_image: '/images/ratios/affogato-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with a double shot',
     has_page:    true,
   },
   {
@@ -56,6 +79,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/americano-ratio-diagram.svg',
+    caffeine_min:    120,
+    caffeine_max:    160,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Number of espresso shots',
     has_page:    true,
   },
   {
@@ -68,6 +96,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/cappuccino-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '5–6 oz (≈150–180 ml)',
+    why_varies:      'Higher if made with a double shot',
     has_page:    true,
   },
   {
@@ -79,6 +112,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/caramel-macchiato-ratio-diagram.svg',
+    caffeine_min:    80,
+    caffeine_max:    150,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Number of espresso shots and size',
     has_page:    true,
   },
   {
@@ -91,6 +129,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/cascara-tea-ratio-diagram.svg',
+    caffeine_min:    20,
+    caffeine_max:    40,
+    caffeine_level:  'Low',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Brew strength',
     has_page:    true,
   },
   {
@@ -102,6 +145,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/chai-latte-ratio-diagram.svg',
+    caffeine_min:    40,
+    caffeine_max:    70,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea strength and concentrate',
     has_page:    true,
   },
   {
@@ -113,6 +161,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/cold-brew-ratio-diagram.svg',
+    caffeine_min:    120,
+    caffeine_max:    200,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Concentration and dilution',
     has_page:    true,
   },
   {
@@ -125,6 +178,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/cortado-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    120,
+    caffeine_level:  'Medium-High',
+    serving_label:   '4–5 oz (≈120–150 ml)',
+    why_varies:      'Single or double espresso shot (double is standard)',
     has_page:    true,
   },
   {
@@ -136,6 +194,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/dirty-chai-ratio-diagram.svg',
+    caffeine_min:    110,
+    caffeine_max:    135,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea plus espresso shot',
     has_page:    true,
   },
   {
@@ -147,6 +210,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/drip-coffee-ratio-diagram.svg',
+    caffeine_min:    100,
+    caffeine_max:    150,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Brew strength',
     has_page:    true,
   },
   {
@@ -158,6 +226,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Tea',
     ratio_image: '/images/ratios/english-breakfast-tea-ratio-diagram.svg',
+    caffeine_min:    40,
+    caffeine_max:    70,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Steep time',
     has_page:    true,
   },
   {
@@ -170,6 +243,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/espresso-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '30 ml (≈1 oz)',
+    why_varies:      'Higher if ordered as a double shot',
     has_page:    true,
   },
   {
@@ -181,6 +259,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/flat-white-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    120,
+    caffeine_level:  'Medium-High',
+    serving_label:   '5–6 oz (≈150–180 ml)',
+    why_varies:      'Single or double espresso shot',
     has_page:    true,
   },
   {
@@ -193,6 +276,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/hojicha-latte-ratio-diagram.svg',
+    caffeine_min:    15,
+    caffeine_max:    30,
+    caffeine_level:  'Low',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea leaves/stems and roast style',
     has_page:    true,
   },
   {
@@ -204,6 +292,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Milk',
     ratio_image: '/images/ratios/hot-chocolate-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    15,
+    caffeine_level:  'Low',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Small amount from cocoa',
     has_page:    true,
   },
   {
@@ -215,6 +308,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/iced-coffee-ratio-diagram.svg',
+    caffeine_min:    80,
+    caffeine_max:    160,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Brew strength and preparation',
     has_page:    true,
   },
   {
@@ -238,6 +336,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with two shots',
     has_page:    true,
   },
   {
@@ -249,6 +352,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/london-fog-ratio-diagram.svg',
+    caffeine_min:    40,
+    caffeine_max:    70,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea strength and steep time',
     has_page:    true,
   },
   {
@@ -261,6 +369,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/macchiato-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    120,
+    caffeine_level:  'Medium-High',
+    serving_label:   '2–3 oz (≈60–90 ml)',
+    why_varies:      'Single or double espresso shot',
     has_page:    true,
   },
   {
@@ -273,6 +386,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/masala-chai-ratio-diagram.svg',
+    caffeine_min:    50,
+    caffeine_max:    90,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea strength and brewing method',
     has_page:    true,
   },
   {
@@ -285,6 +403,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/matcha-latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Amount of matcha powder',
     has_page:    true,
   },
   {
@@ -296,6 +419,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/mocha-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    90,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Espresso plus small amount from chocolate',
     has_page:    true,
   },
   {
@@ -307,6 +435,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'cold',
     base:        'Coffee',
     ratio_image: '/images/ratios/nitro-cold-brew-ratio-diagram.svg',
+    caffeine_min:    120,
+    caffeine_max:    200,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Cold brew concentration and dilution',
     has_page:    true,
   },
   {
@@ -318,6 +451,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/pour-over-ratio-diagram.svg',
+    caffeine_min:    120,
+    caffeine_max:    200,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Brew strength and coffee-to-water ratio',
     has_page:    true,
   },
   {
@@ -329,6 +467,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/red-eye-ratio-diagram.svg',
+    caffeine_min:    180,
+    caffeine_max:    200,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Drip coffee plus one espresso shot',
     has_page:    true,
   },
   {
@@ -341,6 +484,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/ristretto-ratio-diagram.svg',
+    caffeine_min:    50,
+    caffeine_max:    90,
+    caffeine_level:  'Medium',
+    serving_label:   '15–30 ml (≈0.5–1 oz)',
+    why_varies:      'Single or double ristretto shot',
     has_page:    true,
   },
   {
@@ -353,6 +501,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/rooibos-latte-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'No coffee or caffeinated tea',
     has_page:    true,
   },
   {
@@ -364,6 +517,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Tea',
     ratio_image: '/images/ratios/thai-iced-tea-ratio-diagram.svg',
+    caffeine_min:    50,
+    caffeine_max:    90,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Tea strength and brewing method',
     has_page:    true,
   },
   {
@@ -375,6 +533,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/vanilla-latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with two shots',
     has_page:    true,
   },
   {
@@ -387,6 +550,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/vietnamese-iced-coffee-ratio-diagram.svg',
+    caffeine_min:    150,
+    caffeine_max:    200,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Coffee strength and brewing method (phin or espresso)',
     has_page:    true,
   },
   {
@@ -399,6 +567,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/yerba-mate-ratio-diagram.svg',
+    caffeine_min:    40,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Leaf amount, steep time, and preparation method',
     has_page:    true,
   },
   {
@@ -410,6 +583,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/iced-latte-ratio-diagram.svg',
+    caffeine_min:    65,
+    caffeine_max:    130,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'One or two espresso shots',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -422,6 +600,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/iced-oat-latte-ratio-diagram.svg',
+    caffeine_min:    65,
+    caffeine_max:    130,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'One or two espresso shots',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -434,6 +617,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/pistachio-latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with two shots',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -446,6 +634,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/oat-latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with two shots',
     has_page:    true,
     variant_of:  'latte',
   },
@@ -458,6 +651,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/protein-coffee-ratio-diagram.svg',
+    caffeine_min:    80,
+    caffeine_max:    160,
+    caffeine_level:  'High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Cold brew or espresso base',
     has_page:    true,
   },
   {
@@ -469,6 +667,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/spanish-latte-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with two shots',
     has_page:    true,
   },
   {
@@ -480,6 +683,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Milk',
     ratio_image: '/images/ratios/steamer-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'No coffee or tea',
     has_page:    true,
   },
   {
@@ -491,6 +699,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Milk',
     ratio_image: '/images/ratios/babyccino-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   'Small cup',
+    why_varies:      'No coffee or tea',
     has_page:    true,
   },
   {
@@ -502,6 +715,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Milk',
     ratio_image: '/images/ratios/lavender-steamer-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'No coffee or tea',
     has_page:    true,
   },
   {
@@ -514,6 +732,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot',
     base:        'Milk',
     ratio_image: '/images/ratios/turmeric-latte-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'No coffee or tea',
     has_page:    true,
   },
   {
@@ -526,6 +749,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Milk',
     ratio_image: '/images/ratios/ube-latte-ratio-diagram.svg',
+    caffeine_min:    0,
+    caffeine_max:    0,
+    caffeine_level:  'None',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'No coffee or tea (caffeine-free)',
     has_page:    true,
   },
   {
@@ -537,6 +765,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/espresso-tonic-ratio-diagram.svg',
+    caffeine_min:    60,
+    caffeine_max:    80,
+    caffeine_level:  'Medium',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Higher if made with a double shot',
     has_page:    true,
   },
   {
@@ -549,6 +782,11 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     served:      'iced',
     base:        'Coffee',
     ratio_image: '/images/ratios/mazagran-ratio-diagram.svg',
+    caffeine_min:    80,
+    caffeine_max:    150,
+    caffeine_level:  'Medium-High',
+    serving_label:   '250 ml (≈8.5 oz)',
+    why_varies:      'Espresso or strong brewed coffee base',
     has_page:    true,
   },
 ]
@@ -633,7 +871,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     name:        'Turkish Coffee',
     pronunciation: 'türk kahvesi',
     level:       'adventurer',
-    strength:    'very strong',
+    strength:    'strong',
     texture:     'heavy',
     served:      'hot',
     base:        'Coffee',
@@ -666,4 +904,25 @@ export function getDrinksWithPages(): DrinkMeta[] {
 /** All drinks used in comparisons only (no page yet). */
 export function getDrinksWithoutPages(): DrinkMeta[] {
   return DRINKS_META.filter(d => !d.has_page)
+}
+
+/**
+ * Drinks included in the /caffeine hub.
+ *
+ * Inclusion rule: a drink appears in the hub if and only if (1) it has a
+ * JavaHatch /drinks/ page and (2) the caffeine fields are populated. Drinks
+ * without a documented caffeine range (e.g. iced-tea) and drinks without a
+ * page (lungo, bubble-tea, etc.) are excluded.
+ *
+ * Default sort: caffeine_max ascending, then caffeine_min ascending, then
+ * name A-Z. This is the order the table renders before any user sort action.
+ */
+export function getCaffeineHubDrinks(): DrinkMeta[] {
+  return DRINKS_META
+    .filter(d => d.has_page && d.caffeine_max !== undefined && d.caffeine_min !== undefined)
+    .sort((a, b) => {
+      if (a.caffeine_max !== b.caffeine_max) return (a.caffeine_max ?? 0) - (b.caffeine_max ?? 0)
+      if (a.caffeine_min !== b.caffeine_min) return (a.caffeine_min ?? 0) - (b.caffeine_min ?? 0)
+      return a.name.localeCompare(b.name)
+    })
 }

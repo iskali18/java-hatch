@@ -37,17 +37,17 @@ export default function SiteHeader() {
   }, [])
 
   const startHereLinks = [
+    { href: '/caffeine', label: 'Caffeine Guide' },
+    { href: '/compare/spanish-latte-vs-latte', label: 'Spanish Latte vs Latte' },
     { href: '/compare/latte-vs-cappuccino', label: 'Latte vs Cappuccino' },
-    { href: '/compare/cold-brew-vs-iced-coffee', label: 'Cold Brew vs Iced Coffee' },
-    { href: '/compare/americano-vs-drip-coffee', label: 'Americano vs Drip Coffee' },
+    { href: '/compare/iced-latte-vs-iced-coffee', label: 'Iced Latte vs Iced Coffee' },
+    { href: '/compare/mocha-vs-hot-chocolate', label: 'Mocha vs Hot Chocolate' },
   ]
 
   const jumpLinks = [
     { href: '/compare#coffee-drinks', label: 'Coffee Drinks' },
-    { href: '/compare#brewing-methods', label: 'Brewing Methods' },
-    { href: '/compare#iced-cold-drinks', label: 'Iced & Cold Drinks' },
     { href: '/compare#tea-drinks', label: 'Tea Drinks' },
-    { href: '/compare#coffee-vs-tea', label: 'Coffee vs Tea' },
+    { href: '/compare#iced-cold-drinks', label: 'Iced & Cold Drinks' },
   ]
 
   return (
@@ -183,7 +183,7 @@ export default function SiteHeader() {
                   className="absolute top-full left-0 mt-2 w-72 bg-white border border-stone-200 rounded-xl shadow-lg max-h-[80vh] overflow-y-auto"
                 >
                   {/* Start Here */}
-                  <div className="px-4 pt-3 pb-1">
+                  <div className="px-4 pt-2 pb-1">
                     <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider">Start Here</p>
                   </div>
                   {startHereLinks.map((link) => (
@@ -198,11 +198,11 @@ export default function SiteHeader() {
                     </Link>
                   ))}
 
-                  <div className="mx-4 my-2 border-t border-stone-100" />
+                  <div className="mx-4 my-1.5 border-t border-stone-100" />
 
                   {/* Jump to section */}
                   <div className="px-4 pt-1 pb-1">
-                    <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider">Browse by Category</p>
+                    <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider">Browse</p>
                   </div>
                   {jumpLinks.map((link) => (
                     <Link
@@ -217,7 +217,7 @@ export default function SiteHeader() {
                     </Link>
                   ))}
 
-                  <div className="mx-4 my-2 border-t border-stone-100" />
+                  <div className="mx-4 my-1.5 border-t border-stone-100" />
 
                   {/* All comparisons */}
                   <Link
@@ -355,7 +355,7 @@ export default function SiteHeader() {
                   </Link>
                 ))}
                 <div className="px-3 pt-2 pb-0.5">
-                  <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider">Browse by Category</p>
+                  <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider">Browse</p>
                 </div>
                 {jumpLinks.map((link) => (
                   <Link key={link.href} href={link.href}

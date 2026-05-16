@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import BottomCTA from '@/components/BottomCTA'
 
 export const metadata: Metadata = {
   title: 'Compare Café Drinks',
@@ -112,6 +113,16 @@ export default function ComparePage() {
           <p className="text-stone-600 leading-relaxed">
             Every comparison on JavaHatch, organized by drink category. Jump to a section or scroll through — each link takes you to a full side-by-side breakdown.
           </p>
+          <p className="text-stone-600 leading-relaxed mt-4">
+            Want to compare drinks by caffeine instead? Use the{' '}
+            <Link
+              href="/caffeine"
+              className="text-espresso font-semibold underline decoration-roasted-gold decoration-2 underline-offset-2 hover:text-roasted-gold transition"
+            >
+              Caffeine Comparison Guide
+            </Link>
+            {' '}to see common café drinks ranked by caffeine level.
+          </p>
           <div className="mt-5 flex flex-wrap gap-2">
             {jumpLinks.map((link) => (
               <a
@@ -161,6 +172,26 @@ export default function ComparePage() {
           ))}
         </div>
       </div>
+
+      <BottomCTA
+        heading="Ready to keep exploring?"
+        subtext="Continue your café journey with guided drink exploration."
+        topAnchor="#coffee-drinks"
+        cards={[
+          {
+            href: '/make-it-yours',
+            icon: '🍯',
+            title: 'Customize Your Drink',
+            description: 'Learn how sweetness, milk, and finishing touches change the drink you already enjoy.',
+          },
+          {
+            href: '/discovery',
+            icon: '🌍',
+            title: 'Discover Something New',
+            description: 'Explore emerging café drinks from around the world — and what makes them unique.',
+          },
+        ]}
+      />
 
     </div>
   )
