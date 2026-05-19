@@ -1,7 +1,7 @@
 ---
 title: Dirty Chai
 slug: dirty-chai
-hero_image: /images/drinks/dirty-chai-guide.jpg
+hero_image: /images/drinks/dirty-chai.jpg
 ratio_alt: 'Diagram showing a dirty chai build: spiced chai tea, steamed milk, and an added espresso shot'
 summary_one_liner: A spiced tea latte with an added shot of espresso for a balanced café crossover.
 seo_title: "Dirty Chai Guide: What It Is, Caffeine, and How to Order"

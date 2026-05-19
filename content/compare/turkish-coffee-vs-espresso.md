@@ -17,9 +17,9 @@ flavor_b: Concentrated and clean, with a layer of crema on top — bright, somet
 best_for_a: People who want a slow-sipping, traditional coffee with a thick body and bold flavor
 best_for_b: People who want a quick, concentrated coffee shot or the base for a milk drink
 quick_answer: |
-  Turkish coffee and espresso are both small, intense coffee drinks — but they are brewed differently. **Turkish coffee** is heated slowly in a small pot with ultra-fine grounds and served unfiltered, so the grounds settle at the bottom of the cup. **Espresso** is brewed under pressure through finely ground coffee, with the grounds filtered out.
+  Choose **Turkish coffee** if you want a small, slow-sipping coffee with a thick body, earthy flavor, and unfiltered texture — grounds settle at the bottom of the cup.
 
-  Choose **Turkish coffee** if you want a small, slow-sipping coffee with a thick body, earthy flavor, and the traditional unfiltered texture. Choose **espresso** if you want a quick, concentrated shot with a cleaner finish and a layer of crema on top.
+  Choose **espresso** if you want a quick, concentrated shot with a cleaner finish and a layer of crema on top.
 key_difference: |
   Turkish coffee is heated slowly in a cezve and served unfiltered — the grounds settle at the bottom of the cup. Espresso is brewed under pressure and filtered, so the cup contains only liquid coffee with a layer of crema on top. Both are small and intense, but in different ways.
 choose_a:
@@ -40,7 +40,7 @@ faq:
   - question: "Does Turkish coffee have more caffeine than espresso?"
     answer: "Usually, the two are fairly close per serving, but it depends on the coffee dose and serving size. A typical 2 oz (≈60 ml) cup of Turkish coffee has about 40–60 mg of caffeine, while a 1 oz espresso shot usually has around 60–80 mg. Turkish coffee may taste stronger because it is unfiltered and heavier in texture, not necessarily because it has more caffeine."
   - question: "Can you make Turkish coffee with an espresso machine?"
-    answer: "No. Turkish coffee uses an ultra-fine, powder-like grind, finer than espresso. If you put it in an espresso machine's portafilter, the grind is so fine that it blocks the water flow and the machine can't extract properly. The two methods are not interchangeable."
+    answer: "No. Turkish coffee uses an ultra-fine, powder-like grind, finer than espresso. If you put it in an espresso machine's portafilter (the handled basket that holds the grounds), the grind is so fine that it blocks the water flow and the machine can't extract properly. The two methods are not interchangeable."
   - question: "Why does Turkish coffee have grounds at the bottom?"
     answer: "Turkish coffee is not filtered during brewing. The very fine coffee grounds are poured into the cup along with the liquid and settle at the bottom as the drink rests. The grounds are typically left in the cup — sip from the top and leave the thick layer behind."
 ---
@@ -49,9 +49,9 @@ faq:
 
 Turkish coffee and espresso are both small, intense coffee drinks, but they are brewed in different ways.
 
-**Turkish coffee** is heated slowly with very finely ground coffee and water in a small pot called a **cezve** *(JEZ-vuh)*, then poured into a cup with the grounds left in. The drink is unfiltered, which gives it a thick body and a more textured feel.
+**Turkish coffee** is heated slowly with very finely ground coffee and water in a small pot called a **cezve** *(JEZ-vuh)* or **ibrik** *(IB-rik)* — a small long-handled coffee pot, then poured into a cup with the grounds left in. The drink is unfiltered, which gives it a thick body and a more textured feel.
 
-**Espresso** is brewed by forcing hot water through finely ground coffee under pressure, with the grounds filtered out. The result is a small, concentrated shot with a layer of crema — the tan, foamy layer that forms during brewing — on top.
+**Espresso** is brewed by forcing hot water through finely ground coffee under pressure, with the grounds filtered out. The result is a small, concentrated shot with a layer of **crema** *(KREH-mah)* — the tan, foamy layer that forms during brewing — on top.
 
 That brewing difference changes the texture, flavor, and way each drink is served.
 

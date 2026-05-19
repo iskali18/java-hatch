@@ -69,14 +69,14 @@ export default async function HomePage() {
       {/* 1. Hero */}
       <section className="relative h-[500px] sm:h-[380px] overflow-hidden">
         <Image
-          src="/images/modern-cafe-latte-art-microfoam.jpg"
+          src="/images/hero4.jpg"
           alt="Overhead view of a velvety caffe latte with microfoam art in a dark ceramic mug, illustrating a perfectly prepared espresso-based drink on a wooden café table."
           fill
           className="object-cover"
           priority
         />
         <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50 hidden sm:block">
-          Photo: Zoe on Unsplash
+          
         </p>
         <div className="relative z-10 h-full flex items-center justify-center bg-espresso/50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
