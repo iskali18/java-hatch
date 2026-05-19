@@ -69,7 +69,7 @@ export default async function HomePage() {
       {/* 1. Hero */}
       <section className="relative h-[500px] sm:h-[380px] overflow-hidden">
         <Image
-          src="/images/hero4.jpg"
+          src="/images/hero.jpg"
           alt="Overhead view of a velvety caffe latte with microfoam art in a dark ceramic mug, illustrating a perfectly prepared espresso-based drink on a wooden café table."
           fill
           className="object-cover"
