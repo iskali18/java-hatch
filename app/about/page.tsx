@@ -5,6 +5,9 @@ export const metadata = {
   title: 'About',
   description:
     'JavaHatch explains café drinks with clear guides and visual ratios so you can decode coffee menus and order with confidence anywhere.',
+  alternates: {
+    canonical: '/about',
+  },
 }
 
 const breadcrumbSchema = {

@@ -19,6 +19,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: comparison.title,
     description: comparison.seo_description,
+    alternates: {
+      canonical: `/compare/${slug}`,
+    },
+    openGraph: {
+      title: comparison.title,
+      description: comparison.seo_description,
+      type: 'article',
+      url: `https://javahatch.com/compare/${slug}`,
+    },
   }
 }
 

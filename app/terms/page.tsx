@@ -4,6 +4,9 @@ export const metadata: Metadata = {
   title: 'Terms of Service',
   description:
     'JavaHatch terms of service. JavaHatch is a free educational reference site providing informational content about café drinks.',
+  alternates: {
+    canonical: '/terms',
+  },
 }
 
 export default function TermsPage() {

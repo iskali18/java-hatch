@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Café Finishing Touches: Foam, Drizzles & Dustings Guide',
   description:
     'Whipped cream, cold foam, caramel drizzle, cinnamon dusting — learn what finishing touches do to a drink and how to ask for them with confidence.',
+  alternates: {
+    canonical: '/make-it-yours/finishing-touches',
+  },
 }
 
 const breadcrumbSchema = {

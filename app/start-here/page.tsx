@@ -8,6 +8,9 @@ export const metadata = {
   title: 'Start Here: How to Order at a Café',
   description:
     'New to café drinks? Learn the difference between espresso and drip coffee, how to read a café menu, and simple ordering scripts you can use anywhere.',
+  alternates: {
+    canonical: '/start-here',
+  },
 }
 
 const seekerDrinks = [

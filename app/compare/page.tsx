@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Compare Café Drinks',
   description:
     'Not sure which drink to order? Explore the most commonly compared café drinks and see the differences side-by-side.',
+  alternates: {
+    canonical: '/compare',
+  },
 }
 
 const sections = [

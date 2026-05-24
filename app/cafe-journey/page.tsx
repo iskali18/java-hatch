@@ -6,6 +6,9 @@ export const metadata = {
   title: 'Coffee Drink Guide: Explore Café Drinks by Experience Level',
   description:
     'Explore café drinks by experience level. Start with familiar drinks, then branch out when you\u2019re ready.',
+  alternates: {
+    canonical: '/cafe-journey',
+  },
 }
 
 const breadcrumbSchema = {

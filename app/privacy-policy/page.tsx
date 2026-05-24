@@ -4,6 +4,9 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
     'JavaHatch privacy policy. We use Google Analytics to understand site traffic. We do not offer accounts, forms, or newsletters.',
+  alternates: {
+    canonical: '/privacy-policy',
+  },
 }
 
 export default function PrivacyPolicyPage() {

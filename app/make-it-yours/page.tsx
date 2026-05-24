@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'How to Order & Customize Café Drinks: The Complete Guide',
   description:
     'Learn how to customize any café drink — sweetness levels, dairy-free milk alternatives, syrups, and finishing touches. The complete guide to ordering with confidence.',
+  alternates: {
+    canonical: '/make-it-yours',
+  },
 }
 
 const spokes = [

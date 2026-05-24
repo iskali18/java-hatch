@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Café Flavor Add-Ons: Syrups & Flavor Boosters Guide',
   description:
     'Vanilla, hazelnut, lavender, brown sugar — learn how flavored syrups work, how many pumps to ask for, and how to combine flavors with confidence.',
+  alternates: {
+    canonical: '/make-it-yours/flavor-add-ons',
+  },
 }
 
 const breadcrumbSchema = {

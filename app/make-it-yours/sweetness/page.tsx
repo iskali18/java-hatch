@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Coffee Sweetness Levels: How to Order Syrups & Pumps',
   description:
     'Confused by "half-sweet" or pump counts? Master coffee sweetness levels from unsweetened to extra sweet — and learn exactly what to say when you order.',
+  alternates: {
+    canonical: '/make-it-yours/sweetness',
+  },
 }
 
 const breadcrumbSchema = {

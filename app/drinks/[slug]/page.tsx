@@ -26,10 +26,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: drink.seo_title || drink.title,
     description: drink.seo_description || drink.summary_one_liner,
+    alternates: {
+      canonical: `/drinks/${slug}`,
+    },
     openGraph: {
       title: drink.seo_title || drink.title,
       description: drink.seo_description || drink.summary_one_liner,
       type: 'article',
+      url: `https://javahatch.com/drinks/${slug}`,
     },
   }
 }

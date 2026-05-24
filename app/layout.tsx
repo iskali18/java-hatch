@@ -18,12 +18,16 @@ const lora = Lora({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://javahatch.com'),
   title: {
     default: 'JavaHatch - Decode the Café Menu',
     template: '%s | JavaHatch'
   },
   description: 'Learn about café drinks and order with confidence. Beginner-friendly guides to lattes, cappuccinos, and more.',
   keywords: ['coffee guide', 'café drinks', 'how to order coffee', 'latte vs cappuccino', 'coffee for beginners'],
+  alternates: {
+    canonical: '/',
+  },
 }
 
 export default function RootLayout({
