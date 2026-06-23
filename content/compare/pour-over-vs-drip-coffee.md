@@ -13,6 +13,10 @@ flavor_a: Bright and clean — highlights distinct flavors
 flavor_b: Balanced and familiar — a classic everyday coffee profile
 best_for_a: People who enjoy noticing flavor differences and brewing control
 best_for_b: People who want a reliable everyday cup
+quick_answer: |
+  Choose **pour over** if you want a hand-brewed cup of coffee. It is made one cup at a time by pouring hot water over grounds, which gives the drink a clean, smooth taste.
+
+  Choose **drip coffee** if you want a fast, traditional cup. It is brewed automatically by a machine in batches and has a standard coffee taste.
 key_difference: |
   Pour over is brewed by hand, one cup at a time, allowing precise control over extraction. Drip coffee is brewed automatically in batches, prioritizing consistency and speed.
 choose_a:

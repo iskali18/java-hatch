@@ -15,30 +15,9 @@ flavor_b: Lighter and more coffee-forward — similar to drip coffee served cold
 best_for_a: People who prefer a milk-forward cold drink with espresso
 best_for_b: People who prefer a lighter coffee drink without much milk
 quick_answer: |
-  Choose an **iced latte** if you want a cold coffee drink with a lot of milk, a creamier texture, and a softer coffee flavor.
+  Choose an **iced latte** if you want a creamy, milk-forward cold drink. It contains espresso and a large amount of cold milk poured over ice.
 
-  Choose **iced coffee** if you want regular brewed coffee served cold, usually with little or no milk unless you add it. It has a lighter body and a more direct coffee flavor.
-key_difference: |
-  An iced latte is made with concentrated espresso and a large amount of milk, resulting in a creamy texture. Iced coffee is standard brewed coffee served over ice, which is lighter in body and typically contains much less milk, if any.
-faq:
-  - question: "What is the difference between iced coffee and iced latte?"
-    answer: "An iced latte is made with espresso and a large amount of cold milk, creating a creamy, milk-forward drink. Iced coffee is brewed hot drip coffee served cold over ice, with little or no milk by default. The bases and textures are very different."
-  - question: "Is an iced latte stronger than iced coffee?"
-    answer: "In flavor, an iced latte usually tastes smoother and milkier because the milk softens the espresso. In caffeine, the two can be similar when compared at the same 250 ml (≈8.5 oz) serving size, but larger iced coffees may contain more total caffeine."
-  - question: "Which has more caffeine, iced latte or iced coffee?"
-    answer: "For a standard 250 ml (≈8.5 oz) serving, an iced latte typically contains 65–130 mg of caffeine, depending on whether it is made with one or two espresso shots. Iced coffee typically contains about 80–120 mg in the same serving size, depending on brew strength. In cafés, iced coffee is often served in larger cups, so total caffeine can be higher."
-  - question: "Is an iced latte just iced coffee with milk?"
-    answer: "No. An iced latte uses espresso as its base, while iced coffee uses hot-brewed drip coffee that has been chilled. The two drinks are made from different types of coffee, even before any milk is added."
-choose_a:
-  - "You enjoy the concentrated flavor of espresso"
-  - "You prefer a drink with a high milk-to-coffee ratio"
-  - "You want a smooth, creamy texture"
-  - "You are looking for a cold version of a classic latte"
-choose_b:
-  - "You prefer the taste of traditional drip coffee"
-  - "You want a lighter, more refreshing drink"
-  - "You usually drink your coffee black or with just a splash of milk"
-  - "You want a drink that is typically lower in calories"
+  Choose **iced coffee** if you want regular brewed coffee served cold. It has a lighter texture and a straightforward coffee taste with little or no milk.
 ---
 
 ## The Coffee Base

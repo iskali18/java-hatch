@@ -22,21 +22,9 @@ faq:
   - question: "Is hojicha just roasted matcha?"
     answer: "No. Both come from the same green tea plant, but they use different processes. Matcha is made from shade-grown leaves ground into a fine powder. Hojicha is made from green tea leaves and sometimes stems that are roasted at high heat, turning them reddish-brown."
 quick_answer: |
-  Choose a **matcha latte** if you enjoy savory, grassy green tea flavor, moderate caffeine, and the vivid green color of powdered Japanese green tea.
+  Choose a **matcha latte** if you want an earthy green tea taste. It is made from powdered tea, contains moderate caffeine, and has a distinct green color.
 
-  Choose a **hojicha latte** if you prefer roasted, toasty flavors with much lower caffeine, especially later in the day or when you want less grassy green tea flavor.
-key_difference: |
-  Matcha is made from unroasted green tea leaves ground into powder, creating a bright green drink with higher caffeine. Hojicha is made from roasted leaves, resulting in a brown color, a toasty flavor, and much lower caffeine.
-choose_a:
-  - "You enjoy the savory, umami notes of traditional green tea"
-  - "You want a tea-based drink with moderate caffeine"
-  - "You prefer a drink with a vivid green appearance"
-  - "You want a drink made with powdered tea whisked directly into the cup"
-choose_b:
-  - "You prefer flavors that are toasty or caramel-like"
-  - "You want a lower-caffeine tea drink"
-  - "You find the 'grassy' taste of standard green tea too strong"
-  - "You want a roasted flavor similar to light coffee"
+  Choose a **hojicha latte** if you want a toasty, roasted tea taste. It contains much less caffeine and tastes nutty rather than earthy.
 ---
 
 ## The Effect of Heat

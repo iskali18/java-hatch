@@ -5,14 +5,18 @@ interface TryNextLinksProps {
     slug: string
     title: string
   }>
+  subtitle?: string
 }
 
-export default function TryNextLinks({ drinks }: TryNextLinksProps) {
+export default function TryNextLinks({ drinks, subtitle }: TryNextLinksProps) {
   if (!drinks || drinks.length === 0) return null
   
   return (
     <div className="bg-cream rounded-xl p-6 border border-roasted-gold/30">
-      <h3 className="font-semibold text-espresso mb-4">Try Next</h3>
+      <h3 className="font-semibold text-espresso mb-2">Try Next</h3>
+      {subtitle && (
+        <p className="text-sm text-stone-600 mb-4">{subtitle}</p>
+      )}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {drinks.map((drink) => (
           <Link

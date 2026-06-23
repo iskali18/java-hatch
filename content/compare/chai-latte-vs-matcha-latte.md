@@ -26,21 +26,9 @@ faq:
   - question: "Which one is better for a milder caffeine lift?"
     answer: "A chai latte typically contains less caffeine than a matcha latte, so it may suit someone who wants a smaller lift. Both contain less caffeine than a standard coffee drink."
 quick_answer: |
-  Choose a **chai latte** if you want spiced black tea with milk, added sweetness, and flavors like cinnamon, cardamom, ginger, and clove.
+  Choose a **chai latte** if you want spiced black tea with milk. It contains spices like cinnamon and ginger, which give the drink a warm, sweet taste.
 
-  Choose a **matcha latte** if you want powdered green tea with milk, a grassy flavor, and more caffeine than chai. Matcha is usually less sweet unless the café adds syrup or uses sweetened matcha powder.
-key_difference: |
-  A chai latte is a spiced black tea drink, while a matcha latte uses powdered green tea. Both use milk, but the tea base creates very different flavors.
-choose_a:
-  - "You enjoy familiar spices like cinnamon and ginger"
-  - "You prefer a sweeter drink"
-  - "You enjoy aromatic spice flavors"
-  - "You prefer the taste of black tea"
-choose_b:
-  - "You are interested in Japanese green tea"
-  - "You enjoy earthy or savory flavors"
-  - "You want a tea-based drink with more caffeine"
-  - "You prefer a drink that is less sweet"
+  Choose a **matcha latte** if you want green tea with milk. It has an earthy taste, contains more caffeine, and is less sweet by default.
 ---
 
 ## Two Tea Traditions

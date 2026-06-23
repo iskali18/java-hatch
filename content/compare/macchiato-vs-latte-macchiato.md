@@ -13,6 +13,10 @@ flavor_a: Coffee-forward — espresso with a small amount of milk foam
 flavor_b: Milk-forward — espresso adds coffee flavor to the milk
 best_for_a: People who enjoy espresso but want a small amount of milk foam
 best_for_b: People who prefer a larger milk-based drink served in a glass
+quick_answer: |
+  Choose an **espresso macchiato** if you want a small, strong espresso drink. It consists mostly of espresso with just a small spoonful of milk foam on top.
+
+  Choose a **latte macchiato** if you want a tall, milk-forward drink. It contains mostly steamed milk with a shot of espresso poured directly through the center.
 key_difference: |
   An espresso macchiato is a small coffee drink 'marked' with milk. A latte macchiato is a large milk drink 'marked' with coffee. While they share a name, they are opposite in size and coffee-to-milk ratio.
 choose_a:

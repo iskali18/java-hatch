@@ -13,6 +13,10 @@ flavor_a: Mild and creamy — milk softens the espresso flavor
 flavor_b: Balanced and espresso-forward — the foam creates a lighter texture
 best_for_a: People who prefer a mild coffee flavor or enjoy adding syrups
 best_for_b: People who enjoy a lighter, foamier texture and a more noticeable espresso flavor
+quick_answer: |
+  Choose a **latte** if you want a large, creamy drink with a mild coffee taste. It has more steamed milk which softens the espresso flavor.
+
+  Choose a **cappuccino** if you want a smaller drink with a stronger coffee taste. It contains less milk and is topped with a thick, airy layer of foam.
 key_difference: |
   A latte is defined by a high volume of steamed milk, making it creamy and mild. A cappuccino uses less milk and a significantly thicker layer of foam, which allows the espresso flavor to stand out more.
 choose_a:

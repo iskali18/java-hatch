@@ -17,32 +17,9 @@ flavor_b: Concentrated and clean, with a layer of crema on top — bright, somet
 best_for_a: People who want a slow-sipping, traditional coffee with a thick body and bold flavor
 best_for_b: People who want a quick, concentrated coffee shot or the base for a milk drink
 quick_answer: |
-  Choose **Turkish coffee** if you want a small, slow-sipping coffee with a thick body, earthy flavor, and unfiltered texture — grounds settle at the bottom of the cup.
+  Choose **Turkish coffee** if you want a small coffee to sip slowly. It is thick, unfiltered, and contains coffee grounds that settle at the bottom of the cup.
 
-  Choose **espresso** if you want a quick, concentrated shot with a cleaner finish and a layer of crema on top.
-key_difference: |
-  Turkish coffee is heated slowly in a cezve and served unfiltered — the grounds settle at the bottom of the cup. Espresso is brewed under pressure and filtered, so the cup contains only liquid coffee with a layer of crema on top. Both are small and intense, but in different ways.
-choose_a:
-  - "You want to experience a traditional, unfiltered coffee preparation"
-  - "You enjoy thick, unfiltered coffee with a heavier body"
-  - "You prefer sweetness added during brewing rather than after"
-  - "You want a coffee that is sipped slowly after the grounds settle"
-choose_b:
-  - "You want a quick shot of concentrated coffee"
-  - "You enjoy crema and a cleaner texture without sediment"
-  - "You want the base for a milk-based drink like a latte or cappuccino"
-  - "You're ordering at a specialty café where espresso is the standard"
-faq:
-  - question: "What is the difference between Turkish coffee and espresso?"
-    answer: "Turkish coffee is heated slowly in a small pot with ultra-fine coffee grounds and water, then poured into a cup with the grounds left in. Espresso is brewed under pressure through finely ground coffee, with the grounds filtered out by the machine. Turkish coffee has a thicker, unfiltered texture, while espresso is cleaner with a layer of crema on top."
-  - question: "Is Turkish coffee stronger than espresso?"
-    answer: "Turkish coffee often tastes stronger because it is unfiltered and has a heavier body. The tiny coffee particles left in the cup make the drink feel thicker and more intense. Espresso is more concentrated by volume, but it is filtered during brewing, which gives it a cleaner finish."
-  - question: "Does Turkish coffee have more caffeine than espresso?"
-    answer: "Usually, the two are fairly close per serving, but it depends on the coffee dose and serving size. A typical 2 oz (≈60 ml) cup of Turkish coffee has about 40–60 mg of caffeine, while a 1 oz espresso shot usually has around 60–80 mg. Turkish coffee may taste stronger because it is unfiltered and heavier in texture, not necessarily because it has more caffeine."
-  - question: "Can you make Turkish coffee with an espresso machine?"
-    answer: "No. Turkish coffee uses an ultra-fine, powder-like grind, finer than espresso. If you put it in an espresso machine's portafilter (the handled basket that holds the grounds), the grind is so fine that it blocks the water flow and the machine can't extract properly. The two methods are not interchangeable."
-  - question: "Why does Turkish coffee have grounds at the bottom?"
-    answer: "Turkish coffee is not filtered during brewing. The very fine coffee grounds are poured into the cup along with the liquid and settle at the bottom as the drink rests. The grounds are typically left in the cup — sip from the top and leave the thick layer behind."
+  Choose **espresso** if you want a quick, concentrated shot. It is filtered, has a smooth texture, and is topped with a layer of crema.
 ---
 
 ## The Main Difference

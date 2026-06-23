@@ -5,6 +5,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from '@/components/LevelBadge'
+import TryNextLinks from '@/components/TryNextLinks'
 import fs from 'fs'
 import path from 'path'
 
@@ -48,6 +49,17 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
 
   const leftTitle = leftDrink?.title ?? formatTitleFromSlug(comparison.left_drink_slug)
   const rightTitle = rightDrink?.title ?? formatTitleFromSlug(comparison.right_drink_slug)
+
+  // Try Next — auto-render the two drinks being compared.
+  // Uses existing left_drink_slug / right_drink_slug; no per-page frontmatter needed.
+  // Only includes a drink if its page actually exists on disk (skips broken links).
+  const tryNextDrinks: Array<{ slug: string; title: string }> = []
+  if (leftDrinkFromMd) {
+    tryNextDrinks.push({ slug: comparison.left_drink_slug, title: leftTitle })
+  }
+  if (rightDrinkFromMd) {
+    tryNextDrinks.push({ slug: comparison.right_drink_slug, title: rightTitle })
+  }
 
   const publicRatioPath = (drinkSlug: string) => {
     const abs = path.join(process.cwd(), 'public', 'images', 'ratios', `${drinkSlug}-ratio-diagram.svg`)
@@ -322,26 +334,18 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         </div>
       )}
 
-      {/* Internal Navigation */}
-      <div className="border-t border-stone-200 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div className="flex gap-4">
-          {leftDrink ? (
-            <Link
-              href={`/drinks/${comparison.left_drink_slug}`}
-              className="text-base font-semibold text-roasted-gold hover:text-espresso transition"
-            >
-              View {leftTitle} →
-            </Link>
-          ) : null}
-          {rightDrink ? (
-            <Link
-              href={`/drinks/${comparison.right_drink_slug}`}
-              className="text-base font-semibold text-roasted-gold hover:text-espresso transition"
-            >
-              View {rightTitle} →
-            </Link>
-          ) : null}
+      {/* Try Next — auto-rendered from left/right drink slugs */}
+      {tryNextDrinks.length > 0 && (
+        <div className="mb-12">
+          <TryNextLinks
+            drinks={tryNextDrinks}
+            subtitle="Want to learn more about each drink on its own?"
+          />
         </div>
+      )}
+
+      {/* Internal Navigation */}
+      <div className="border-t border-stone-200 pt-8 flex justify-end">
         <Link href="/compare" className="text-base text-stone-500 hover:text-espresso transition">
           ← Back to Compare Drinks
         </Link>

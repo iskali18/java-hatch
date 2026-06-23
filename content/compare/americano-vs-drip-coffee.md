@@ -13,6 +13,11 @@ flavor_a: Bold and full-bodied — espresso diluted with hot water while retaini
 flavor_b: Clean and lighter-bodied — brewed coffee with clearer acidity
 best_for_a: People who enjoy the deeper body and oils of espresso
 best_for_b: People who prefer a clean cup without the oils of espresso
+quick_answer: |
+  Choose an **americano** if you want espresso mixed with hot water. It keeps the stronger, roasted taste of espresso, but is served more like a regular cup of coffee.
+
+  Choose **drip coffee** if you want a classic brewed coffee. It is filtered as it brews, so it usually has a lighter texture and a smoother taste than an americano.
+
 key_difference: |
   An Americano is espresso diluted with hot water, retaining the oils of pressure-brewed coffee. Drip coffee is filtered by gravity, resulting in a cleaner, lighter-bodied cup.
 choose_a:

@@ -16,32 +16,9 @@ flavor_b: Mild and creamy — milk softens the espresso flavor
 best_for_a: People who want a stronger coffee flavor with a small amount of milk
 best_for_b: People who prefer a larger, milder coffee drink
 quick_answer: |
-  Choose a **flat white** if you want a smaller, espresso-forward drink with a smooth microfoam texture. The coffee flavor stays prominent, and the drink is finished quickly.
+  Choose a **flat white** if you want a smaller, stronger coffee drink. It contains less milk, so the taste of the espresso comes through clearly.
 
-  Choose a **latte** if you prefer a larger, milkier drink with a milder coffee flavor. It is also easier to customize with syrups or flavor additions.
-key_difference: |
-  A flat white is smaller and uses a higher ratio of espresso to milk than a latte. Some cafés prepare it with ristretto shots, which use less water and create a shorter espresso extraction. A latte uses more milk, making it a larger and milder drink.
-faq:
-  - question: "What is a flat white?"
-    answer: "A flat white is an espresso-based drink made with espresso and steamed milk topped with a thin layer of microfoam. It is served in a small 5–6 oz (≈150–180 ml) cup, so the coffee flavor stays more prominent than in a latte."
-  - question: "What is the difference between a flat white and a latte?"
-    answer: "A flat white uses less milk and is served in a smaller cup, which makes the espresso flavor more noticeable. A latte uses more milk and is larger, producing a milder, creamier drink. Both use espresso and steamed milk, but the ratio is different."
-  - question: "Is a flat white sweet?"
-    answer: "A flat white is not sweet by default. It contains no added sugar or syrup. Steamed milk can taste slightly sweet because heating brings out natural milk sugars, and ristretto shots emphasize the sweeter notes of espresso, but the drink itself is unsweetened."
-  - question: "How much caffeine is in a flat white?"
-    answer: "A traditional 5–6 oz (≈150–180 ml) flat white typically contains 60–120 mg of caffeine, depending on whether it is made with one or two espresso shots. A latte can contain a similar amount when made with the same number of shots, but the larger milk volume makes the coffee flavor less pronounced."
-  - question: "How much milk is in a flat white?"
-    answer: "A flat white usually contains about 4–5 oz (≈120–150 ml) of steamed milk with a thin layer of microfoam. The milk is poured into a 5–6 oz cup with two shots of espresso, so the milk volume is roughly twice that of the espresso."
-  - question: "Is a flat white just a small latte?"
-    answer: "It depends on the café. At specialty cafés, a flat white is defined by its small size (5–6 oz), ristretto shots, and finely textured microfoam, which produces a stronger coffee flavor than a latte. At high-volume commercial chains, the flat white is often scaled up to larger cups with extra espresso shots, which can make it taste closer to a small latte."
-choose_a:
-  - "You want a stronger coffee flavor that isn't hidden by milk"
-  - "You prefer a smaller, more concentrated drink"
-  - "You enjoy a velvety, thin milk texture"
-choose_b:
-  - "You prefer a mild, creamy flavor"
-  - "You want a larger drink to enjoy slowly"
-  - "You enjoy a thicker layer of foam on top"
+  Choose a **latte** if you want a larger, milder drink. It adds more milk to soften the espresso flavor, making it easy to sweeten with syrups.
 ---
 
 ## Understanding the Proportions

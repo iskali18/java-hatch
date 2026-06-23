@@ -14,6 +14,10 @@ flavor_a: Deep, bold coffee flavor with pronounced bitterness balanced by rich c
 flavor_b: Spiced, aromatic black tea — often with star anise and tamarind — softened by sweet milk
 best_for_a: Coffee drinkers who want an intense, rich iced coffee experience
 best_for_b: Tea drinkers curious about Southeast Asian café traditions
+quick_answer: |
+  Choose **Vietnamese iced coffee** if you want a strong iced coffee. It combines concentrated coffee with sweetened condensed milk and is served over ice.
+
+  Choose **Thai iced tea** if you want a spiced iced tea. It contains black tea brewed with spices like star anise, is sweetened with condensed milk, and is served over ice.
 key_difference: |
   Vietnamese Iced Coffee is built on robusta coffee brewed through a traditional Vietnamese phin filter, while Thai Iced Tea is built on a spiced black tea blend. Both use sweetened condensed milk over ice, but the base ingredient — coffee versus tea — defines the flavor experience.
 choose_a:

@@ -15,32 +15,9 @@ flavor_b: Sweet and tea-based, with a chewy texture from the toppings
 best_for_a: People who want a simple tea-and-milk drink
 best_for_b: People who enjoy a customizable drink with chewy toppings
 quick_answer: |
-  Choose **milk tea** if you want a straightforward tea-and-milk drink without toppings — hot or cold, no chewy add-ins.
+  Choose **milk tea** if you want a plain tea and milk drink. It contains no toppings and can be served hot or cold.
 
-  Choose **bubble tea** if you want a customizable iced drink with chewy toppings like tapioca pearls (boba), plus adjustable sweetness and ice levels.
-key_difference: |
-  Milk tea refers to the broad category of tea mixed with milk. Bubble tea is a specific variation that adds chewy toppings — most often tapioca pearls — and is usually served cold, shaken, and customized for sweetness and ice levels.
-choose_a:
-  - "You want a straightforward tea-and-milk drink"
-  - "You prefer drinking from a standard cup without a wide straw"
-  - "You do not enjoy the texture of tapioca pearls"
-  - "You want a hot tea-based option (milk tea can be served hot or cold)"
-choose_b:
-  - "You enjoy chewy toppings like tapioca pearls or jellies"
-  - "You want a customizable drink with adjustable sweetness and ice levels"
-  - "You like the traditional Taiwanese boba experience"
-  - "You enjoy trying flavored teas, fruit teas, or brown sugar variations"
-faq:
-  - question: "What is the difference between milk tea and bubble tea?"
-    answer: "Milk tea is the broad category of tea mixed with milk, served hot or cold. Bubble tea is a specific style of tea-based drink that includes chewy toppings — most often tapioca pearls — and is usually served cold and shaken. Bubble tea can be a milk tea, but milk tea is not always bubble tea."
-  - question: "Is boba the same as bubble tea?"
-    answer: "In everyday ordering, many people use boba and bubble tea to mean the same drink. More specifically, boba refers to the chewy tapioca pearls that go in the drink. So if someone says they are getting boba, they usually mean bubble tea. If a menu says add boba, it usually means adding tapioca pearls to the drink."
-  - question: "Does milk tea always have boba?"
-    answer: "No. Milk tea can be served without tapioca pearls or any toppings — just brewed tea, milk, and usually sweetener. Bubble tea typically includes boba or other toppings, but milk tea by itself does not automatically come with pearls."
-  - question: "Does bubble tea have caffeine?"
-    answer: "Yes, if the bubble tea is made with a real tea base like black, green, or oolong tea. A 16 oz black milk tea typically contains about 50–80 mg of caffeine, while a green tea version usually has 25–45 mg. The tapioca pearls themselves are caffeine-free. Herbal or fruit-only bubble teas with no real tea may contain little to no caffeine."
-  - question: "What are the tapioca pearls in bubble tea made of?"
-    answer: "Tapioca pearls are made from tapioca starch, which comes from cassava — a starchy tropical root. The starch is mixed with water and usually brown sugar or caramel, then rolled into small balls and boiled until they reach a chewy, springy texture. They add texture to the drink but do not contribute caffeine."
+  Choose **bubble tea** if you want a drink with toppings. It adds chewy tapioca pearls to the tea and is usually served over ice.
 ---
 
 ## The Main Difference

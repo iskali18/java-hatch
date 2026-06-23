@@ -13,6 +13,10 @@ flavor_a: Balanced and straightforward — brewed coffee softened by hot milk
 flavor_b: Creamy and smooth — espresso softened by steamed milk
 best_for_a: People who prefer the taste of brewed coffee but want it softened with milk
 best_for_b: People who want a milk-forward drink built on espresso
+quick_answer: |
+  Choose a **café au lait** if you want brewed coffee softened with hot milk. It keeps the flavor of regular coffee, but the milk makes it smoother and lighter than an espresso-based drink.
+
+  Choose a **latte** if you want espresso with steamed milk. It tastes richer and creamier, with a more concentrated coffee flavor from the espresso.
 key_difference: |
   A café au lait uses brewed drip coffee as its base, while a latte uses concentrated espresso. This choice of base coffee changes the drink’s texture, body, and overall character.
 choose_a:

@@ -13,6 +13,10 @@ flavor_a: Strong espresso presence with just enough milk to soften the edge
 flavor_b: Espresso-forward and creamy — milk and coffee are blended into a smooth texture
 best_for_a: People who want a small drink where espresso flavor remains prominent
 best_for_b: People who enjoy espresso but prefer a smoother milk texture
+quick_answer: |
+  Choose a **cortado** if you want a small drink where the espresso taste stays strong. It contains equal parts espresso and milk, and it is traditionally served in a small glass.
+
+  Choose a **flat white** if you want a slightly larger drink with a smooth, creamy texture. The espresso remains prominent but is softened by a thin layer of smooth microfoam.
 key_difference: |
   A cortado uses a 1:1 ratio of milk to espresso, designed to soften the intensity of the espresso. A flat white uses more milk (roughly 1:2) and a finer microfoam texture, resulting in a slightly larger, creamier drink that remains espresso-forward.
 choose_a:

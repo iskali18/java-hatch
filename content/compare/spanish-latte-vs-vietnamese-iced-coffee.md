@@ -16,6 +16,10 @@ flavor_a: Smooth and creamy with moderate sweetness — balanced between espress
 flavor_b: Bold coffee flavor with strong sweetness from condensed milk
 best_for_a: Someone who wants a smoother, milk-forward espresso drink
 best_for_b: Coffee drinkers who want a strong iced coffee with a heavy, sweet finish
+quick_answer: |
+  Choose a **Spanish latte** if you want a smooth, sweet espresso drink. It is made with espresso, condensed milk for sweetness, and regular steamed milk.
+
+  Choose a **Vietnamese iced coffee** if you want a strong iced coffee. It combines concentrated coffee and condensed milk poured over ice for a sweet and intense coffee taste.
 key_difference: |
   Spanish Latte is espresso-based and built like a latte, using condensed milk for sweetness alongside regular milk. Vietnamese Iced Coffee uses a slow-drip brewing method and produces a stronger, more concentrated drink. The condensed milk plays a similar role in both, but the final flavor depends on the strength of the coffee base.
 choose_a:

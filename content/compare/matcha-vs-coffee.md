@@ -13,6 +13,10 @@ flavor_a: Earthy and vegetal — a concentrated green tea flavor
 flavor_b: Roasted — flavors can include chocolate, nuts, or fruit
 best_for_a: People who want green tea flavor with moderate caffeine
 best_for_b: People who prefer roasted coffee flavor
+quick_answer: |
+  Choose a **matcha latte** if you want a green tea drink with milk. It has an earthy taste and contains caffeine from ground green tea leaves.
+
+  Choose a **coffee latte** if you want classic coffee with milk. It has a familiar coffee taste and contains caffeine from espresso.
 key_difference: |
   While both drinks provide caffeine, matcha contains L-theanine, a compound that slows how caffeine is absorbed. Coffee delivers caffeine more quickly. Their flavors are also distinct: matcha is earthy and vegetal, while coffee is roasted.
 choose_a:

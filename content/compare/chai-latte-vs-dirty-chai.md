@@ -15,32 +15,9 @@ flavor_b: Spiced chai with a roasted espresso note layered on top
 best_for_a: People who want a spiced tea drink without coffee
 best_for_b: People who enjoy chai but want the added caffeine and flavor of espresso
 quick_answer: |
-  Choose a **chai latte** if you want a smooth, tea-based drink focused on warming spices like cinnamon, cardamom, and ginger — no coffee involved.
+  Choose a **chai latte** if you want spiced tea with milk and no coffee. It contains spices like cinnamon and ginger, which give the drink a warm, sweet taste.
 
-  Choose a **dirty chai** if you want all those chai spices with one or two shots of espresso added for a stronger caffeine boost and a roasted coffee note.
-key_difference: |
-  A dirty chai is a chai latte with a shot of espresso added. The espresso adds roasted coffee flavor and additional caffeine to the spiced tea base, but it does not replace any of the chai — the spices and milk stay the same.
-choose_a:
-  - "You prefer the straightforward flavor of spiced black tea"
-  - "You want a lower-caffeine option than a coffee-based drink"
-  - "You enjoy a mellow, aromatic profile"
-  - "You prefer a drink without the roasted notes of espresso"
-choose_b:
-  - "You enjoy chai spices but need a stronger caffeine boost"
-  - "You like the balance of warm spices and roasted coffee"
-  - "You are a latte drinker interested in a spiced alternative"
-  - "You want chai spices with added coffee flavor and caffeine"
-faq:
-  - question: "What is the difference between a chai latte and a dirty chai?"
-    answer: "A chai latte is a spiced tea latte made with black tea, warming spices, milk, and usually sweetener. A dirty chai is the same drink with one or two shots of espresso added. The espresso gives the dirty chai a stronger coffee flavor and a higher caffeine content, while keeping the chai spices intact."
-  - question: "Does a dirty chai have caffeine?"
-    answer: "Yes. A dirty chai has caffeine from both the black tea and the added espresso. A 250 ml (≈8.5 oz) dirty chai typically contains about 110–135 mg of caffeine, which is higher than a regular chai latte at about 40–70 mg."
-  - question: "Is a dirty chai stronger than a regular latte?"
-    answer: "In caffeine, a dirty chai is usually stronger than a regular latte because it has caffeine from both tea and espresso. A regular latte made with one shot of espresso has about 60–80 mg of caffeine, while a dirty chai of similar size has about 110–135 mg. In flavor, the dirty chai tastes more layered because of the chai spices, while a regular latte is smoother and milk-forward."
-  - question: "Can you order a dirty chai iced?"
-    answer: "Yes. An iced dirty chai is made by combining chai concentrate, cold milk, ice, and one or two espresso shots in a cup. The order of pouring varies by café, but the drink still combines spiced chai, milk, and espresso."
-  - question: "What is the difference between a single dirty chai and a double dirty chai?"
-    answer: "A single dirty chai has one shot of espresso added to the chai latte base. A double dirty chai has two shots, which gives the drink a stronger coffee flavor and more caffeine. If a café does not list the shot count, asking the barista will clarify what is included."
+  Choose a **dirty chai** if you want a chai latte that adds espresso. It contains more caffeine and has a noticeable coffee taste alongside the spices.
 ---
 
 ## The Main Difference

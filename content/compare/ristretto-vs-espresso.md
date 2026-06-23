@@ -14,6 +14,10 @@ flavor_a: Sweeter, fuller body, lower bitterness — the early part of extractio
 flavor_b: Full espresso complexity — bright, bitter, and acidic in balance with sweetness
 best_for_a: People who find espresso too bitter or acidic and want a sweeter, rounder shot
 best_for_b: People who want the full complexity of a classic espresso extraction
+quick_answer: |
+  Choose a **ristretto** if you want a sweeter, smoother shot of coffee. It is made with the same amount of coffee grounds but half the water, which makes the taste less bitter.
+
+  Choose an **espresso** if you want the standard shot. It has a stronger taste with the classic balance of sweetness and bitterness.
 key_difference: |
   A ristretto is a restricted espresso — same coffee, roughly half the water, shorter extraction. Stopping early captures sweeter, fruitier compounds before bitterness develops. An espresso extracts the full range: brightness, bitterness, and sweetness in balance.
 choose_a:

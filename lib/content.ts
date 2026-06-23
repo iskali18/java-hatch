@@ -106,6 +106,7 @@ export interface ComparisonFrontmatter {
   key_difference: string
   choose_a?: string[]
   choose_b?: string[]
+  try_next?: string[]
 }
 
 export interface Comparison extends ComparisonFrontmatter {
