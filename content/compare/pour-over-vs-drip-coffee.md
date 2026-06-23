@@ -31,7 +31,7 @@ choose_b:
   - "You prefer a familiar, consistent taste"
 ---
 
-## The Brewing Method
+## The Brewing Method {#the-brewing-method}
 
 Both pour over and drip coffee use hot water and a filter. The key difference is how that water is delivered.
 
@@ -43,7 +43,7 @@ In cafés, pour overs are often served in a small glass carafe made for a single
 
 Because pour over is brewed one cup at a time, it usually takes longer to prepare. Most cafés take about **3–5 minutes** to make a pour over, while drip coffee is ready immediately.
 
-## Flavor and Texture
+## Flavor and Texture {#flavor-and-texture}
 
 Pour over coffee often tastes brighter and more defined. Because the brew is controlled by hand, it can highlight lighter roast flavors like fruit or floral notes.
 
@@ -59,17 +59,17 @@ Fresh coffee releases trapped carbon dioxide when it first meets hot water. Allo
 
 Automatic drip brewers often shorten or automate this step. Because pour overs manage the bloom manually, they can produce a cup where individual flavors are easier to notice.
 
-## Caffeine
+## Caffeine {#caffeine}
 
 Caffeine levels are similar. Both methods brew a full cup using a comparable **coffee-to-water ratio**, so caffeine strength is usually about the same. The main difference between these drinks is how noticeable the flavors are rather than how strong the caffeine feels.
 
-## Why Pour Over Costs More
+## Why Pour Over Costs More {#why-pour-over-costs-more}
 
 Pour over is brewed to order. Each cup is made individually rather than in a large batch.
 
 That extra time and attention contribute to both the higher price and the ability to adjust the brewing process for each cup.
 
-## Which to Order
+## Which to Order {#which-to-order}
 
 If you want a fast, classic cup that feels dependable, **Drip Coffee** is a safe choice.
 

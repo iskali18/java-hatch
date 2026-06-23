@@ -20,7 +20,7 @@ quick_answer: |
   Choose **iced coffee** if you want regular hot-brewed coffee served cold. It has a traditional coffee taste and is usually less expensive.
 ---
 
-## The Role of Temperature
+## The Role of Temperature {#the-role-of-temperature}
 
 The primary difference between these two drinks is the temperature of the water used during extraction.
 
@@ -34,13 +34,13 @@ You may also see **nitro cold brew** on café menus. This is cold brew infused w
 
 The nitrogen does not significantly change the flavor of the coffee, but it creates a thicker, creamy texture and a cascading visual effect similar to a stout beer. Nitro cold brew is usually served **without ice** so the smooth, velvety texture remains intact.
 
-## Flavor Profiles
+## Flavor Profiles {#flavor-profiles}
 
 **Cold Brew** is commonly described as smooth and mellow. Because the coffee is brewed without heat, the flavor often feels rounder and less sharp than hot coffee.
 
 **Iced Coffee** retains the aromatic and acidic qualities of the bean. It tastes similar to a traditional cup of coffee that has been chilled, which makes it a familiar option for many drinkers.
 
-## Caffeine Content
+## Caffeine Content {#caffeine-content}
 
 For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
@@ -49,7 +49,7 @@ For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
 In real café sizes, cold brew is often served as a concentrate that may be diluted with water, milk, or ice. That means the total caffeine can vary more than iced coffee.
 
-## How to Order
+## How to Order {#how-to-order}
 
 Both options are standard at most cafés.
 

@@ -14,9 +14,9 @@ flavor_b: Creamy and smooth — espresso softened by steamed milk
 best_for_a: People who prefer the taste of brewed coffee but want it softened with milk
 best_for_b: People who want a milk-forward drink built on espresso
 quick_answer: |
-  Choose a **café au lait** if you want brewed coffee softened with hot milk. It keeps the flavor of regular coffee, but the milk makes it smoother and lighter than an espresso-based drink.
+  Choose a **café au lait** if you want regular brewed coffee with hot milk. It tastes like drip coffee softened by milk and has a lighter texture.
 
-  Choose a **latte** if you want espresso with steamed milk. It tastes richer and creamier, with a more concentrated coffee flavor from the espresso.
+  Choose a **latte** if you want espresso with steamed milk. It has a richer, creamier texture and a stronger coffee taste because it contains concentrated espresso.
 key_difference: |
   A café au lait uses brewed drip coffee as its base, while a latte uses concentrated espresso. This choice of base coffee changes the drink’s texture, body, and overall character.
 choose_a:
@@ -31,7 +31,7 @@ choose_b:
   - "You enjoy the subtle sweetness of properly steamed microfoam"
 ---
 
-## The Coffee Base
+## The Coffee Base {#the-coffee-base}
 
 The primary distinction between these two drinks is how the coffee is brewed.
 
@@ -43,14 +43,14 @@ The primary distinction between these two drinks is how the coffee is brewed.
 
 While a standard café au lait is simply coffee and milk, you may encounter a specific version in New Orleans. This variation is often made with **chicory**, a root that is roasted and ground with the coffee beans. Chicory adds a woody, slightly chocolate-like bitterness that stands up well to the sweetness of the milk. It is a regional staple traditionally served alongside **beignets** (*ben-YAYs*) — deep-fried squares of dough covered in powdered sugar.
 
-## Texture and Milk Preparation
+## Texture and Milk Preparation {#texture-and-milk-preparation}
 
 Beyond the coffee, the milk is handled differently. In a latte, the milk is steamed to create **microfoam**—tiny bubbles that create a smooth, uniform texture. In a traditional café au lait, the milk is often heated or scalded but not necessarily frothed. This results in a liquid texture rather than the airy, soft top found on a latte.
 
-## Caffeine Content
+## Caffeine Content {#caffeine-content}
 
 Caffeine levels vary based on the volume of the cup and the strength of the brew. A 12oz café au lait made with strong drip coffee often contains more caffeine than a single-shot latte. Because robusta beans or longer brew times are common in drip coffee, a café au lait can contain more caffeine than expected despite its mild flavor.
 
-## Where to Find Them
+## Where to Find Them {#where-to-find-them}
 
 Lattes are the standard milk drink in almost every modern café. Café au lait is less common in specialty coffee shops unless it is specifically listed. You are more likely to find it in traditional French-style bakeries, diners, or older coffee houses where drip coffee is the primary focus.

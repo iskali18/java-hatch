@@ -22,7 +22,7 @@ quick_answer: |
   Choose **espresso** if you want a quick, concentrated shot. It is filtered, has a smooth texture, and is topped with a layer of crema.
 ---
 
-## The Main Difference
+## The Main Difference {#the-main-difference}
 
 Turkish coffee and espresso are both small, intense coffee drinks, but they are brewed in different ways.
 
@@ -32,7 +32,7 @@ Turkish coffee and espresso are both small, intense coffee drinks, but they are 
 
 That brewing difference changes the texture, flavor, and way each drink is served.
 
-## At a Glance
+## At a Glance {#at-a-glance}
 
 | Feature | Turkish Coffee | Espresso |
 |---|---|---|
@@ -46,7 +46,7 @@ That brewing difference changes the texture, flavor, and way each drink is serve
 | Sugar added | During brewing | After brewing |
 | Milk? | Usually no | No, unless used in another drink |
 
-## How Each Is Brewed
+## How Each Is Brewed {#how-each-is-brewed}
 
 The brewing method is where the two drinks separate.
 
@@ -58,13 +58,13 @@ The defining detail is the grind. Turkish coffee uses a powder-like consistency,
 
 Espresso is brewed quickly under pressure, while Turkish coffee uses slower, sustained heat.
 
-## What Each Tastes Like
+## What Each Tastes Like {#what-each-tastes-like}
 
 **Turkish coffee** tastes bold, earthy, and concentrated, with a thick texture that feels heavier than filtered coffee. Because the drink is unfiltered, tiny coffee particles remain in the cup and give it a more textured body than drip coffee or espresso. The slow brewing creates a dense, concentrated flavor. If sugar was added during brewing, the sweetness is part of the drink rather than something stirred in.
 
 **Espresso** tastes concentrated and complex, with a cleaner finish than Turkish coffee. The crema adds a soft, slightly bitter top layer, while the espresso underneath can taste nutty, chocolatey, bright, or fruity depending on the bean and roast. Espresso does not have the sediment you get with Turkish coffee, so it feels cleaner on the palate.
 
-## How Much Caffeine Does Each Have?
+## How Much Caffeine Does Each Have? {#how-much-caffeine-does-each-have}
 
 A typical **2 oz (≈60 ml)** cup of Turkish coffee has about **40–60 mg of caffeine**, though the amount can vary depending on the coffee dose, serving size, and preparation style.
 
@@ -74,7 +74,7 @@ The two drinks are often fairly close in caffeine per serving, even though they 
 
 For a broader caffeine comparison across café drinks, see the [Caffeine Guide](/caffeine).
 
-## Crema vs Foam
+## Crema vs Foam {#crema-vs-foam}
 
 Both Turkish coffee and espresso are topped with a light layer, but the layers come from different processes.
 
@@ -84,7 +84,7 @@ Both Turkish coffee and espresso are topped with a light layer, but the layers c
 
 In a side-by-side comparison, espresso usually has a tan crema layer on top, while Turkish coffee has a lighter foam with sediment visible at the bottom of the cup.
 
-## Why Turkish Coffee Has Grounds at the Bottom
+## Why Turkish Coffee Has Grounds at the Bottom {#why-turkish-coffee-has-grounds-at-the-bottom}
 
 Turkish coffee is not filtered. The very fine grounds are poured into the cup along with the liquid, and they settle at the bottom as the drink rests.
 
@@ -92,7 +92,7 @@ The grounds are typically left in the cup. Sip slowly from the top and stop befo
 
 This is a defining feature of Turkish coffee, not a flaw. The sediment is what gives the drink its texture and body, and the small pause before drinking — waiting for the grounds to settle — is part of how Turkish coffee is meant to be enjoyed.
 
-## Try Next
+## Try Next {#try-next}
 
 If you want the full guide to Turkish coffee — sweetness levels, how to order, and what to expect at the café — read about **[Turkish Coffee](/drinks/turkish-coffee)**.
 

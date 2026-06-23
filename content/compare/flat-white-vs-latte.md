@@ -21,7 +21,7 @@ quick_answer: |
   Choose a **latte** if you want a larger, milder drink. It adds more milk to soften the espresso flavor, making it easy to sweeten with syrups.
 ---
 
-## Understanding the Proportions
+## Understanding the Proportions {#understanding-the-proportions}
 
 The main difference between a flat white and a latte is the amount of milk used.
 
@@ -33,7 +33,7 @@ A **Latte** is a larger drink, usually starting at 8 oz (≈240 ml) and often go
 
 Some cafés make their flat whites with **ristretto** (*ree-STRET-oh*) shots instead of standard espresso. A ristretto is a shorter espresso extraction made with less water, which highlights the sweeter notes of the coffee bean and reduces some of the bitterness of a standard espresso. Not all cafés use ristretto for flat whites — it varies by region and shop.
 
-## Texture and Feel
+## Texture and Feel {#texture-and-feel}
 
 Texture is a defining characteristic of these two drinks.
 
@@ -41,7 +41,7 @@ In a **Flat White**, the microfoam is thin and fully integrated into the drink. 
 
 A **latte** usually comes in a larger cup with more milk and a slightly thicker foam layer. At a glance, cup size is often the clearest difference.
 
-## How to Order
+## How to Order {#how-to-order}
 
 Both drinks are common café menu items.
 

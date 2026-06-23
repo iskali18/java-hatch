@@ -20,7 +20,7 @@ quick_answer: |
   Choose **iced coffee** if you want regular brewed coffee served cold. It has a lighter texture and a straightforward coffee taste with little or no milk.
 ---
 
-## The Coffee Base
+## The Coffee Base {#the-coffee-base}
 
 The primary distinction between these two drinks is the type of coffee used.
 
@@ -28,7 +28,7 @@ An **Iced Latte** begins with one or two shots of **espresso**. Because espresso
 
 **Iced Coffee** is made using **drip coffee** that has been brewed with hot water and then cooled. Because drip coffee is less concentrated than espresso, it has a thinner texture. It is served over ice and is often enjoyed black, though milk or cream can be added according to preference.
 
-## Texture and Body
+## Texture and Body {#texture-and-body}
 
 Texture is where the difference is most noticeable.
 
@@ -42,7 +42,7 @@ Syrups behave differently in iced lattes and iced coffee because the drink bases
 
 Both drinks can be flavored with syrups like vanilla or caramel, but the result is different. In an iced latte, syrup blends into the espresso and milk, creating a smoother flavored drink. In iced coffee, the syrup sits in a thinner coffee base, so the sweetness can stand out more.
 
-## Caffeine Content
+## Caffeine Content {#caffeine-content}
 
 For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
@@ -51,7 +51,7 @@ For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
 In real café sizes, iced coffee is often served in larger cups, so the total caffeine can be higher than this standard comparison.
 
-## How to Order
+## How to Order {#how-to-order}
 
 Many cafés will have both clearly listed on the menu.
 

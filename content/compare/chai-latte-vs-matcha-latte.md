@@ -31,7 +31,7 @@ quick_answer: |
   Choose a **matcha latte** if you want green tea with milk. It has an earthy taste, contains more caffeine, and is less sweet by default.
 ---
 
-## Two Tea Traditions
+## Two Tea Traditions {#two-tea-traditions}
 
 Chai and matcha come from different tea traditions, which shapes how they are prepared and how they taste in a café.
 
@@ -39,7 +39,7 @@ A **Chai Latte** is inspired by **masala chai** (*mah-SAH-lah chai*). The word *
 
 A **Matcha Latte** is based on **matcha** (*MAH-cha*), a finely ground green tea powder used in Japanese tea preparation. Instead of steeping tea leaves and removing them, the powder is whisked into water to form a base before milk is added. Because the entire tea leaf is consumed, matcha produces a fuller flavor than most steeped teas.
 
-## Flavor and Texture
+## Flavor and Texture {#flavor-and-texture}
 
 A **Chai Latte** usually tastes warm and spiced. Many café chai concentrates contain sugar or honey, so the spices combine with milk to create a smooth and mildly sweet drink. The texture is similar to a traditional latte.
 
@@ -49,7 +49,7 @@ A **Matcha Latte** has a more earthy flavor. Some cafés add sweetener to balanc
 
 Both drinks contain caffeine, but tea also contains **L-theanine** (*el-THEE-uh-neen*), an amino acid naturally found in tea leaves. It does not add caffeine, but it helps explain why tea-based drinks can feel different from coffee even when both contain caffeine.
 
-## Caffeine Content
+## Caffeine Content {#caffeine-content}
 
 For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
@@ -58,7 +58,7 @@ For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
 Matcha contains more caffeine because the powdered tea leaf is whisked directly into the drink rather than steeped and removed.
 
-## How to Order
+## How to Order {#how-to-order}
 
 Both drinks are common café menu items.
 

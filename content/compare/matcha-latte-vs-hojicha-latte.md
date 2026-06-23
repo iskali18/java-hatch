@@ -27,7 +27,7 @@ quick_answer: |
   Choose a **hojicha latte** if you want a toasty, roasted tea taste. It contains much less caffeine and tastes nutty rather than earthy.
 ---
 
-## The Effect of Heat
+## The Effect of Heat {#the-effect-of-heat}
 
 The main difference between matcha and hojicha comes from how the tea leaves are processed—specifically, whether they are roasted.
 
@@ -41,7 +41,7 @@ In a café setting, you may notice a difference in how these drinks are prepared
 
 **Hojicha** may be prepared two ways: as a finely ground powder (similar to matcha) or as a brewed tea concentrate made from whole leaves. If the café uses a concentrate, the drink will feel thinner and more like traditional tea. If they use powder, the drink will feel creamier.
 
-## Caffeine Content
+## Caffeine Content {#caffeine-content}
 
 For consistency, this comparison uses a standard **250 ml (≈8.5 oz)** serving.
 
@@ -52,7 +52,7 @@ Matcha also contains **L-theanine** (*el-THEE-uh-neen*), an amino acid naturally
 
 Hojicha is usually lower in caffeine because it is often made from roasted mature leaves and stems, which tend to contain less caffeine than the younger leaves used for matcha.
 
-## Flavor Comparison
+## Flavor Comparison {#flavor-comparison}
 
 **Matcha** is savory and earthy, with a grassy green tea flavor. It pairs well with sweeteners like honey or agave, which can balance the natural bitterness.
 

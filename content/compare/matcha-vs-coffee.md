@@ -31,7 +31,7 @@ choose_b:
   - "You enjoy traditional espresso-based drinks"
 ---
 
-## The Source of the Bean and the Leaf
+## The Source of the Bean and the Leaf {#the-source-of-the-bean-and-the-leaf}
 
 The most fundamental difference is the origin of the caffeine.
 
@@ -47,7 +47,7 @@ When buying matcha, you may see it categorized by "grade."
 
 **Culinary grade** uses slightly older leaves and has a stronger flavor. In cafés, this grade is often used for matcha lattes because it remains noticeable when mixed with milk and sweeteners.
 
-## The Energy Experience
+## The Energy Experience {#the-energy-experience}
 
 Both a standard latte and a matcha latte often contain roughly **60–80 mg of caffeine**, though this varies by preparation.
 
@@ -55,13 +55,13 @@ Coffee caffeine enters the bloodstream relatively quickly, which is why many peo
 
 Matcha contains **L-theanine** (*el-THEE-uh-neen*), an amino acid found in tea. L-theanine slows how caffeine is absorbed, which changes how the caffeine is experienced compared to coffee.
 
-## Flavor and Texture
+## Flavor and Texture {#flavor-and-texture}
 
 A **Matcha Latte** has an **umami** (*oo-MAH-mee*, a savory taste) quality that is characteristic of green tea. Because fine tea powder is mixed directly into the drink, the texture can feel slightly thicker than brewed tea.
 
 A **Coffee Latte** is defined by roasted flavors from the coffee beans. Depending on the origin of the beans, it may taste like cocoa, toasted nuts, or fruit. The finish is lighter because the coffee grounds are filtered out during brewing.
 
-## Which to Order
+## Which to Order {#which-to-order}
 
 If you are looking for a traditional roasted coffee drink with a familiar café flavor, the **Latte** is the standard choice.
 

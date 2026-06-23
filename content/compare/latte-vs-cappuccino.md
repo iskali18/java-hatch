@@ -14,7 +14,7 @@ flavor_b: Balanced and espresso-forward — the foam creates a lighter texture
 best_for_a: People who prefer a mild coffee flavor or enjoy adding syrups
 best_for_b: People who enjoy a lighter, foamier texture and a more noticeable espresso flavor
 quick_answer: |
-  Choose a **latte** if you want a large, creamy drink with a mild coffee taste. It has more steamed milk which softens the espresso flavor.
+  Choose a **latte** if you want a large, creamy drink with a mild coffee taste. It adds more steamed milk to soften the espresso flavor.
 
   Choose a **cappuccino** if you want a smaller drink with a stronger coffee taste. It contains less milk and is topped with a thick, airy layer of foam.
 key_difference: |
@@ -31,7 +31,7 @@ choose_b:
   - "You like the traditional aesthetic of a thick foam cap"
 ---
 
-## Proportions and Volume
+## Proportions and Volume {#proportions-and-volume}
 
 The primary difference between a latte and a cappuccino is the ratio of milk to coffee.
 
@@ -39,7 +39,7 @@ A **Latte** is built to be a milk-forward drink. It typically uses one or two sh
 
 A **Cappuccino** is smaller, usually served in a 6oz cup. It follows a traditional "rule of thirds": one-third espresso, one-third steamed milk, and one-third airy foam. Because there is less total milk to dilute the espresso, the coffee flavor stands out more than in a latte, even though both might use the same amount of espresso.
 
-## The Texture of the Foam
+## The Texture of the Foam {#the-texture-of-the-foam}
 
 Texture is the most distinctive feature of a cappuccino.
 
@@ -55,7 +55,7 @@ A **Dry Cappuccino** has more foam and less liquid steamed milk, which makes the
 
 A **Wet Cappuccino** has more steamed milk and less foam, bringing it closer to the texture of a small latte. If you are unsure, a standard cappuccino provides an equal balance of both.
 
-## Which to Order
+## Which to Order {#which-to-order}
 
 If you are looking for a creamy drink that you can sip slowly, the **Latte** is a common choice. Its high milk content makes it easy to customize with different milk types or sweeteners.
 

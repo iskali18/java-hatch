@@ -31,7 +31,7 @@ choose_b:
   - "You find traditional espresso too intense on its own"
 ---
 
-## Understanding the "Mark"
+## Understanding the "Mark" {#understanding-the-mark}
 
 The term *macchiato* refers to the way one ingredient "marks" the other.
 
@@ -45,7 +45,7 @@ The order in which the ingredients enter the cup changes how the flavors mix.
 
 In a standard latte, espresso goes in first and milk is mixed in, creating a uniform flavor. In a **Latte Macchiato**, the coffee is poured through the milk last. This means the top layer has a stronger coffee presence, while the lower portion of the drink is more milk-forward.
 
-## Café Terminology
+## Café Terminology {#cafe-terminology}
 
 Café terminology can vary between different types of shops.
 
@@ -53,7 +53,7 @@ In **traditional or specialty cafés**, ordering a "macchiato" will almost alway
 
 In **large commercial chains**, a "macchiato" is often prepared as a larger milk-based drink. If you are unsure which version a café serves, you can ask if the drink is served in a small cup or a tall glass.
 
-## Which to Order
+## Which to Order {#which-to-order}
 
 If you are a fan of espresso but want a small amount of milk texture, the **Espresso Macchiato** is the appropriate choice.
 

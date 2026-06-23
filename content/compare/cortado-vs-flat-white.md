@@ -31,7 +31,7 @@ choose_b:
   - "You want an espresso-forward drink that is gentler than a cortado"
 ---
 
-## Understanding the Ratio
+## Understanding the Ratio {#understanding-the-ratio}
 
 The most helpful way to distinguish these drinks is by looking at how much milk is added to the espresso.
 
@@ -39,7 +39,7 @@ A **Cortado** follows a consistent 1:1 ratio. This means if the barista pulls a 
 
 A **Flat White** generally uses a 1:2 or 1:3 ratio. It contains the same amount of espresso as a cortado but is combined with more milk—usually 4oz to 5oz. The milk is steamed into **microfoam** (very fine milk foam with tiny bubbles), which is poured so it blends into the espresso. This creates a drink that feels creamier than a cortado while still remaining stronger than a latte.
 
-## Texture and Presentation
+## Texture and Presentation {#texture-and-presentation}
 
 Texture is where the two drinks diverge. Because a flat white relies on microfoam, it often features **latte art** on the surface. The milk and coffee are blended into a single, smooth liquid.
 
@@ -51,7 +51,7 @@ Because these drinks are small, they are often served at a slightly lower temper
 
 Additionally, the use of a glass for a cortado versus a ceramic cup for a flat white allows heat to dissipate slightly faster.
 
-## Which to Order
+## Which to Order {#which-to-order}
 
 If you are looking for a small, concentrated drink that highlights the flavor of the coffee bean, the **Cortado** is a common choice.
 

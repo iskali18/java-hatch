@@ -32,7 +32,7 @@ choose_b:
   - "You prefer the familiar espresso flavor you already know"
 ---
 
-## The Extraction Difference
+## The Extraction Difference {#the-extraction-difference}
 
 The word "ristretto" means "restricted" in Italian — a ristretto is a restricted espresso shot.
 
@@ -40,16 +40,16 @@ Both drinks use the same amount of ground coffee in the portafilter and the same
 
 Because extraction is a progressive process — different compounds dissolve at different rates — stopping early means you capture the first compounds to extract (sugars, fruity acids) while leaving behind more of the later compounds (harsher acids, bitterness). The result is a sweeter, denser, lower-volume shot.
 
-## Flavor Profile in Practice
+## Flavor Profile in Practice {#flavor-profile-in-practice}
 
 Espresso is complex by design. A well-pulled shot balances sweetness, acidity, and bitterness — all three are present and contribute to the experience. The crema on top carries aromatic oils that add to the complexity.
 
 A ristretto shifts that balance. The sweetness is amplified, the harshness is reduced, and the body is denser. Some people find it more approachable; others find it lacks the full espresso complexity they enjoy.
 
-## Where Ristretto Appears
+## Where Ristretto Appears {#where-ristretto-appears}
 
 Many specialty cafés use ristretto shots — rather than full espresso — as the base for flat whites and cortados. The thinking is that the sweeter, denser shot integrates better with milk than a full espresso does. If you've ever had a flat white that tasted noticeably different from a latte at the same café, ristretto vs espresso base is often the reason.
 
-## How to Order
+## How to Order {#how-to-order}
 
 Ask for a ristretto by name at any café with an espresso machine — it's a standard request. If you're curious whether a café uses ristretto in their milk drinks, it's worth asking. Not all baristas will volunteer the information, but most will appreciate the question.

@@ -34,13 +34,13 @@ choose_b:
   - "You’re at a Vietnamese café or restaurant"
 ---
 
-## The Base Difference
+## The Base Difference {#the-base-difference}
 
 **Spanish Latte** is built on espresso — the same base used in lattes, cappuccinos, and flat whites. It combines espresso with sweetened condensed milk and regular milk, creating a smooth, milk-forward drink.
 
 **Vietnamese Iced Coffee** uses **robusta coffee**, which is known for a stronger flavor. It is brewed through a **phin filter**, a small device that slowly drips coffee directly into the glass. The result is a concentrated coffee that is poured over ice and mixed with sweetened condensed milk.
 
-## The Condensed Milk Connection
+## The Condensed Milk Connection {#the-condensed-milk-connection}
 
 Both drinks use sweetened condensed milk as a key ingredient. In a Spanish Latte, it blends fully into the espresso and milk, creating a smooth, uniform texture. In Vietnamese Iced Coffee, it often sits at the bottom of the glass and is stirred before drinking.
 
@@ -52,12 +52,12 @@ Both drinks use sweetened condensed milk, but the perceived sweetness differs be
 
 In a Spanish Latte, milk dilutes both the espresso and the condensed milk, creating a smoother, less intense sweetness. In Vietnamese Iced Coffee, the condensed milk is combined with a much stronger coffee base, making the sweetness feel more concentrated and more noticeable.
 
-## Caffeine
+## Caffeine {#caffeine}
 
 A **250 ml (≈8.5 oz)** serving of a Spanish Latte typically contains **60–130 mg of caffeine**, depending on the number of espresso shots.
 
 Vietnamese Iced Coffee is usually stronger, often ranging from **120–200 mg**, due to both the brewing method and the use of robusta beans.
 
-## Where to Find Them
+## Where to Find Them {#where-to-find-them}
 
 Spanish Latte is widely available at specialty cafés and increasingly common at mainstream coffee shops. Vietnamese Iced Coffee is most commonly found at Vietnamese restaurants and specialty cafés and is less common on standard coffee shop menus.

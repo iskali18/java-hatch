@@ -32,7 +32,7 @@ choose_b:
   - "You want sweetness with a lighter caffeine impact than robusta coffee"
 ---
 
-## The Base Difference
+## The Base Difference {#the-base-difference}
 
 **Vietnamese Iced Coffee** (Cà phê sữa đá) uses **robusta** (*roh-BUS-tuh*) coffee — a bean variety known for higher caffeine and stronger bitterness than arabica, the bean most commonly used in Western cafés. It is brewed slowly through a traditional Vietnamese gravity filter called a *phin* (*fin*), a small metal drip brewer that sits directly on top of the glass. The brew drips slowly into the cup, creating a concentrated coffee. Sweetened condensed milk is stirred in to soften the bitterness and add richness.
 
@@ -41,19 +41,19 @@ choose_b:
 **Good to Know: Why is Thai Tea Orange?**
 The vibrant orange color of Thai Iced Tea is rarely the result of the tea leaves alone. While ingredients like tamarind seed can contribute to a deeper hue, most modern Thai tea blends include a small amount of food coloring. This tradition began to provide a sharp visual contrast against the white swirl of condensed milk, making the layers of the drink clearly visible before they are stirred.
 
-## The Condensed Milk Connection
+## The Condensed Milk Connection {#the-condensed-milk-connection}
 
 Both drinks use sweetened condensed milk instead of fresh milk or cream. Before widespread refrigeration, condensed milk was practical in tropical climates because it was shelf-stable before opening. It adds both sweetness and body in a single ingredient.
 
 Unlike a latte, which is fully integrated before serving, these drinks often arrive layered — with condensed milk settled at the bottom until stirred.
 
-## Caffeine
+## Caffeine {#caffeine}
 
 Vietnamese Iced Coffee typically delivers a stronger caffeine impact due to the use of robusta beans.
 
 Thai Iced Tea contains caffeine from black tea, which is generally lower than robusta coffee but still noticeable. Vietnamese Iced Coffee offers a more intense caffeine experience, while Thai Iced Tea provides a moderate lift with pronounced spice notes.
 
-## Where to Find Them
+## Where to Find Them {#where-to-find-them}
 
 Both drinks are widely available at Southeast Asian restaurants and specialty cafés worldwide. Vietnamese Iced Coffee has become increasingly common in global coffee culture. Thai Iced Tea remains most closely associated with Thai restaurants and street-style beverage stands.
 
