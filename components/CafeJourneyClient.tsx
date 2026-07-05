@@ -73,7 +73,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
   const activeQuery = (searchParams.get('q') ?? '').trim().toLowerCase()
 
   const [searchInput, setSearchInput] = useState(searchParams.get('q') ?? '')
-  const [sortMode, setSortMode] = useState<'level' | 'alphabetical'>('level')
+  const [sortMode, setSortMode] = useState<'level' | 'alphabetical'>('alphabetical')
 
   // Keep input in sync if URL changes externally (e.g. footer link, back/forward)
   useEffect(() => {
