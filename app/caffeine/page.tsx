@@ -74,7 +74,7 @@ export default function CaffeinePage() {
 
       <article className="max-w-4xl mx-auto px-4 py-8 sm:py-12">
         <header className="mb-8">
-          <h1 className="text-3xl sm:text-4xl font-bold text-espresso mb-4">
+          <h1 className="font-display text-3xl sm:text-4xl font-bold text-espresso mb-4">
             Caffeine in Coffee and Café Drinks: Quick Reference Guide
           </h1>
           <p className="text-base sm:text-lg text-stone-700 leading-relaxed">
@@ -87,7 +87,7 @@ export default function CaffeinePage() {
 
         {/* Main sortable table */}
         <section id="caffeine-quick-reference" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             Caffeine Quick Reference
           </h2>
           <p className="text-sm text-stone-600 mb-4">
@@ -98,7 +98,7 @@ export default function CaffeinePage() {
 
         {/* Caffeine level explainer */}
         <section id="how-to-read-the-caffeine-levels" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             How to Read the Caffeine Levels
           </h2>
           <p className="text-stone-700 leading-relaxed mb-4">
@@ -125,7 +125,7 @@ export default function CaffeinePage() {
 
         {/* Top caffeine drinks */}
         <section id="which-drinks-have-the-most-caffeine" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             Which Café Drinks Have the Most Caffeine?
           </h2>
           <p className="text-stone-700 leading-relaxed mb-3">
@@ -138,7 +138,7 @@ export default function CaffeinePage() {
 
         {/* Lowest caffeine drinks */}
         <section id="which-drinks-have-the-least-caffeine" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             Which Café Drinks Have the Least Caffeine?
           </h2>
           <p className="text-stone-700 leading-relaxed mb-3">
@@ -154,7 +154,7 @@ export default function CaffeinePage() {
 
         {/* Why caffeine varies */}
         <section id="why-caffeine-varies-by-cafe" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             Why Caffeine Varies by Café
           </h2>
           <p className="text-stone-700 leading-relaxed mb-3">
@@ -172,7 +172,7 @@ export default function CaffeinePage() {
 
         {/* Daily caffeine note */}
         <section id="how-much-caffeine-is-too-much" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-3">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-3">
             How Much Caffeine Is Too Much?
           </h2>
           <p className="text-stone-700 leading-relaxed">
@@ -191,13 +191,13 @@ export default function CaffeinePage() {
 
         {/* FAQ */}
         <section id="faq" className="mb-12">
-          <h2 className="text-2xl font-bold text-espresso mb-4">
+          <h2 className="font-display text-2xl font-bold text-espresso mb-4">
             Frequently Asked Questions
           </h2>
           <div className="space-y-5">
             {FAQS.map((item, i) => (
               <div key={i}>
-                <h3 className="font-semibold text-espresso mb-1.5">{item.q}</h3>
+                <h3 className="font-display font-semibold text-espresso mb-1.5">{item.q}</h3>
                 <p className="text-stone-700 leading-relaxed">{item.a}</p>
               </div>
             ))}
@@ -208,7 +208,7 @@ export default function CaffeinePage() {
         <div className="border-t border-stone-200 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex gap-4">
             <Link
-              href="/drinks"
+              href="/cafe-journey"
               className="text-base font-semibold text-roasted-gold hover:text-espresso transition"
             >
               View All Drinks &rarr;

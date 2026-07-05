@@ -1,44 +1,43 @@
-import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { getDrinkBySlug } from '@/lib/content'
+import { getDrinkBySlug, getComparisonBySlug } from '@/lib/content'
 import DrinkCard from '@/components/DrinkCard'
-import { LADDER } from '@/lib/ladder'
 
+// ─── FAQ schema — kept from previous homepage, refreshed content ─────────
 const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'What is the difference between a latte and a cappuccino?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A latte uses more steamed milk and a thin foam layer, creating a smooth, milk-forward drink. A cappuccino uses less milk and a thick foam layer, making the espresso flavor more pronounced.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'What coffee drink should I try first?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A Latte or Mocha are often the easiest starting points. Both are milk-forward, mildly sweet, and widely available at most cafés.',
+        text: 'A latte or mocha are often the easiest starting points. Both are milk-forward, mildly sweet, and widely available at most cafés.',
       },
     },
     {
       '@type': 'Question',
-      name: 'How do I choose a café experience level?',
+      name: 'Does a chai latte contain coffee?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Seeker drinks are mild and familiar. Navigator drinks highlight espresso flavor and texture. Adventurer drinks emphasize bold coffee flavor or distinctive brewing styles.',
+        text: 'No. A chai latte is a spiced black tea drink combined with steamed milk. It contains no coffee. If you want a chai latte with espresso added, ask for a dirty chai.',
       },
     },
     {
       '@type': 'Question',
-      name: 'Can I customize the sweetness of café drinks?',
+      name: 'What is the difference between cold brew and iced coffee?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes. Many café drinks are unsweetened by default. You can add syrups such as vanilla or caramel, or request half-sweet.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the difference between a hot and iced version of the same drink?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'The ingredients are often similar, but temperature changes the texture, balance, and overall drinking experience. Iced versions are often slightly stronger to account for dilution from ice.',
+        text: 'Cold brew is coffee steeped in cold water for 12–24 hours, never heated. Iced coffee is brewed hot and then chilled. Cold brew is smoother and less acidic; iced coffee retains the brightness of hot-brewed coffee.',
       },
     },
   ],
@@ -51,9 +50,32 @@ const breadcrumbSchema = {
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://javahatch.com' },
   ],
 }
+
 export default async function HomePage() {
-  const featuredSlugs = ['latte', 'chai-latte', 'flat-white', 'matcha-latte', 'cortado', 'cold-brew']
-  const popularDrinks = (await Promise.all(featuredSlugs.map((s) => getDrinkBySlug(s)))).filter(Boolean)
+  // ─── Popular Comparisons — highest impression comparison pages ─────────
+  const compareSlugs = [
+    'spanish-latte-vs-latte',
+    'mocha-vs-hot-chocolate',
+    'chai-latte-vs-dirty-chai',
+    'latte-vs-cappuccino',
+    'cold-brew-vs-iced-coffee',
+    'turkish-coffee-vs-espresso',
+  ]
+  const popularComparisons = (
+    await Promise.all(
+      compareSlugs.map(async (slug) => {
+        try {
+          return await getComparisonBySlug(slug)
+        } catch {
+          return null
+        }
+      })
+    )
+  ).filter(Boolean) as any[]
+
+  // ─── Popular Drinks — highest impression drink pages ─────────────────
+  const drinkSlugs = ['chai-latte', 'latte', 'spanish-latte', 'mocha', 'matcha-latte', 'cappuccino']
+  const popularDrinks = (await Promise.all(drinkSlugs.map((s) => getDrinkBySlug(s)))).filter(Boolean) as any[]
 
   return (
     <>
@@ -65,129 +87,157 @@ export default async function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      <div>
-      {/* 1. Hero */}
-      <section className="relative h-[500px] sm:h-[380px] overflow-hidden">
-        <Image
-          src="/images/hero.jpg"
-          alt="Overhead view of a velvety caffe latte with microfoam art in a dark ceramic mug, illustrating a perfectly prepared espresso-based drink on a wooden café table."
-          fill
-          className="object-cover"
-          priority
-        />
-        <p className="absolute bottom-3 right-4 z-10 text-xs text-white/50 hidden sm:block">
-          
-        </p>
-        <div className="relative z-10 h-full flex items-center justify-center bg-espresso/50">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
 
-            <h1 className="text-3xl md:text-5xl font-bold text-white mb-4 drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-                Your Guide to the Modern Café Menu
-            </h1>
-
-            <p className="text-base sm:text-xl text-white mb-6 max-w-2xl mx-auto font-medium drop-shadow-[0_1px_5px_rgba(0,0,0,0.6)]">
-              Understand coffee, tea, and specialty drinks. No snobbery required.
+      {/* ── Hero — single column, compact (~380px) ──────────────────────── */}
+      <section
+        className="relative bg-stone-900 text-white overflow-hidden"
+        style={{ minHeight: '380px' }}
+      >
+        <div className="absolute inset-0">
+          <Image
+            src="/images/hero.jpg"
+            alt="Overhead view of a café latte with microfoam art in a ceramic mug"
+            fill
+            className="object-cover opacity-45"
+            priority
+            quality={60}
+          />
+        </div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 py-20">
+          <div className="max-w-2xl">
+            <p className="text-roasted-gold text-sm font-medium uppercase tracking-widest mb-3">
+              Café Drinks, Explained
             </p>
-
-            <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-
-              <Link
-                href="/cafe-journey"
-                className="bg-roasted-gold text-stone-900 px-8 py-3 rounded-lg font-semibold hover:bg-stone-100 transition w-[220px]"
-              >
-                Browse Drinks
-              </Link>
-
+            <h1 className="font-display text-4xl sm:text-5xl font-bold leading-tight mb-5">
+              Know Your Café Menu
+            </h1>
+            <p className="text-stone-300 text-base max-w-md mb-8 leading-relaxed">
+              Clear{' '}
+              <Link href="/compare" className="underline hover:no-underline">
+                comparisons
+              </Link>{' '}
+              and{' '}
+              <Link href="/cafe-journey" className="underline hover:no-underline">
+                drink guides
+              </Link>{' '}
+              for coffee, tea, and everything in between.
+            </p>
+            <div className="flex flex-wrap gap-3">
               <Link
                 href="/compare"
-                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition w-[220px]"
+                className="bg-roasted-gold hover:bg-roasted-gold/90 text-espresso px-5 py-2.5 rounded font-medium transition-colors text-sm"
               >
                 Compare Drinks
               </Link>
-
               <Link
-                href="/start-here"
-                className="bg-transparent text-white px-8 py-3 rounded-lg font-semibold border-2 border-white hover:bg-white/10 transition w-[220px]"
+                href="/cafe-journey"
+                className="border border-white/40 hover:border-white text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
               >
-                Start Here
+                Browse Drinks
               </Link>
-
             </div>
-            <p className="mt-6 text-sm text-white/60">
-              Trending: {' '}
-              <Link href="/drinks/latte" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Latte</Link>
-              <span className="text-white/30">·</span>
-              <Link href="/drinks/espresso" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Espresso</Link>
-              <span className="text-white/30">·</span>
-              <Link href="/drinks/matcha-latte" className="text-white/80 hover:text-white underline underline-offset-2 mx-1">Matcha Latte</Link>
-            </p>
           </div>
         </div>
       </section>
 
-
-      {/* 2. How JavaHatch Works */}
-      <section className="py-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold text-espresso mb-4 text-center">
-          How JavaHatch Works
-        </h2>
-
-        <p className="text-stone-600 text-center leading-relaxed max-w-2xl mx-auto">
-          Café drinks follow simple patterns. JavaHatch groups them into three levels so you can start familiar and explore at your own pace.
-        </p>
-      </section>
-
-      {/* 3. Choose Your Starting Point */}
-      <section className="py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold text-espresso mb-2 text-center">
-          Choose Your Starting Point
-        </h2>
-        <p className="text-stone-600 text-center mb-8">
-          Choose where you are today — you can always move forward later.
-        </p>
-
-        <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-
-          {(['seeker', 'navigator', 'adventurer'] as const).map((level, i) => (
-            <React.Fragment key={level}>
-              {i > 0 && (
-                <div className="hidden md:flex items-center justify-center w-8 shrink-0">
-                  <svg className="w-6 h-6 text-roasted-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-                  </svg>
-                </div>
-              )}
-              <Link href={`/cafe-journey#${level}`} className="group">
-                <div className="w-56 h-56 rounded-full border-4 border-roasted-gold bg-white flex flex-col items-center justify-center text-center p-8 transition-all duration-200 hover:shadow-xl hover:scale-105">
-                  <span className="text-4xl mb-3">{LADDER[level].emoji}</span>
-                  <span className={`text-lg font-bold text-${level} mb-2`}>{LADDER[level].label}</span>
-                  <p className="text-xs text-stone-500 leading-relaxed">
-                    {LADDER[level].description}
-                  </p>
-                </div>
-              </Link>
-            </React.Fragment>
+      {/* ── Popular pill row (Zionsville-style quick nav) ──────────────── */}
+      <section className="border-b border-stone-200 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center gap-3">
+          <span className="text-xs font-semibold text-stone-500 uppercase tracking-wider">
+            Popular:
+          </span>
+          {[
+            { label: 'Latte', href: '/drinks/latte' },
+            { label: 'Spanish Latte', href: '/drinks/spanish-latte' },
+            { label: 'Mocha', href: '/drinks/mocha' },
+            { label: 'Chai Latte', href: '/drinks/chai-latte' },
+            { label: 'Matcha Latte', href: '/drinks/matcha-latte' },
+            { label: 'Cold Brew', href: '/drinks/cold-brew' },
+          ].map((chip) => (
+            <Link
+              key={chip.href}
+              href={chip.href}
+              className="px-3 py-1.5 text-sm text-stone-700 border border-stone-300 rounded-full hover:border-roasted-gold hover:text-roasted-gold transition"
+            >
+              {chip.label}
+            </Link>
           ))}
-
         </div>
       </section>
 
-
-      {/* 4. Drink Library */}
-      <section className="py-10 bg-stone-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <h2 className="text-3xl font-bold text-espresso mb-3 text-center">
-            Drink Library
-          </h2>
-
-          <p className="text-stone-600 text-center mb-12 max-w-2xl mx-auto">
-            Browse the drink guides to learn how each café drink is made, what it tastes like, and how to order it.
+      {/* ── Popular Comparisons ────────────────────────────────────────── */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div className="mb-8">
+          <Link
+            href="/compare"
+            className="group inline-flex items-center gap-2 text-stone-900 hover:text-roasted-gold transition-colors"
+          >
+            <h2 className="font-display text-3xl">Popular Comparisons</h2>
+            <span
+              className="text-2xl transition-transform group-hover:translate-x-1"
+              aria-hidden="true"
+            >
+              →
+            </span>
+          </Link>
+          <p className="text-stone-500 mt-1">
+            Side-by-side answers to café menu questions
           </p>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {popularComparisons.map((comp) => (
+            <Link
+              key={comp.slug}
+              href={`/compare/${comp.slug}`}
+              className="group block bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
+            >
+              <p className="text-xs text-roasted-gold font-medium mb-2 uppercase tracking-wider">
+                Comparison
+              </p>
+              <h3 className="font-display text-lg text-stone-900 group-hover:text-roasted-gold transition-colors mb-2">
+                {comp.title.replace(/: What's the Difference\?.*$/, '')}
+              </h3>
+              <p className="text-sm text-stone-600 line-clamp-2 leading-relaxed">
+                {comp.key_difference || comp.seo_description}
+              </p>
+            </Link>
+          ))}
+        </div>
+
+        <div className="mt-6">
+          <Link
+            href="/compare"
+            className="text-base text-roasted-gold hover:text-espresso font-medium"
+          >
+            View all comparisons →
+          </Link>
+        </div>
+      </section>
+
+      {/* ── Popular Drinks ─────────────────────────────────────────────── */}
+      <section className="bg-stone-50 py-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <div className="mb-8">
+            <Link
+              href="/cafe-journey"
+              className="group inline-flex items-center gap-2 text-stone-900 hover:text-roasted-gold transition-colors"
+            >
+              <h2 className="font-display text-3xl">Popular Drinks</h2>
+              <span
+                className="text-2xl transition-transform group-hover:translate-x-1"
+                aria-hidden="true"
+              >
+                →
+              </span>
+            </Link>
+            <p className="text-stone-500 mt-1">
+              Drink guides with taste, caffeine, and how to order
+            </p>
+          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-
-            {popularDrinks.map((drink: any) => (
+            {popularDrinks.map((drink) => (
               <DrinkCard
                 key={drink.slug}
                 slug={drink.slug}
@@ -200,179 +250,102 @@ export default async function HomePage() {
                 base={drink.base}
               />
             ))}
-
           </div>
 
-          <div className="text-center mt-8">
-            <Link href="/cafe-journey" className="link-jh font-semibold">
-              View All Drinks →
+          <div className="mt-6">
+            <Link
+              href="/cafe-journey"
+              className="text-base text-roasted-gold hover:text-espresso font-medium"
+            >
+              Browse all drinks →
             </Link>
           </div>
-
         </div>
       </section>
 
-
-      {/* 5. Not Sure Where to Start */}
-      <section className="py-10 bg-cream/40">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
-          <h2 className="text-2xl font-bold text-espresso mb-2">
-            Not Sure Where to Start?
-          </h2>
-
-          <p className="text-stone-600 mb-10">
-            Choose what sounds most like you:
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-
-            <div className="flex items-start gap-4 bg-white border border-stone-200 rounded-xl px-7 py-5 text-left flex-1">
-              <span className="text-2xl shrink-0">☕</span>
-              <div>
-                <div className="text-lg font-semibold tracking-tight text-espresso mb-2">
-                  I like smooth, comforting drinks
-                </div>
-                <div className="text-base text-stone-600 flex flex-wrap gap-x-2 gap-y-1">
-                  <Link href="/drinks/latte" className="link-jh">Latte</Link>
-                  <span>·</span>
-                  <Link href="/drinks/vanilla-latte" className="link-jh">Vanilla Latte</Link>
-                  <span>·</span>
-                  <Link href="/drinks/chai-latte" className="link-jh">Chai Latte</Link>
-                </div>
-              </div>
+      {/* ── Learn — soft doorway to the ladder ──────────────────────────── */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+        <div className="bg-cream/40 border border-cream rounded-xl p-8 sm:p-10">
+          <div className="max-w-3xl">
+            <p className="text-xs text-roasted-gold font-medium mb-2 uppercase tracking-wider">
+              Learn
+            </p>
+            <h2 className="font-display text-2xl sm:text-3xl text-espresso mb-3">
+              New to café drinks? Start with the basics.
+            </h2>
+            <p className="text-stone-600 mb-6 leading-relaxed">
+              JavaHatch groups café drinks into three levels, so you can start familiar and explore at your own pace. Each drink has its own tier, so you know what to expect before you order.
+            </p>
+            <div className="flex flex-wrap gap-3 mb-6">
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-stone-200 rounded-full text-sm text-stone-700">
+                🌱 Seeker
+              </span>
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-stone-200 rounded-full text-sm text-stone-700">
+                🧭 Navigator
+              </span>
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-stone-200 rounded-full text-sm text-stone-700">
+                🚀 Adventurer
+              </span>
             </div>
-
-            <div className="flex items-start gap-4 bg-white border border-stone-200 rounded-xl px-7 py-5 text-left flex-1">
-              <span className="text-2xl shrink-0">🔥</span>
-              <div>
-                <div className="text-lg font-semibold tracking-tight text-espresso mb-2">
-                  I want bolder, stronger flavor
-                </div>
-                <div className="text-base text-stone-600 flex flex-wrap gap-x-2 gap-y-1">
-                  <Link href="/drinks/cappuccino" className="link-jh">Cappuccino</Link>
-                  <span>·</span>
-                  <Link href="/drinks/flat-white" className="link-jh">Flat White</Link>
-                  <span>·</span>
-                  <Link href="/drinks/americano" className="link-jh">Americano</Link>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-4 bg-white border border-stone-200 rounded-xl px-7 py-5 text-left flex-1">
-              <span className="text-2xl shrink-0">🌿</span>
-              <div>
-                <div className="text-lg font-semibold tracking-tight text-espresso mb-2">
-                  I want to try something more adventurous
-                </div>
-                <div className="text-base text-stone-600 flex flex-wrap gap-x-2 gap-y-1">
-                  <Link href="/drinks/cold-brew" className="link-jh">Cold Brew</Link>
-                  <span>·</span>
-                  <Link href="/drinks/ristretto" className="link-jh">Ristretto</Link>
-                  <span>·</span>
-                  <Link href="/drinks/vietnamese-iced-coffee" className="link-jh">Vietnamese Iced Coffee</Link>
-                </div>
-              </div>
-            </div>
-
+            <Link
+              href="/cafe-journey"
+              className="inline-block bg-espresso hover:bg-stone-900 text-white px-5 py-2.5 rounded font-medium transition-colors text-sm"
+            >
+              Start learning →
+            </Link>
           </div>
         </div>
       </section>
 
-
-
-      {/* 7. FAQs */}
-      <section className="py-10 bg-stone-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-
-          <h2 className="text-3xl font-bold text-espresso text-center mb-10">
-            Frequently Asked Questions
+      {/* ── FAQ section ─────────────────────────────────────────────────── */}
+      <section className="bg-stone-50 py-12">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6">
+          <h2 className="font-display text-3xl text-stone-900 mb-2">
+            Common questions
           </h2>
+          <p className="text-stone-500 mb-8">
+            Quick answers to what people ask most about café drinks
+          </p>
 
           <div className="space-y-8">
+            <div>
+              <h3 className="font-display text-lg text-stone-900 mb-2">
+                What is the difference between a latte and a cappuccino?
+              </h3>
+              <p className="text-stone-600 leading-relaxed">
+                A <Link href="/drinks/latte" className="link-jh">latte</Link> uses more steamed milk and a thin foam layer, creating a smooth, milk-forward drink. A <Link href="/drinks/cappuccino" className="link-jh">cappuccino</Link> uses less milk and a thick foam layer, making the espresso flavor more pronounced. See the full <Link href="/compare/latte-vs-cappuccino" className="link-jh">latte vs cappuccino comparison</Link>.
+              </p>
+            </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-espresso mb-2">
+              <h3 className="font-display text-lg text-stone-900 mb-2">
                 What coffee drink should I try first?
               </h3>
               <p className="text-stone-600 leading-relaxed">
-                A <Link href="/drinks/latte" className="link-jh">Latte</Link> or <Link href="/drinks/mocha" className="link-jh">Mocha</Link> are often the easiest starting points.
+                A <Link href="/drinks/latte" className="link-jh">latte</Link> or <Link href="/drinks/mocha" className="link-jh">mocha</Link> are often the easiest starting points. Both are milk-forward, mildly sweet, and widely available at most cafés.
               </p>
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-espresso mb-2">
-                How do I choose a café experience level?
+              <h3 className="font-display text-lg text-stone-900 mb-2">
+                Does a chai latte contain coffee?
               </h3>
               <p className="text-stone-600 leading-relaxed">
-                Seeker drinks are mild and familiar. Navigator drinks highlight espresso flavor and texture. Adventurer drinks emphasize bold coffee flavor or distinctive brewing styles.
+                No. A <Link href="/drinks/chai-latte" className="link-jh">chai latte</Link> is a spiced black tea drink combined with steamed milk. It contains no coffee. If you want a chai latte with espresso added, ask for a <Link href="/drinks/dirty-chai" className="link-jh">dirty chai</Link>.
               </p>
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-espresso mb-2">
-                Can I customize the sweetness of café drinks?
+              <h3 className="font-display text-lg text-stone-900 mb-2">
+                What is the difference between cold brew and iced coffee?
               </h3>
               <p className="text-stone-600 leading-relaxed">
-                Yes. Many café drinks are unsweetened by default. You can add syrups such as vanilla or caramel, or request half-sweet.
+                <Link href="/drinks/cold-brew" className="link-jh">Cold brew</Link> is coffee steeped in cold water for 12–24 hours, never heated. <Link href="/drinks/iced-coffee" className="link-jh">Iced coffee</Link> is brewed hot and then chilled. Cold brew is smoother and less acidic; iced coffee retains the brightness of hot-brewed coffee.
               </p>
             </div>
-
-            <div>
-              <h3 className="text-xl font-semibold text-espresso mb-2">
-                What is the difference between a hot and iced version of the same drink?
-              </h3>
-              <p className="text-stone-600 leading-relaxed">
-                The ingredients are often similar, but temperature changes the texture, balance, and overall drinking experience. Iced versions are often slightly stronger to account for dilution from ice.</p>
-            </div>
-
           </div>
         </div>
       </section>
-
-
-
-
-
-
-      {/* 10. Final CTA */}
-      <section className="py-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-
-        <h2 className="text-3xl font-bold text-espresso mb-4">
-          Ready to explore?
-        </h2>
-
-        <p className="text-stone-600 mb-10">
-          Start with a guided path or dive straight into the drink library.
-        </p>
-
-        <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-
-          <Link
-            href="/cafe-journey"
-            className="bg-roasted-gold text-white px-8 py-3 rounded-lg font-semibold hover:bg-espresso transition"
-          >
-            Browse Drinks
-          </Link>
-
-          <Link
-            href="/compare"
-            className="bg-white text-espresso px-8 py-3 rounded-lg font-semibold border-2 border-espresso hover:bg-stone-100 transition"
-          >
-            Compare Drinks
-          </Link>
-
-          <Link
-            href="/discovery"
-            className="bg-white text-espresso px-8 py-3 rounded-lg font-semibold border-2 border-espresso hover:bg-stone-100 transition"
-          >
-            Discover Drinks
-          </Link>
-
-        </div>
-      </section>
-
-    </div>
     </>
   )
 }

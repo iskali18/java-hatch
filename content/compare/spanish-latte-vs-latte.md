@@ -1,9 +1,9 @@
 ---
 title: "Spanish Latte vs Latte: What's the Difference?"
-seo_title: "Spanish Latte vs Latte: What's the Difference? Side-by-Side Guide"
+seo_title: "Spanish Latte vs Latte: The Real Difference in One Sentence"
 slug: spanish-latte-vs-latte
 seo_description: |
-  A Spanish latte adds sweetened condensed milk for a sweeter, creamier drink than a regular latte. Compare their differences in taste and texture here.
+  A Spanish latte adds sweetened condensed milk for a sweeter, creamier drink. Here's exactly how it differs from a regular latte in taste and texture.
 left_drink_slug: spanish-latte
 right_drink_slug: latte
 intro: |

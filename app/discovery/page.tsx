@@ -44,7 +44,7 @@ const discoveries = [
 // Update monthly. Will eventually be pulled from /content/discover/passport/*.md
 
 const cafePassport = {
-  month: 'March 2026',
+  month: 'July 2026',
   country: 'Australia',
   flag: '🇦🇺',
   hero_image: '/images/passport/australia.jpg',
@@ -481,7 +481,7 @@ export default function DiscoveryPage() {
 
       {/* 6. Bottom CTAs */}
       <BottomCTA
-        subtext="Continue your cafe journey with guided drink exploration."
+        subtext="Continue learning with guided drink exploration."
         topAnchor="#global-discoveries"
         cards={[
           {

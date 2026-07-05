@@ -1,23 +1,22 @@
 import Link from 'next/link'
-import Image from 'next/image'
 
 const footerNav = [
   {
-    heading: 'Start Here',
+    heading: 'Compare',
     links: [
-      { label: 'Seeker',            href: '/cafe-journey#seeker' },
-      { label: 'Navigator',         href: '/cafe-journey#navigator' },
-      { label: 'Adventurer',        href: '/cafe-journey#adventurer' },
-      { label: 'Your Café Journey', href: '/cafe-journey' },
+      { label: 'Latte vs Cappuccino',      href: '/compare/latte-vs-cappuccino' },
+      { label: 'Spanish Latte vs Latte',   href: '/compare/spanish-latte-vs-latte' },
+      { label: 'Cold Brew vs Iced Coffee', href: '/compare/cold-brew-vs-iced-coffee' },
+      { label: 'All comparisons',          href: '/compare' },
     ],
   },
   {
-    heading: 'Compare Drinks',
+    heading: 'Learn',
     links: [
-      { label: 'Flat White vs Latte',      href: '/compare/flat-white-vs-latte' },
-      { label: 'Cortado vs Flat White',    href: '/compare/cortado-vs-flat-white' },
-      { label: 'Cold Brew vs Iced Coffee', href: '/compare/cold-brew-vs-iced-coffee' },
-      { label: 'All Comparisons',          href: '/compare' },
+      { label: 'Seeker',      href: '/cafe-journey#seeker' },
+      { label: 'Navigator',   href: '/cafe-journey#navigator' },
+      { label: 'Adventurer',  href: '/cafe-journey#adventurer' },
+      { label: 'All drinks',  href: '/cafe-journey' },
     ],
   },
   {
@@ -25,8 +24,8 @@ const footerNav = [
     links: [
       { label: 'Coffee',       href: '/cafe-journey?base=coffee' },
       { label: 'Tea',          href: '/cafe-journey?base=tea' },
-      { label: 'Milk & Other', href: '/cafe-journey?base=milk' },
-      { label: 'All Drinks',   href: '/cafe-journey' },
+      { label: 'Milk & other', href: '/cafe-journey?base=milk' },
+      { label: 'Caffeine',     href: '/caffeine' },
     ],
   },
   {
@@ -41,33 +40,20 @@ const footerNav = [
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-cream py-16 border-t border-stone-200 mt-20">
-
-      {/* Brand block */}
-      <div className="text-center mb-12">
-        <Link href="/">
-          <Image
-            src="/images/javahatch-logo-tagline.png"
-            alt="JavaHatch — café drink literacy"
-            width={280}
-            height={112}
-            className="mx-auto"
-          />
-        </Link>
-      </div>
+    <footer className="bg-white py-10 border-t border-stone-200 mt-16">
 
       {/* Nav columns */}
       <nav aria-label="Footer navigation">
         <ul className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-sm">
           {footerNav.map((col) => (
             <li key={col.heading}>
-              <p className="font-semibold text-espresso mb-3">{col.heading}</p>
+              <p className="font-display font-semibold text-espresso mb-3">{col.heading}</p>
               <ul className="space-y-2">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-stone-500 hover:text-espresso transition-colors duration-150"
+                      className="text-stone-500 hover:text-roasted-gold transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -80,8 +66,8 @@ export default function SiteFooter() {
       </nav>
 
       {/* Copyright */}
-      <div className="text-center text-sm text-stone-500 mt-12">
-        © {new Date().getFullYear()} JavaHatch. Decode the café menu.
+      <div className="text-center text-sm text-stone-500 mt-8">
+        <p>© {new Date().getFullYear()} JavaHatch. Know your café menu.</p>
       </div>
 
     </footer>

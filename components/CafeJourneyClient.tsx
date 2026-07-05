@@ -73,6 +73,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
   const activeQuery = (searchParams.get('q') ?? '').trim().toLowerCase()
 
   const [searchInput, setSearchInput] = useState(searchParams.get('q') ?? '')
+  const [sortMode, setSortMode] = useState<'level' | 'alphabetical'>('level')
 
   // Keep input in sync if URL changes externally (e.g. footer link, back/forward)
   useEffect(() => {
@@ -142,47 +143,6 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
 
   return (
     <>
-      {/* Level navigation circles */}
-      <div className="mb-12">
-        <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-          <Link href="#seeker" className="group">
-            <div className="w-56 h-56 rounded-full border-4 border-roasted-gold bg-white flex flex-col items-center justify-center text-center p-8 transition-all duration-200 hover:shadow-xl hover:scale-105">
-              <span className="text-4xl mb-3">{LADDER.seeker.emoji}</span>
-              <span className="text-lg font-bold text-seeker mb-2">{LADDER.seeker.label}</span>
-              <p className="text-xs text-stone-500 leading-relaxed">{LADDER.seeker.description}</p>
-            </div>
-          </Link>
-
-          <div className="hidden md:flex items-center justify-center w-8 shrink-0">
-            <svg className="w-6 h-6 text-roasted-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </div>
-
-          <Link href="#navigator" className="group">
-            <div className="w-56 h-56 rounded-full border-4 border-roasted-gold bg-white flex flex-col items-center justify-center text-center p-8 transition-all duration-200 hover:shadow-xl hover:scale-105">
-              <span className="text-4xl mb-3">{LADDER.navigator.emoji}</span>
-              <span className="text-lg font-bold text-navigator mb-2">{LADDER.navigator.label}</span>
-              <p className="text-xs text-stone-500 leading-relaxed">{LADDER.navigator.description}</p>
-            </div>
-          </Link>
-
-          <div className="hidden md:flex items-center justify-center w-8 shrink-0">
-            <svg className="w-6 h-6 text-roasted-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-            </svg>
-          </div>
-
-          <Link href="#adventurer" className="group">
-            <div className="w-56 h-56 rounded-full border-4 border-roasted-gold bg-white flex flex-col items-center justify-center text-center p-8 transition-all duration-200 hover:shadow-xl hover:scale-105">
-              <span className="text-4xl mb-3">{LADDER.adventurer.emoji}</span>
-              <span className="text-lg font-bold text-adventurer mb-2">{LADDER.adventurer.label}</span>
-              <p className="text-xs text-stone-500 leading-relaxed">{LADDER.adventurer.description}</p>
-            </div>
-          </Link>
-        </div>
-      </div>
-
       {/* Search */}
       <div className="mb-4 max-w-xl">
         <label htmlFor="drink-search" className="sr-only">
@@ -236,95 +196,177 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
         })}
       </div>
 
+      {/* Sort bar + Jump links */}
+      <div className="flex flex-wrap items-center gap-2 mb-2">
+        <span className="text-sm text-stone-500 mr-1">Sort by</span>
+        <button
+          onClick={() => setSortMode('level')}
+          className={`px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-150 ${
+            sortMode === 'level'
+              ? 'bg-espresso text-white'
+              : 'bg-stone-100 text-espresso hover:bg-stone-200'
+          }`}
+        >
+          Level
+        </button>
+        <button
+          onClick={() => setSortMode('alphabetical')}
+          className={`px-4 py-1.5 rounded-full text-sm font-semibold transition-colors duration-150 ${
+            sortMode === 'alphabetical'
+              ? 'bg-espresso text-white'
+              : 'bg-stone-100 text-espresso hover:bg-stone-200'
+          }`}
+        >
+          A–Z
+        </button>
+
+        {/* Jump-to links — only shown in Level mode */}
+        {sortMode === 'level' && (
+          <>
+            <span className="mx-2 text-stone-400" aria-hidden="true">•</span>
+            <span className="text-sm text-stone-500 mr-1">Jump to</span>
+            {filtered.seeker.length > 0 && (
+              <a
+                href="#seeker"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold bg-stone-100 text-espresso hover:bg-stone-200 transition-colors duration-150"
+              >
+                {LADDER.seeker.emoji} {LADDER.seeker.label}
+              </a>
+            )}
+            {filtered.navigator.length > 0 && (
+              <a
+                href="#navigator"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold bg-stone-100 text-espresso hover:bg-stone-200 transition-colors duration-150"
+              >
+                {LADDER.navigator.emoji} {LADDER.navigator.label}
+              </a>
+            )}
+            {filtered.adventurer.length > 0 && (
+              <a
+                href="#adventurer"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold bg-stone-100 text-espresso hover:bg-stone-200 transition-colors duration-150"
+              >
+                {LADDER.adventurer.emoji} {LADDER.adventurer.label}
+              </a>
+            )}
+          </>
+        )}
+      </div>
+
       {/* Status line */}
       <p className="text-sm text-stone-400 mb-10">
         Showing: {getStatusLabel(activeFilter, searchParams.get('q') ?? '')}
       </p>
 
-      {/* Seeker */}
-      {filtered.seeker.length > 0 && (
-        <section id="seeker" className="mb-20 scroll-mt-20">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-3 h-3 rounded-full bg-seeker shrink-0"></div>
-            <h2 className="text-3xl font-bold text-espresso">{LADDER.seeker.label}</h2>
-            <span className="text-2xl">{LADDER.seeker.emoji}</span>
-          </div>
-          <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.seeker.description}</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {filtered.seeker.map((drink) => (
-              <DrinkCard
-                key={drink.slug}
-                slug={drink.slug}
-                title={drink.title}
-                summary_one_liner={drink.summary_one_liner}
-                level={drink.level}
-                ratio_image={drink.ratio_image}
-                strength={drink.strength}
-                served={drink.served}
-                base={drink.base}
-              />
-            ))}
-          </div>
-        </section>
-      )}
+      {sortMode === 'level' ? (
+        <>
+          {/* Seeker */}
+          {filtered.seeker.length > 0 && (
+            <section id="seeker" className="mb-20 scroll-mt-20">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-3 h-3 rounded-full bg-seeker shrink-0"></div>
+                <h2 className="text-3xl font-bold text-espresso">{LADDER.seeker.label}</h2>
+                <span className="text-2xl">{LADDER.seeker.emoji}</span>
+              </div>
+              <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.seeker.description}</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {filtered.seeker.map((drink) => (
+                  <DrinkCard
+                    key={drink.slug}
+                    slug={drink.slug}
+                    title={drink.title}
+                    summary_one_liner={drink.summary_one_liner}
+                    level={drink.level}
+                    ratio_image={drink.ratio_image}
+                    strength={drink.strength}
+                    served={drink.served}
+                    base={drink.base}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
 
-      {/* Navigator */}
-      {filtered.navigator.length > 0 && (
-        <section id="navigator" className="mb-20 scroll-mt-20">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-3 h-3 rounded-full bg-navigator shrink-0"></div>
-            <h2 className="text-3xl font-bold text-espresso">{LADDER.navigator.label}</h2>
-            <span className="text-2xl">{LADDER.navigator.emoji}</span>
-          </div>
-          <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.navigator.description}</p>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {filtered.navigator.map((drink) => (
-              <DrinkCard
-                key={drink.slug}
-                slug={drink.slug}
-                title={drink.title}
-                summary_one_liner={drink.summary_one_liner}
-                level={drink.level}
-                ratio_image={drink.ratio_image}
-                strength={drink.strength}
-                served={drink.served}
-                base={drink.base}
-              />
-            ))}
-          </div>
-        </section>
-      )}
+          {/* Navigator */}
+          {filtered.navigator.length > 0 && (
+            <section id="navigator" className="mb-20 scroll-mt-20">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-3 h-3 rounded-full bg-navigator shrink-0"></div>
+                <h2 className="text-3xl font-bold text-espresso">{LADDER.navigator.label}</h2>
+                <span className="text-2xl">{LADDER.navigator.emoji}</span>
+              </div>
+              <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.navigator.description}</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {filtered.navigator.map((drink) => (
+                  <DrinkCard
+                    key={drink.slug}
+                    slug={drink.slug}
+                    title={drink.title}
+                    summary_one_liner={drink.summary_one_liner}
+                    level={drink.level}
+                    ratio_image={drink.ratio_image}
+                    strength={drink.strength}
+                    served={drink.served}
+                    base={drink.base}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
 
-      {/* Adventurer */}
-      {filtered.adventurer.length > 0 && (
-        <section id="adventurer" className="mb-20 scroll-mt-20">
-          <div className="flex items-center gap-3 mb-4">
-            <div className="w-3 h-3 rounded-full bg-adventurer shrink-0"></div>
-            <h2 className="text-3xl font-bold text-espresso">{LADDER.adventurer.label}</h2>
-            <span className="text-2xl">{LADDER.adventurer.emoji}</span>
-          </div>
-          <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.adventurer.description}</p>
+          {/* Adventurer */}
+          {filtered.adventurer.length > 0 && (
+            <section id="adventurer" className="mb-20 scroll-mt-20">
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-3 h-3 rounded-full bg-adventurer shrink-0"></div>
+                <h2 className="text-3xl font-bold text-espresso">{LADDER.adventurer.label}</h2>
+                <span className="text-2xl">{LADDER.adventurer.emoji}</span>
+              </div>
+              <p className="text-stone-600 mb-8 max-w-2xl">{LADDER.adventurer.description}</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {filtered.adventurer.map((drink) => (
+                  <DrinkCard
+                    key={drink.slug}
+                    slug={drink.slug}
+                    title={drink.title}
+                    summary_one_liner={drink.summary_one_liner}
+                    level={drink.level}
+                    ratio_image={drink.ratio_image}
+                    strength={drink.strength}
+                    served={drink.served}
+                    base={drink.base}
+                  />
+                ))}
+              </div>
+            </section>
+          )}
+        </>
+      ) : (
+        /* Alphabetical: one merged grid, no section headings */
+        <section className="mb-20">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {filtered.adventurer.map((drink) => (
-              <DrinkCard
-                key={drink.slug}
-                slug={drink.slug}
-                title={drink.title}
-                summary_one_liner={drink.summary_one_liner}
-                level={drink.level}
-                ratio_image={drink.ratio_image}
-                strength={drink.strength}
-                served={drink.served}
-                base={drink.base}
-              />
-            ))}
+            {[...filtered.seeker, ...filtered.navigator, ...filtered.adventurer]
+              .sort((a, b) => a.title.localeCompare(b.title))
+              .map((drink) => (
+                <DrinkCard
+                  key={drink.slug}
+                  slug={drink.slug}
+                  title={drink.title}
+                  summary_one_liner={drink.summary_one_liner}
+                  level={drink.level}
+                  ratio_image={drink.ratio_image}
+                  strength={drink.strength}
+                  served={drink.served}
+                  base={drink.base}
+                />
+              ))}
           </div>
         </section>
       )}
 
       {/* Bottom CTA */}
       <BottomCTA
-        subtext="Continue your café journey with guided drink exploration."
+        subtext="Continue exploring drinks and comparisons."
         topAnchor="#seeker"
         cards={[
           {

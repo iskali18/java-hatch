@@ -1,29 +1,29 @@
 import './globals.css'
 import type { Metadata } from 'next'
-import { Playfair_Display, Lora } from 'next/font/google'
+import { Instrument_Sans, Inter } from 'next/font/google'
 import Script from 'next/script'
 import SiteHeader from '@/components/SiteHeader'
 import SiteFooter from '@/components/SiteFooter'
 
-const playfair = Playfair_Display({
+const instrumentSans = Instrument_Sans({
   subsets: ['latin'],
-  variable: '--font-playfair',
+  variable: '--font-instrument-sans',
   display: 'swap',
 })
 
-const lora = Lora({
+const inter = Inter({
   subsets: ['latin'],
-  variable: '--font-lora',
+  variable: '--font-inter',
   display: 'swap',
 })
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://javahatch.com'),
   title: {
-    default: 'JavaHatch - Decode the Café Menu',
+    default: 'JavaHatch — Know Your Café Menu',
     template: '%s | JavaHatch'
   },
-  description: 'Learn about café drinks and order with confidence. Beginner-friendly guides to lattes, cappuccinos, and more.',
+  description: 'Clear comparisons and drink guides for coffee, tea, and everything in between. Compare café drinks side by side and learn what to order.',
   keywords: ['coffee guide', 'café drinks', 'how to order coffee', 'latte vs cappuccino', 'coffee for beginners'],
   alternates: {
     canonical: '/',
@@ -44,7 +44,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon/apple-touch-icon.png" />
         <link rel="manifest" href="/images/favicon/site.webmanifest" />
       </head>
-      <body className={`${playfair.variable} ${lora.variable}`}>
+      <body className={`${instrumentSans.variable} ${inter.variable}`}>
         <SiteHeader />
         <main className="min-h-screen">{children}</main>
         <SiteFooter />

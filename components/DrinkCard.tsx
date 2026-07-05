@@ -31,7 +31,7 @@ export default function DrinkCard({
       <div className="p-6">
         <div className="flex items-start justify-between mb-4">
           <div className="flex-1">
-            <h3 className="text-xl font-semibold text-espresso group-hover:text-roasted-gold transition mb-2">
+            <h3 className="font-display text-xl font-semibold text-espresso group-hover:text-roasted-gold transition mb-2">
               {title}
             </h3>
             <LevelBadge level={level} size="sm" />

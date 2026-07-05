@@ -149,7 +149,7 @@ export default function AboutPage() {
               href="/start-here"
               className="bg-white text-espresso px-8 py-3 rounded-lg font-semibold border-2 border-espresso hover:bg-stone-100 transition"
             >
-              Start Your Café Journey
+              Continue exploring drinks and comparisons.
             </Link>
           </div>
         </div>

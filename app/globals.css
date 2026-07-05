@@ -4,22 +4,22 @@
 
 @layer base {
   html {
-    font-size: 18px; /* text-base = 18px site-wide */
+    font-size: 16px; /* Modern standard base */
   }
 
   body {
-    font-family: var(--font-lora), Georgia, serif;
-    /* font-size intentionally NOT set here — inherits from html */
-    line-height: 1.7; /* leading-relaxed equivalent */
-    @apply bg-stone-50 text-stone-900;
+    font-family: var(--font-inter), system-ui, sans-serif;
+    line-height: 1.65;
+    @apply bg-white text-stone-900;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-playfair), Georgia, serif;
+    font-family: var(--font-instrument-sans), system-ui, sans-serif;
+    letter-spacing: -0.01em;
   }
 }
 
-/* Custom scrollbar for coffee aesthetic */
+/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -37,7 +37,7 @@
   background-color: #4A2E22; /* espresso */
 }
 
-/* JavaHatch editorial link style */
+/* JavaHatch link style — used inside prose and via .link-jh class */
 a.link-jh,
 .prose a {
   color: #8B5E3C;
@@ -52,9 +52,8 @@ a.link-jh:hover,
 }
 
 /* ─── Typography utilities ─────────────────────────────────────
-   Hierarchy is created through spacing and weight — not by
-   shrinking font size. text-sm is reserved for captions,
-   helper labels, nav items, and metadata only.
+   Hierarchy through spacing and weight, not aggressive size drops.
+   text-sm reserved for captions, helper labels, nav items, metadata.
    ─────────────────────────────────────────────────────────── */
 @layer components {
   /* Captions, helper labels, metadata, nav items */
@@ -62,7 +61,7 @@ a.link-jh:hover,
     @apply text-sm text-stone-500;
   }
 
-  /* Legal, microcopy only — use sparingly */
+  /* Legal, microcopy only */
   .text-micro {
     @apply text-xs text-stone-400;
   }

@@ -520,7 +520,7 @@ export default function StartHerePage() {
       </div>
 
       <BottomCTA
-        subtext="Continue your café journey with guided drink exploration."
+        subtext="Continue learning with guided drink exploration."
         topAnchor="#ordering-scripts"
         cards={[
           {

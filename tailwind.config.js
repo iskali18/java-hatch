@@ -10,21 +10,31 @@ module.exports = {
     extend: {
 
       /*
+       * Font families
+       * - display: Instrument Sans (headings — modern with slight editorial character)
+       * - sans: Inter (body — clean, highly legible modern sans)
+       */
+      fontFamily: {
+        display: ['var(--font-instrument-sans)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
+      },
+
+      /*
        * FIX: Make Tailwind Typography (.prose)
        * use the same base font size as the rest
-       * of the site (your 18px text-base).
+       * of the site (16px).
        */
       typography: () => ({
         DEFAULT: {
           css: {
-            fontSize: '1rem',   // inherits global base size (18px)
-            lineHeight: '1.75',
+            fontSize: '1rem',   // inherits global base size (16px)
+            lineHeight: '1.65',
           },
         },
       }),
 
       colors: {
-        // Coffee-inspired palette
+        // Coffee-inspired palette (kept, now accent-only on white background)
         espresso: '#4A2E22',
         'roasted-gold': '#C6A46A',
         cream: '#F2E6D8',
