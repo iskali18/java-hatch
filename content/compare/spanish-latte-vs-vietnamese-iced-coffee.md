@@ -1,13 +1,14 @@
 ---
 title: "Spanish Latte vs Vietnamese Iced Coffee: What's the Difference?"
 slug: spanish-latte-vs-vietnamese-iced-coffee
-seo_title: "Spanish Latte vs Vietnamese Iced Coffee: Taste, Ingredients, and Key Differences"
+seo_title: "Spanish Latte vs Vietnamese Coffee: Taste and Caffeine"
 seo_description: |
-  Compare Spanish latte and Vietnamese iced coffee. Both use condensed milk, but differ in strength, flavor, and preparation. Learn which one to choose.
+  Spanish latte and Vietnamese coffee both use sweetened condensed milk, but they taste very different. Compare the coffee base, sweetness, and caffeine.
 left_drink_slug: spanish-latte
 right_drink_slug: vietnamese-iced-coffee
+last_updated: 2026-07-25
 intro: |
-    Spanish Latte and Vietnamese Iced Coffee both use sweetened condensed milk, but they are built differently. One is an espresso-based drink with a smoother, milk-forward profile, while the other is a stronger, more concentrated iced coffee.
+    Spanish latte and Vietnamese iced coffee are both condensed milk coffee drinks, but they are made differently. A Spanish latte is an espresso drink made with condensed milk and steamed milk, served hot or iced. Vietnamese iced coffee, also called cà phê sữa đá, is made with strong phin-brewed coffee, condensed milk, and ice.
 prep_a: |
   Espresso combined with sweetened condensed milk and regular milk. Served hot or iced depending on the café.
 prep_b: |
@@ -21,7 +22,7 @@ quick_answer: |
 
   Choose a **Vietnamese iced coffee** if you want a strong iced coffee. It combines concentrated coffee and condensed milk poured over ice for a sweet and intense coffee taste.
 key_difference: |
-  Spanish Latte is espresso-based and built like a latte, using condensed milk for sweetness alongside regular milk. Vietnamese Iced Coffee uses a slow-drip brewing method and produces a stronger, more concentrated drink. The condensed milk plays a similar role in both, but the final flavor depends on the strength of the coffee base.
+  The main difference is that a Spanish latte is a hot espresso drink built like a latte, while a Vietnamese iced coffee is a cold, concentrated coffee served over ice. Both use sweetened condensed milk, but Spanish latte uses it alongside regular steamed milk for a creamy, milk-forward drink. Vietnamese iced coffee pairs it with a much stronger phin-brewed robusta coffee for a bold, intense drink.
 choose_a:
   - "You want a smooth, milk-forward espresso drink"
   - "You prefer sweetness that doesn’t overpower the coffee"
@@ -40,24 +41,34 @@ choose_b:
 
 **Vietnamese Iced Coffee** uses **robusta coffee**, which is known for a stronger flavor. It is brewed through a **phin filter**, a small device that slowly drips coffee directly into the glass. The result is a concentrated coffee that is poured over ice and mixed with sweetened condensed milk.
 
-## The Condensed Milk Connection {#the-condensed-milk-connection}
+### When Both Are Iced {#iced-comparison}
 
-Both drinks use sweetened condensed milk as a key ingredient. In a Spanish Latte, it blends fully into the espresso and milk, creating a smooth, uniform texture. In Vietnamese Iced Coffee, it often sits at the bottom of the glass and is stirred before drinking.
+When ordered cold, an iced Spanish latte keeps its smooth, milk-forward profile because cold milk still makes up most of the drink. A Vietnamese iced coffee stays much more intense and concentrated — the slow-drip coffee melts the ice directly without additional milk to dilute it, so the coffee and condensed milk flavors remain strong.
 
-### 📌 Good to Know
+## Are Spanish Latte and Vietnamese Iced Coffee the Same? {#are-they-the-same}
 
-**Why these drinks don’t taste equally sweet**
+No. Spanish latte and Vietnamese iced coffee are not the same drink, even though they both use sweetened condensed milk.
 
-Both drinks use sweetened condensed milk, but the perceived sweetness differs because of the coffee base. 
+A Spanish latte is an espresso-and-milk drink, closer to a regular latte. Vietnamese iced coffee is a strong brewed coffee served over ice, with less milk and more concentrated coffee flavor. The Spanish latte tastes smoother and milkier, while the Vietnamese iced coffee tastes stronger and more concentrated.
 
-In a Spanish Latte, milk dilutes both the espresso and the condensed milk, creating a smoother, less intense sweetness. In Vietnamese Iced Coffee, the condensed milk is combined with a much stronger coffee base, making the sweetness feel more concentrated and more noticeable.
+## The Condensed Milk Connection {#condensed-milk-connection}
 
-## Caffeine {#caffeine}
+Both drinks use sweetened condensed milk as a key ingredient. In a Spanish Latte, it blends fully into the espresso and milk, creating a smooth, even texture. In Vietnamese Iced Coffee, it often sits at the bottom of the glass and is stirred before drinking.
+
+## 📌 Good to Know {#sweetness-comparison}
+
+**Why is Vietnamese iced coffee sweeter than a Spanish latte?**
+
+Both drinks use sweetened condensed milk, but the perceived sweetness differs because of the coffee base.
+
+In a Spanish Latte, milk dilutes both the espresso and the condensed milk, creating a smoother, softer sweetness. In Vietnamese Iced Coffee, there is no regular milk to dilute the condensed milk, so the sweetness comes through undiluted. Combined with the stronger coffee base, both the bold coffee flavor and the heavy sweetness stand out more.
+
+## Caffeine Content {#caffeine}
 
 A **250 ml (≈8.5 oz)** serving of a Spanish Latte typically contains **60–130 mg of caffeine**, depending on the number of espresso shots.
 
-Vietnamese Iced Coffee is usually stronger, often ranging from **120–200 mg**, due to both the brewing method and the use of robusta beans.
+Vietnamese Iced Coffee is often stronger, commonly ranging from **120–200 mg of caffeine**. The exact amount depends on the coffee dose, brewing method, serving size, and beans. Vietnamese coffee is often made with robusta beans, which usually contain more caffeine than arabica.
 
-## Where to Find Them {#where-to-find-them}
+## Ordering at Cafés and Restaurants {#where-to-order}
 
 Spanish Latte is widely available at specialty cafés and increasingly common at mainstream coffee shops. Vietnamese Iced Coffee is most commonly found at Vietnamese restaurants and specialty cafés and is less common on standard coffee shop menus.

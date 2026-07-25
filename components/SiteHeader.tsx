@@ -10,6 +10,7 @@ export default function SiteHeader() {
   const navItems = [
     { href: '/compare', label: 'Compare' },
     { href: '/cafe-journey', label: 'Learn' },
+    { href: '/make-it-yours', label: 'Customize' },
     { href: '/caffeine', label: 'Caffeine' },
   ]
 

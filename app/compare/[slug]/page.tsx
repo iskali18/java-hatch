@@ -93,6 +93,34 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
     ],
   }
 
+  // Format the last_updated field for display ("November 2025") and schema (ISO).
+  // Falls back gracefully if the field is missing.
+  const lastUpdated = comparison.last_updated as string | undefined
+  const lastUpdatedDate = lastUpdated ? new Date(lastUpdated) : null
+  const lastUpdatedDisplay = lastUpdatedDate && !isNaN(lastUpdatedDate.getTime())
+    ? lastUpdatedDate.toLocaleDateString('en-US', { month: 'long', year: 'numeric' })
+    : null
+  const lastUpdatedISO = lastUpdatedDate && !isNaN(lastUpdatedDate.getTime())
+    ? lastUpdatedDate.toISOString()
+    : null
+
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: comparison.title,
+    description: comparison.seo_description || comparison.intro,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `https://javahatch.com/compare/${comparison.slug}`,
+    },
+    ...(lastUpdatedISO && { dateModified: lastUpdatedISO, datePublished: lastUpdatedISO }),
+    author: {
+      '@type': 'Organization',
+      name: 'JavaHatch',
+      url: 'https://javahatch.com',
+    },
+  }
+
 
   const faqSchema = comparison.faq?.length
     ? {
@@ -115,6 +143,10 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       {faqSchema && (
         <script
           type="application/ld+json"
@@ -124,6 +156,11 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       {/* H1 */}
       <h1 className="text-4xl md:text-5xl font-bold text-espresso mb-4">{comparison.title}</h1>
+      {lastUpdatedDisplay && lastUpdatedISO && (
+        <p className="text-sm text-stone-500 mb-4">
+          Updated <time dateTime={lastUpdatedISO}>{lastUpdatedDisplay}</time>
+        </p>
+      )}
       {comparison.intro && (
         <p className="text-lg text-stone-600 mb-10 leading-relaxed">{comparison.intro}</p>
       )}
