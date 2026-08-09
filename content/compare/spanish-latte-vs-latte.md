@@ -6,7 +6,7 @@ seo_description: |
   A Spanish latte adds sweetened condensed milk for a sweeter, creamier drink. Here's exactly how it differs from a regular latte in taste and texture.
 left_drink_slug: spanish-latte
 right_drink_slug: latte
-last_updated: 2026-07-25
+last_updated: 2026-08-09
 intro: |
   A Spanish latte and a regular latte look nearly identical in the cup, but one ingredient change makes a significant difference in taste. If you've seen "Spanish latte" on a menu and wondered how it compares with a regular latte, this guide explains the main differences in taste, sweetness, and texture.
 prep_a: Espresso combined with both sweetened condensed milk and steamed regular milk.

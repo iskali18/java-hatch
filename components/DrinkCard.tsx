@@ -7,24 +7,24 @@ interface DrinkCardProps {
   title: string
   summary_one_liner: string
   level: 'seeker' | 'navigator' | 'adventurer'
-  ratio_image: string
+  ratio_image?: string
   strength: string
   served: string
   base: string
 }
 
-export default function DrinkCard({ 
-  slug, 
-  title, 
-  summary_one_liner, 
-  level, 
+export default function DrinkCard({
+  slug,
+  title,
+  summary_one_liner,
+  level,
   ratio_image,
   strength,
   served,
   base
 }: DrinkCardProps) {
   return (
-    <Link 
+    <Link
       href={`/drinks/${slug}`}
       className="group block bg-white rounded-xl border border-stone-200 hover:border-roasted-gold hover:shadow-lg transition-all overflow-hidden"
     >
@@ -36,21 +36,23 @@ export default function DrinkCard({
             </h3>
             <LevelBadge level={level} size="sm" />
           </div>
-          <div className="ml-4 flex-shrink-0 w-16 h-24">
-            <Image
-              src={ratio_image}
-              alt={`${title} ratio`}
-              width={64}
-              height={96}
-              className="w-full h-full object-contain"
-            />
-          </div>
+          {ratio_image && (
+            <div className="ml-4 flex-shrink-0 w-16 h-24">
+              <Image
+                src={ratio_image}
+                alt={`${title} ratio`}
+                width={64}
+                height={96}
+                className="w-full h-full object-contain"
+              />
+            </div>
+          )}
         </div>
-        
+
         <p className="text-stone-600 text-base mb-4 line-clamp-2">
           {summary_one_liner}
         </p>
-        
+
         <div className="flex items-center gap-4 text-xs text-stone-500">
           <span className="flex items-center gap-1">
             <span className="font-medium">Base:</span> {base}
