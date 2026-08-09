@@ -121,9 +121,9 @@ No. Iced green tea is brewed from steeped tea leaves, which are then removed. An
 
 No. An iced matcha latte is tea-based, even though it appears on café menus alongside espresso drinks. The base is matcha — powdered green tea — combined with milk and ice. There is no espresso unless you order a dirty matcha, which adds a shot of espresso.
 
-### Can I make an iced matcha latte without milk? {#dairy-free}
+### Can I make an iced matcha latte without dairy milk? {#dairy-free}
 
-Yes. Any non-dairy milk works — oat, almond, coconut, or soy. You can also make an iced matcha with just water and ice (sometimes called an "iced matcha" without the "latte"), which highlights the matcha flavor without any dairy or plant-milk taste.
+Yes. Any non-dairy milk works — oat, almond, coconut, or soy. See [milk options](/make-it-yours/milk) for more on how each one changes the drink. You can also make an iced matcha with just water and ice (sometimes called an "iced matcha" without the "latte"), which highlights the matcha flavor without any dairy or plant-milk taste.
 
 ## 📌 Good to Know {#matcha-color-quality}
 
