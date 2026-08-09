@@ -69,7 +69,7 @@ Matcha powder does not truly dissolve — it's finely ground tea leaf, not a sol
 
 This is why cafés whisk matcha with a small amount of warm water first — usually just 1-2 tablespoons — to create a smooth paste. Once whisked, the paste combines evenly with cold milk and ice. Skipping this step is a common reason an iced matcha latte turns out lumpy.
 
-At home, a bamboo whisk called a *chasen* works best, but a small electric milk frother also does the job. A tightly-sealed shaker bottle can work in a pinch.
+At home, a bamboo whisk called a *chasen* *(chah-SEN)* works best, but a small electric milk frother also does the job. A tightly-sealed shaker bottle can work in a pinch.
 
 ## How to Order {#how-to-order}
 
