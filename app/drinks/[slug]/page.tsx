@@ -5,6 +5,7 @@ import Image from 'next/image'
 import fs from 'fs'
 import path from 'path'
 import DrinkQuickFacts from '@/components/DrinkQuickFacts'
+import RatioGraphic from '@/components/RatioGraphic'
 import TryNextLinks from '@/components/TryNextLinks'
 import CalloutBox from '@/components/CalloutBox'
 
@@ -140,45 +141,25 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
 
         {/* Quick facts block */}
         <DrinkQuickFacts
-          drinkSlug={slug}
           strength={drink.strength}
           texture={drink.texture}
           level={drink.level}
           served={drink.served}
           base={drink.base}
-          ratioAlt={drink.ratio_alt}
-          ratioCaption={drink.ratio_caption}
+          heroImage={heroImageExists ? drink.hero_image : undefined}
+          heroAlt={drink.hero_alt || title}
+          heroCaption={drink.hero_caption}
+          heroCredit={drink.hero_credit}
         />
 
-        {/* Hero image — floats right inside article on desktop, full-width above article on mobile.
-            Aligns with top of article (matches article's mt-10 spacing).
-            Renders only if file actually exists in public/.
-            Caption and credit render below image when provided in frontmatter. */}
-        {heroImageExists && (
-          <div className="mt-10 md:float-right md:ml-8 md:mb-4 md:w-64">
-            <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-stone-100">
-              <Image
-                src={drink.hero_image}
-                alt={drink.hero_alt || title}
-                fill
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 256px"
-              />
-            </div>
-            {(drink.hero_caption || drink.hero_credit) && (
-              <div className="mt-2 text-xs text-stone-500 leading-snug">
-                {drink.hero_caption && (
-                  <p className="italic">{drink.hero_caption}</p>
-                )}
-                {drink.hero_credit && (
-                  <p className={drink.hero_caption ? 'mt-1' : ''}>
-                    Photo: {drink.hero_credit}
-                  </p>
-                )}
-              </div>
-            )}
-          </div>
-        )}
+        {/* Ratio diagram — floats right inside article on desktop, full-width above article on mobile.
+            No top margin on desktop: the quick facts block's bottom margin already aligns it with the article. */}
+        <div className="mt-10 md:mt-0 md:float-right md:ml-8 md:mb-4 md:w-64 bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center">
+          <RatioGraphic drink={slug} alt={drink.ratio_alt} size="md" />
+          <p className="mt-3 text-sm text-stone-500 italic text-center">
+            {drink.ratio_caption ?? `${title} proportions`}
+          </p>
+        </div>
 
         {/* Main article content
             - prose-stone handles color
