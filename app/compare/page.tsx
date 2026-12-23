@@ -26,6 +26,7 @@ const sections = [
       'cafe-au-lait-vs-latte',
       'spanish-latte-vs-latte',
       'spanish-latte-vs-vietnamese-iced-coffee',
+      'vietnamese-egg-coffee-vs-vietnamese-iced-coffee',
       'mocha-vs-hot-chocolate',
       'ristretto-vs-espresso',
       'macchiato-vs-latte-macchiato',

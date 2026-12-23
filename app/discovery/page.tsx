@@ -27,7 +27,7 @@ const discoveries = [
       'Strong Vietnamese coffee crowned with a cloud of whipped egg yolk foam. Rich and surprisingly dessert-like.',
     image: '/images/discover/vietnamese-egg-coffee.jpg',
     tag: 'Vietnamese Classic',
-    href: null,
+    href: '/drinks/vietnamese-egg-coffee',
     isNew: false,
   },
   {

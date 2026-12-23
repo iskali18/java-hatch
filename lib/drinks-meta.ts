@@ -558,6 +558,18 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     has_page:    true,
   },
   {
+    slug:        'vietnamese-egg-coffee',
+    name:        'Vietnamese Egg Coffee',
+    level:       'adventurer',
+    strength:    'strong',
+    texture:     'creamy',
+    served:      'hot or iced',
+    base:        'Coffee',
+    ratio_image: '/images/ratios/vietnamese-egg-coffee-ratio-diagram.svg',
+    // No caffeine fields: there is no reliable standard value, so it stays out of the /caffeine hub.
+    has_page:    true,
+  },
+  {
     slug:        'vietnamese-iced-coffee',
     name:        'Vietnamese Iced Coffee',
     pronunciation: 'kah feh soo-ah DAH',
