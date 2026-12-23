@@ -1,58 +1,62 @@
+import Image from 'next/image'
 import LevelBadge from './LevelBadge'
-import RatioGraphic from './RatioGraphic'
 import { getLadderLevel, type LadderLevel } from '@/lib/ladder'
 
 interface DrinkQuickFactsProps {
-  drinkSlug: string
   strength: string
   texture: string
   level: LadderLevel
   served: string
   base: string
-  ratioAlt?: string
-  ratioCaption?: string
+  heroImage?: string
+  heroAlt?: string
+  heroCaption?: string
+  heroCredit?: string
 }
 
 export default function DrinkQuickFacts({
-  drinkSlug,
   strength,
   texture,
   level,
   served,
   base,
-  ratioAlt,
-  ratioCaption
+  heroImage,
+  heroAlt = '',
+  heroCaption,
+  heroCredit
 }: DrinkQuickFactsProps) {
 
   const ladderInfo = getLadderLevel(level)
 
-  const formatDrinkName = (slug: string) =>
-    slug
-      .split('-')
-      .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-      .join(' ')
-
-  const drinkName = formatDrinkName(drinkSlug)
-
-  const caption =
-    ratioCaption ?? `${drinkName} proportions`
-
   return (
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
 
-      {/* Ratio graphic */}
-      <div className="bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center self-start">
-
-        <RatioGraphic drink={drinkSlug} alt={ratioAlt} size="md" />
-
-        <p className="mt-3 text-sm text-stone-500 italic text-center">
-          {caption}
-        </p>
-
-      </div>
+      {/* Drink photo — omitted when the drink has no photo; quick facts then span the full width */}
+      {heroImage && (
+        <div className="self-start">
+          <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-stone-100">
+            <Image
+              src={heroImage}
+              alt={heroAlt}
+              fill
+              loading="eager"
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 256px"
+            />
+          </div>
+          {(heroCaption || heroCredit) && (
+            <div className="mt-2 text-xs text-stone-500 leading-snug">
+              {heroCaption && <p className="italic">{heroCaption}</p>}
+              {heroCredit && (
+                <p className={heroCaption ? 'mt-1' : ''}>Photo: {heroCredit}</p>
+              )}
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Quick facts */}
-      <div className="md:col-span-2 bg-stone-50 rounded-xl p-6 border border-stone-200">
+      <div className={`${heroImage ? 'md:col-span-2' : 'md:col-span-3'} bg-stone-50 rounded-xl p-6 border border-stone-200`}>
         <h3 className="font-semibold text-espresso mb-4">Quick Facts</h3>
 
         <div className="grid grid-cols-2 gap-4">
