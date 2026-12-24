@@ -164,14 +164,14 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
         {/* Main article content
             - prose-stone handles color
             - No prose-lg: font sizing handled globally
-            - H2: divider below, generous top margin
+            - H2: divider below, generous top margin; flow-root stops the divider short of the floated ratio diagram
             - H3: no divider, moderate top margin
             - Left-aligned throughout (prose default)
         */}
         <article
           className="prose prose-stone max-w-none mt-10
             prose-headings:text-espresso
-            prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-12 prose-h2:mb-4 prose-h2:border-b prose-h2:pb-3 prose-h2:border-stone-200
+            prose-h2:flow-root prose-h2:text-2xl prose-h2:font-bold prose-h2:mt-12 prose-h2:mb-4 prose-h2:border-b prose-h2:pb-3 prose-h2:border-stone-200
             prose-h3:text-xl prose-h3:font-semibold prose-h3:mt-8 prose-h3:mb-3
             prose-p:text-stone-700 prose-p:leading-relaxed prose-p:mb-5
             prose-strong:text-stone-900
