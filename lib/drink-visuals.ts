@@ -28,10 +28,16 @@ interface CanonicalImage {
 }
 
 const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
+  'affogato': {
+    ratio: {
+      status: 'candidate',
+      alt: 'Illustrated affogato diagram: 1 shot of espresso poured over 1 scoop of vanilla gelato in a glass dessert bowl.',
+    },
+  },
   'cappuccino': {
     ratio: {
       status: 'candidate',
-      alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+      alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: 1/3 milk foam, 1/3 steamed milk, 1/3 espresso.',
     },
   },
   'matcha-latte': {
