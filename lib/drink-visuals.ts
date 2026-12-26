@@ -13,9 +13,10 @@
 // status: 'approved'   shown everywhere.
 //
 // A real photo always wins: the generated photo is used only when the drink's
-// hero_image file doesn't exist. Ratio diagrams replace the SVG, which stays as
-// the fallback for drinks without an entry or whose file is missing. Small card thumbnails always use the SVG, because the
-// labels in the ratio diagrams cannot be read at that size.
+// hero_image file doesn't exist. A new ratio diagram replaces the drink's SVG:
+// set status 'approved', point ratio_image in lib/drinks-meta.ts at the WebP
+// (drink cards use it) and delete the SVG. Drinks without a new diagram, or with
+// one that is still a candidate, keep the SVG.
 //
 // Server-only: uses fs, so do not import it from a client component.
 
@@ -28,10 +29,76 @@ interface CanonicalImage {
 }
 
 const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
+  'affogato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated affogato ratio diagram with labeled layers, top to bottom: espresso, vanilla gelato.',
+    },
+  },
+  'americano': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated americano ratio diagram with labeled layers, top to bottom: hot water, espresso.',
+    },
+  },
+  'babyccino': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated babyccino ratio diagram with labeled layers, top to bottom: cocoa dusting, milk foam, steamed milk.',
+    },
+  },
+  'bubble-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated bubble tea ratio diagram with labeled layers, top to bottom: milk, tea, with tapioca pearls at the bottom.',
+    },
+  },
+  'cafe-au-lait': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated café au lait ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, drip coffee.',
+    },
+  },
   'cappuccino': {
     ratio: {
-      status: 'candidate',
+      status: 'approved',
       alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+    },
+  },
+  'caramel-macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, vanilla-flavored steamed milk, espresso.',
+    },
+  },
+  'cascara-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass filled with deep red cascara tea.',
+    },
+  },
+  'chai-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
+    },
+  },
+  'cold-brew': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of cold brew with ice cubes throughout.',
+    },
+  },
+  'cortado': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated cortado ratio diagram with labeled layers, top to bottom: steamed milk, espresso.',
+    },
+  },
+  'dirty-chai': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated dirty chai ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate, espresso.',
     },
   },
   'matcha-latte': {

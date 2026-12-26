@@ -23,6 +23,9 @@ export default function DrinkCard({
   served,
   base
 }: DrinkCardProps) {
+  // New ratio diagrams are square artwork; the SVGs are tall and narrow.
+  const isSquare = ratio_image?.endsWith('.webp')
+
   return (
     <Link
       href={`/drinks/${slug}`}
@@ -37,13 +40,13 @@ export default function DrinkCard({
             <LevelBadge level={level} size="sm" />
           </div>
           {ratio_image && (
-            <div className="ml-4 flex-shrink-0 w-16 h-24">
+            <div className={`ml-4 flex-shrink-0 h-24 ${isSquare ? 'w-24' : 'w-16'}`}>
               <Image
                 src={ratio_image}
                 alt={`${title} ratio`}
-                width={64}
+                width={isSquare ? 96 : 64}
                 height={96}
-                className="w-full h-full object-contain"
+                className={`w-full h-full object-contain ${isSquare ? 'rounded-lg' : ''}`}
               />
             </div>
           )}

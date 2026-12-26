@@ -35,7 +35,7 @@ export interface DrinkMeta {
   texture:       Texture
   served:        Served
   base:          Base
-  ratio_image?:  string         // path to SVG, e.g. "/images/ratios/latte-ratio-diagram.svg"
+  ratio_image?:  string         // path to the ratio diagram, e.g. "/images/ratios/latte-ratio-diagram.svg"
   has_page:      boolean        // false = drink exists in compare data only; no /drinks/ page yet
   variant_of?:   string         // slug of parent drink, e.g. 'latte' for vanilla-latte
 
@@ -62,7 +62,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot espresso over cold ice cream',
     base:        'Coffee',
-    ratio_image: '/images/ratios/affogato-ratio-diagram.svg',
+    ratio_image: '/images/ratios/affogato-ratio-diagram.webp',
     caffeine_min:    60,
     caffeine_max:    80,
     caffeine_level:  'Medium',
@@ -78,7 +78,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'clean',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/americano-ratio-diagram.svg',
+    ratio_image: '/images/ratios/americano-ratio-diagram.webp',
     caffeine_min:    120,
     caffeine_max:    160,
     caffeine_level:  'High',
@@ -95,7 +95,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cappuccino-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cappuccino-ratio-diagram.webp',
     caffeine_min:    60,
     caffeine_max:    80,
     caffeine_level:  'Medium',
@@ -111,7 +111,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/caramel-macchiato-ratio-diagram.svg',
+    ratio_image: '/images/ratios/caramel-macchiato-ratio-diagram.webp',
     caffeine_min:    80,
     caffeine_max:    150,
     caffeine_level:  'Medium-High',
@@ -128,7 +128,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'crisp',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/cascara-tea-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cascara-tea-ratio-diagram.webp',
     caffeine_min:    20,
     caffeine_max:    40,
     caffeine_level:  'Low',
@@ -144,7 +144,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/chai-latte-ratio-diagram.svg',
+    ratio_image: '/images/ratios/chai-latte-ratio-diagram.webp',
     caffeine_min:    40,
     caffeine_max:    70,
     caffeine_level:  'Medium',
@@ -160,7 +160,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'smooth',
     served:      'iced',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cold-brew-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cold-brew-ratio-diagram.webp',
     caffeine_min:    120,
     caffeine_max:    200,
     caffeine_level:  'High',
@@ -177,7 +177,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'velvety',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cortado-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cortado-ratio-diagram.webp',
     caffeine_min:    60,
     caffeine_max:    120,
     caffeine_level:  'Medium-High',
@@ -193,7 +193,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/dirty-chai-ratio-diagram.svg',
+    ratio_image: '/images/ratios/dirty-chai-ratio-diagram.webp',
     caffeine_min:    110,
     caffeine_max:    135,
     caffeine_level:  'Medium-High',
@@ -715,7 +715,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Milk',
-    ratio_image: '/images/ratios/babyccino-ratio-diagram.svg',
+    ratio_image: '/images/ratios/babyccino-ratio-diagram.webp',
     caffeine_min:    0,
     caffeine_max:    0,
     caffeine_level:  'None',
@@ -833,7 +833,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/bubble-tea-ratio-diagram.svg',
+    ratio_image: '/images/ratios/bubble-tea-ratio-diagram.webp',
     has_page:    false,
   },
   {
@@ -845,7 +845,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cafe-au-lait-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cafe-au-lait-ratio-diagram.webp',
     has_page:    false,
   },
   {
