@@ -50,6 +50,7 @@ interface Drink {
   summary_one_liner: string
   level: string
   ratio_image?: string
+  card_image?: string
   strength: string
   served: string
   base: string
@@ -278,6 +279,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
                     summary_one_liner={drink.summary_one_liner}
                     level={drink.level}
                     ratio_image={drink.ratio_image}
+                    card_image={drink.card_image}
                     strength={drink.strength}
                     served={drink.served}
                     base={drink.base}
@@ -305,6 +307,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
                     summary_one_liner={drink.summary_one_liner}
                     level={drink.level}
                     ratio_image={drink.ratio_image}
+                    card_image={drink.card_image}
                     strength={drink.strength}
                     served={drink.served}
                     base={drink.base}
@@ -332,6 +335,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
                     summary_one_liner={drink.summary_one_liner}
                     level={drink.level}
                     ratio_image={drink.ratio_image}
+                    card_image={drink.card_image}
                     strength={drink.strength}
                     served={drink.served}
                     base={drink.base}
@@ -355,6 +359,7 @@ function CafeJourneyInner({ seekerDrinks, navigatorDrinks, adventurerDrinks }: P
                   summary_one_liner={drink.summary_one_liner}
                   level={drink.level}
                   ratio_image={drink.ratio_image}
+                  card_image={drink.card_image}
                   strength={drink.strength}
                   served={drink.served}
                   base={drink.base}

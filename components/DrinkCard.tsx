@@ -8,6 +8,7 @@ interface DrinkCardProps {
   summary_one_liner: string
   level: 'seeker' | 'navigator' | 'adventurer'
   ratio_image?: string
+  card_image?: string
   strength: string
   served: string
   base: string
@@ -19,13 +20,11 @@ export default function DrinkCard({
   summary_one_liner,
   level,
   ratio_image,
+  card_image,
   strength,
   served,
   base
 }: DrinkCardProps) {
-  // New ratio diagrams are square artwork; the SVGs are tall and narrow.
-  const isSquare = ratio_image?.endsWith('.webp')
-
   return (
     <Link
       href={`/drinks/${slug}`}
@@ -39,14 +38,24 @@ export default function DrinkCard({
             </h3>
             <LevelBadge level={level} size="sm" />
           </div>
-          {ratio_image && (
-            <div className={`ml-4 flex-shrink-0 h-24 ${isSquare ? 'w-24' : 'w-16'}`}>
+          {card_image ? (
+            <div className="ml-4 flex-shrink-0 w-24 h-24">
+              <Image
+                src={card_image}
+                alt={title}
+                width={96}
+                height={96}
+                className="w-full h-full object-contain"
+              />
+            </div>
+          ) : ratio_image && (
+            <div className="ml-4 flex-shrink-0 w-16 h-24">
               <Image
                 src={ratio_image}
                 alt={`${title} ratio`}
-                width={isSquare ? 96 : 64}
+                width={64}
                 height={96}
-                className={`w-full h-full object-contain ${isSquare ? 'rounded-lg' : ''}`}
+                className="w-full h-full object-contain"
               />
             </div>
           )}

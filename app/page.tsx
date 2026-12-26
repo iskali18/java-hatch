@@ -245,6 +245,7 @@ export default async function HomePage() {
                 summary_one_liner={drink.summary_one_liner}
                 level={drink.level}
                 ratio_image={drink.ratio_image}
+                card_image={drink.card_image}
                 strength={drink.strength}
                 served={drink.served}
                 base={drink.base}

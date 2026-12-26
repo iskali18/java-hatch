@@ -13,10 +13,10 @@
 // status: 'approved'   shown everywhere.
 //
 // A real photo always wins: the generated photo is used only when the drink's
-// hero_image file doesn't exist. A new ratio diagram replaces the drink's SVG:
-// set status 'approved', point ratio_image in lib/drinks-meta.ts at the WebP
-// (drink cards use it) and delete the SVG. Drinks without a new diagram, or with
-// one that is still a candidate, keep the SVG.
+// hero_image file doesn't exist. On guides and comparisons, a new ratio diagram
+// replaces the drink's SVG: save the WebP and add an 'approved' entry below.
+// Keep the SVG, because drink cards use it until the drink has its own card
+// image (public/images/cards/<slug>.webp).
 //
 // Server-only: uses fs, so do not import it from a client component.
 

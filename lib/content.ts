@@ -33,6 +33,13 @@ export function getDrinkMetaBySlug(drinkSlug: string) {
 // Merges drinks-meta fields on top of .md frontmatter fields.
 // drinks-meta.ts is the single source of truth for:
 // level, strength, texture, served, base, ratio_image
+// Illustration for drink cards. Picked up automatically once the file exists;
+// until then the card shows the drink's simple ratio SVG.
+function getCardImage(drinkSlug: string) {
+  const src = `/images/cards/${drinkSlug}.webp`
+  return fs.existsSync(path.join(process.cwd(), 'public', src)) ? src : undefined
+}
+
 function mergeMeta(drinkSlug: string, data: Record<string, any>) {
   const meta = getDrinkMetaBySlug(drinkSlug)
   if (!meta) return data
@@ -44,6 +51,7 @@ function mergeMeta(drinkSlug: string, data: Record<string, any>) {
     served:      meta.served,
     base:        meta.base,
     ratio_image: meta.ratio_image,
+    card_image:  getCardImage(drinkSlug),
   }
 }
 
