@@ -32,13 +32,73 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   'affogato': {
     ratio: {
       status: 'approved',
-      alt: 'Illustrated affogato diagram: 1 shot of espresso poured over 1 scoop of vanilla gelato in a glass dessert bowl.',
+      alt: 'Illustrated affogato ratio diagram with labeled layers, top to bottom: espresso, vanilla gelato.',
+    },
+  },
+  'americano': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated americano ratio diagram with labeled layers, top to bottom: hot water, espresso.',
+    },
+  },
+  'babyccino': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated babyccino ratio diagram with labeled layers, top to bottom: cocoa dusting, milk foam, steamed milk.',
+    },
+  },
+  'bubble-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated bubble tea ratio diagram with labeled layers, top to bottom: milk, tea, with tapioca pearls at the bottom.',
+    },
+  },
+  'cafe-au-lait': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated café au lait ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, drip coffee.',
     },
   },
   'cappuccino': {
     ratio: {
       status: 'approved',
-      alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: 1/3 milk foam, 1/3 steamed milk, 1/3 espresso.',
+      alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+    },
+  },
+  'caramel-macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, vanilla-flavored steamed milk, espresso.',
+    },
+  },
+  'cascara-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass filled with deep red cascara tea.',
+    },
+  },
+  'chai-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, spiced chai concentrate.',
+    },
+  },
+  'cold-brew': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of cold brew with ice cubes throughout.',
+    },
+  },
+  'cortado': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated cortado ratio diagram with labeled layers, top to bottom: steamed milk, espresso.',
+    },
+  },
+  'dirty-chai': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated dirty chai ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate, espresso.',
     },
   },
   'matcha-latte': {
