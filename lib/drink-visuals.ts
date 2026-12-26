@@ -8,12 +8,13 @@
 //
 // To add a drink: save the files at those paths and add an entry below.
 //
-// status: 'candidate'  shown on preview deployments only. The live site keeps
-//                      the existing photo and SVG.
+// status: 'candidate'  shown on preview deployments only. The live site is
+//                      unchanged.
 // status: 'approved'   shown everywhere.
 //
-// Drinks without an entry, or whose file is missing, keep their existing
-// hero_image and SVG. Small card thumbnails always use the SVG, because the
+// A real photo always wins: the generated photo is used only when the drink's
+// hero_image file doesn't exist. Ratio diagrams replace the SVG, which stays as
+// the fallback for drinks without an entry or whose file is missing. Small card thumbnails always use the SVG, because the
 // labels in the ratio diagrams cannot be read at that size.
 //
 // Server-only: uses fs, so do not import it from a client component.
@@ -28,10 +29,6 @@ interface CanonicalImage {
 
 const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
   'cappuccino': {
-    photo: {
-      status: 'candidate',
-      alt: 'Cappuccino in a clear glass cup, with espresso and milk beneath a thick cap of milk foam dusted with cocoa.',
-    },
     ratio: {
       status: 'candidate',
       alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
@@ -74,15 +71,15 @@ function resolveCanonical(image: CanonicalImage | undefined, src: string): Drink
   return existsInPublic(src) ? { src, alt: image.alt, canonical: true } : null
 }
 
-/** Finished-drink image: canonical WebP, else hero_image if the file exists, else null. */
+/** Finished-drink image: the real photo (hero_image) if the file exists, else the generated WebP, else null. */
 export function getDrinkPhoto(
   slug: string,
   drink?: { hero_image?: string; hero_alt?: string } | null
 ): DrinkImage | null {
-  const canonical = resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
-  if (canonical) return canonical
-  if (!drink?.hero_image || !existsInPublic(drink.hero_image)) return null
-  return { src: drink.hero_image, alt: drink.hero_alt, canonical: false }
+  if (drink?.hero_image && existsInPublic(drink.hero_image)) {
+    return { src: drink.hero_image, alt: drink.hero_alt, canonical: false }
+  }
+  return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
 }
 
 /** Ratio diagram: canonical WebP, else the existing SVG, else null. */

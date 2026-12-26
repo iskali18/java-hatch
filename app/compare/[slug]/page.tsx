@@ -61,7 +61,7 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
     tryNextDrinks.push({ slug: comparison.right_drink_slug, title: rightTitle })
   }
 
-  // Same canonical artwork as the drink guides when available, else the existing photo and SVG.
+  // Same images as the drink guides, picked by the same rules.
   // The SVG renders even if the drink page hasn't been authored yet.
   const leftRatio = getRatioDiagram(comparison.left_drink_slug, leftDrink)
   const rightRatio = getRatioDiagram(comparison.right_drink_slug, rightDrink)

@@ -53,7 +53,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
   const faqItems = Array.isArray(drink.faq) ? drink.faq : []
   const tryNextSlugs = Array.isArray(drink.try_next) ? drink.try_next : []
 
-  // Canonical artwork when available, else the existing photo and SVG
+  // Real photo first, generated photo only if there is none; labeled diagram first, else the SVG
   const photo = getDrinkPhoto(slug, drink)
   const ratio = getRatioDiagram(slug, drink)
 
