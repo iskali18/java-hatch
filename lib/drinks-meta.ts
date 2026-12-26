@@ -35,7 +35,7 @@ export interface DrinkMeta {
   texture:       Texture
   served:        Served
   base:          Base
-  ratio_image?:  string         // path to SVG, e.g. "/images/ratios/latte-ratio-diagram.svg"
+  ratio_image?:  string         // path to the ratio diagram, e.g. "/images/ratios/latte-ratio-diagram.svg"
   has_page:      boolean        // false = drink exists in compare data only; no /drinks/ page yet
   variant_of?:   string         // slug of parent drink, e.g. 'latte' for vanilla-latte
 
@@ -62,7 +62,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot espresso over cold ice cream',
     base:        'Coffee',
-    ratio_image: '/images/ratios/affogato-ratio-diagram.svg',
+    ratio_image: '/images/ratios/affogato-ratio-diagram.webp',
     caffeine_min:    60,
     caffeine_max:    80,
     caffeine_level:  'Medium',
@@ -95,7 +95,7 @@ const DRINKS_WITH_PAGES: DrinkMeta[] = [
     texture:     'foamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/cappuccino-ratio-diagram.svg',
+    ratio_image: '/images/ratios/cappuccino-ratio-diagram.webp',
     caffeine_min:    60,
     caffeine_max:    80,
     caffeine_level:  'Medium',

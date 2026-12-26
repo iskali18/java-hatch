@@ -13,9 +13,10 @@
 // status: 'approved'   shown everywhere.
 //
 // A real photo always wins: the generated photo is used only when the drink's
-// hero_image file doesn't exist. Ratio diagrams replace the SVG, which stays as
-// the fallback for drinks without an entry or whose file is missing. Small card thumbnails always use the SVG, because the
-// labels in the ratio diagrams cannot be read at that size.
+// hero_image file doesn't exist. A new ratio diagram replaces the drink's SVG:
+// set status 'approved', point ratio_image in lib/drinks-meta.ts at the WebP
+// (drink cards use it) and delete the SVG. Drinks without a new diagram, or with
+// one that is still a candidate, keep the SVG.
 //
 // Server-only: uses fs, so do not import it from a client component.
 
@@ -30,13 +31,13 @@ interface CanonicalImage {
 const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
   'affogato': {
     ratio: {
-      status: 'candidate',
+      status: 'approved',
       alt: 'Illustrated affogato diagram: 1 shot of espresso poured over 1 scoop of vanilla gelato in a glass dessert bowl.',
     },
   },
   'cappuccino': {
     ratio: {
-      status: 'candidate',
+      status: 'approved',
       alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: 1/3 milk foam, 1/3 steamed milk, 1/3 espresso.',
     },
   },
