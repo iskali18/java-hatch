@@ -42,7 +42,7 @@ Served hot, the spices feel richer and more aromatic. Served iced, the flavors b
 
 Traditional masala chai is made by brewing black tea with spices like cinnamon, ginger, cardamom, clove, and star anise, often with milk and sugar. In India, where masala chai has deep roots, *chai* simply means "tea." The café drink English speakers call a "chai latte" is a Western café version of masala chai.
 
-Most Western cafés use a prepared chai concentrate so the flavor stays consistent and easy to combine with milk. The concentrate is mixed with steamed milk to create the latte. Store-bought chai concentrate is often mixed with milk in roughly equal parts, but proportions vary by recipe.
+Most Western cafés use a prepared chai concentrate so the flavor stays consistent and easy to combine with milk. The concentrate is mixed with steamed milk, often in roughly equal parts, to create the latte.
 
 Because the drink is built on spiced tea rather than roasted coffee, it usually tastes sweeter and less bitter than espresso-based drinks.
 
