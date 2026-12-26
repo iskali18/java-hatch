@@ -5,7 +5,7 @@ hero_image: /images/drinks/vietnamese-iced-coffee.jpg
 summary_one_liner: "Strong coffee with sweetened condensed milk over ice—bold, sweet, and highly concentrated."
 seo_title: "What Is Vietnamese Iced Coffee? Phin Filter, Robusta, and Taste"
 seo_description: "Learn what Vietnamese iced coffee (cà phê sữa đá) is, how it's made, and what to expect when ordering it."
-try_next: [cold-brew, iced-latte]
+try_next: [cold-brew, iced-latte, vietnamese-egg-coffee]
 ratio_caption: "Vietnamese Iced Coffee proportions (top to bottom: coffee, condensed milk; ice throughout)"
 ---
 
@@ -81,4 +81,4 @@ In Vietnam, this drink is called *cà phê sữa đá*, which translates to “c
 
 ## Try Next
 
-If you enjoy the bold coffee flavor but want something less sweet, try a **[cold brew](/drinks/cold-brew)**. For a smoother, milk-based option, try an **[iced latte](/drinks/iced-latte)**.
+If you enjoy the bold coffee flavor but want something less sweet, try a **[cold brew](/drinks/cold-brew)**. For a smoother, milk-based option, try an **[iced latte](/drinks/iced-latte)**. For another Vietnamese specialty, try **[Vietnamese egg coffee](/drinks/vietnamese-egg-coffee)**, or see [how the two compare](/compare/vietnamese-egg-coffee-vs-vietnamese-iced-coffee).
