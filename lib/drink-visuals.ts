@@ -80,7 +80,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   'chai-latte': {
     ratio: {
       status: 'approved',
-      alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, spiced chai concentrate.',
+      alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
     },
   },
   'cold-brew': {
