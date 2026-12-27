@@ -6,6 +6,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from '@/components/LevelBadge'
 import TryNextLinks from '@/components/TryNextLinks'
+import { DrinkDrawingFrame } from '@/components/DrinkDrawing'
 import RatioDiagramPair from '@/components/RatioDiagramPair'
 import { getDrinkPhoto, getRatioDiagram } from '@/lib/drink-visuals'
 
@@ -67,6 +68,8 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
   const rightRatio = getRatioDiagram(comparison.right_drink_slug, rightDrink)
   const leftPhoto = getDrinkPhoto(comparison.left_drink_slug, leftDrink)
   const rightPhoto = getDrinkPhoto(comparison.right_drink_slug, rightDrink)
+  // Two drawings get square frames; next to a photo, a drawing takes the photo's shape.
+  const drawingFrame = leftPhoto?.drawing && rightPhoto?.drawing ? 'aspect-square' : 'aspect-[3/4]'
   const showPhotosAtTop = Boolean(leftPhoto && rightPhoto)
 
   // Labeled diagrams can't be read inside a table cell, so they get their own larger block.
@@ -187,30 +190,46 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       {leftPhoto && rightPhoto ? (
         <div className="flex flex-col sm:flex-row items-center sm:items-start justify-center gap-6 sm:gap-8 mb-12">
           <div className="flex flex-col items-center gap-3 w-full sm:w-auto sm:max-w-xs">
-            <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
-              <Image
+            {leftPhoto.drawing ? (
+              <DrinkDrawingFrame
                 src={leftPhoto.src}
-                alt={leftPhoto.alt ?? `${leftTitle}`}
-                width={256}
-                height={341}
-                className={`w-full h-full ${leftPhoto.canonical ? 'object-contain' : 'object-cover'}`}
+                alt={leftPhoto.alt ?? leftTitle}
+                className={`w-full sm:w-64 ${drawingFrame}`}
               />
-            </div>
+            ) : (
+              <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
+                <Image
+                  src={leftPhoto.src}
+                  alt={leftPhoto.alt ?? `${leftTitle}`}
+                  width={256}
+                  height={341}
+                  className={`w-full h-full ${leftPhoto.canonical ? 'object-contain' : 'object-cover'}`}
+                />
+              </div>
+            )}
             <span className="text-base font-bold text-espresso">{leftTitle}</span>
           </div>
 
           <span className="text-2xl font-light text-stone-300 self-center sm:pt-32">vs</span>
 
           <div className="flex flex-col items-center gap-3 w-full sm:w-auto sm:max-w-xs">
-            <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
-              <Image
+            {rightPhoto.drawing ? (
+              <DrinkDrawingFrame
                 src={rightPhoto.src}
-                alt={rightPhoto.alt ?? `${rightTitle}`}
-                width={256}
-                height={341}
-                className={`w-full h-full ${rightPhoto.canonical ? 'object-contain' : 'object-cover'}`}
+                alt={rightPhoto.alt ?? rightTitle}
+                className={`w-full sm:w-64 ${drawingFrame}`}
               />
-            </div>
+            ) : (
+              <div className="aspect-[3/4] w-full sm:w-64 rounded-xl overflow-hidden bg-stone-100">
+                <Image
+                  src={rightPhoto.src}
+                  alt={rightPhoto.alt ?? `${rightTitle}`}
+                  width={256}
+                  height={341}
+                  className={`w-full h-full ${rightPhoto.canonical ? 'object-contain' : 'object-cover'}`}
+                />
+              </div>
+            )}
             <span className="text-base font-bold text-espresso">{rightTitle}</span>
           </div>
         </div>

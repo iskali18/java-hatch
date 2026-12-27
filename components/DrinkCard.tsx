@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from './LevelBadge'
+import DrinkDrawing from './DrinkDrawing'
 
 interface DrinkCardProps {
   slug: string
@@ -14,19 +15,9 @@ interface DrinkCardProps {
   base: string
 }
 
-// Every card drawing sits on the same square canvas, so glass sizes compare across
-// drinks. They are all enlarged by this one amount, which makes a tall glass match
-// the height of the tall glass in the ratio SVGs. Change it here for all of them.
-const CARD_ART_SCALE = 1.6
-// Where the bottom of the glass sits on the canvas, as a fraction from the top.
-const CARD_ART_BASELINE = 0.86
-
-const cardArtStyle = {
-  width: `${CARD_ART_SCALE * 100}%`,
-  maxWidth: 'none',
-  left: `${((1 - CARD_ART_SCALE) / 2) * 100}%`,
-  bottom: `${-(1 - CARD_ART_BASELINE) * CARD_ART_SCALE * 100}%`,
-}
+// Makes a tall glass match the height of the tall glass in the ratio SVGs.
+// It applies to every card drawing, so glass sizes stay relative.
+const CARD_DRAWING_SCALE = 1.6
 
 export default function DrinkCard({
   slug,
@@ -54,14 +45,7 @@ export default function DrinkCard({
           </div>
           {card_image ? (
             <div className="relative ml-4 flex-shrink-0 w-24 h-24 overflow-clip">
-              <Image
-                src={card_image}
-                alt={title}
-                width={600}
-                height={600}
-                className="absolute h-auto pointer-events-none"
-                style={cardArtStyle}
-              />
+              <DrinkDrawing src={card_image} alt={title} scale={CARD_DRAWING_SCALE} />
             </div>
           ) : ratio_image && (
             <div className="ml-4 flex-shrink-0 w-16 h-24">

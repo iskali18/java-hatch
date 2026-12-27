@@ -12,8 +12,9 @@
 //                      unchanged.
 // status: 'approved'   shown everywhere.
 //
-// A real photo always wins: the generated photo is used only when the drink's
-// hero_image file doesn't exist. On guides and comparisons, a new ratio diagram
+// A real photo (hero_image) always wins. Without one, guides and comparisons show
+// the drink's drawing (public/images/cards/<slug>.webp, alt text in drawingAlt),
+// and only then the generated photo. On guides and comparisons, a new ratio diagram
 // replaces the drink's SVG: save the WebP and add an 'approved' entry below.
 // Keep the SVG, because drink cards use it until the drink has its own card
 // image (public/images/cards/<slug>.webp).
@@ -28,7 +29,7 @@ interface CanonicalImage {
   alt: string
 }
 
-const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
+const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage; drawingAlt?: string }> = {
   'affogato': {
     ratio: {
       status: 'approved',
@@ -192,12 +193,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'vietnamese-egg-coffee': {
+    drawingAlt: 'Illustration of Vietnamese egg coffee in a small glass, with golden whipped egg cream over dark coffee.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated Vietnamese egg coffee ratio diagram with labeled layers, top to bottom: whipped egg cream, strong coffee.',
     },
   },
   'vietnamese-iced-coffee': {
+    drawingAlt: 'Illustration of Vietnamese iced coffee in a tall glass, creamy brown coffee with ice cubes.',
     photo: {
       status: 'candidate',
       alt: 'Vietnamese iced coffee in a tall glass, with dark coffee over ice and a layer of condensed milk at the bottom.',
@@ -217,6 +220,7 @@ export interface DrinkImage {
   src: string
   alt?: string        // undefined when the drink has no alt text of its own
   canonical: boolean  // true for Visual Standard artwork, false for the existing image
+  drawing?: boolean   // true for a card drawing, which needs DrinkDrawingFrame
 }
 
 const existsInPublic = (src: string) =>
@@ -228,13 +232,17 @@ function resolveCanonical(image: CanonicalImage | undefined, src: string): Drink
   return existsInPublic(src) ? { src, alt: image.alt, canonical: true } : null
 }
 
-/** Finished-drink image: the real photo (hero_image) if the file exists, else the generated WebP, else null. */
+/** Finished-drink image: the real photo (hero_image) if the file exists, else the drawing, else the generated WebP, else null. */
 export function getDrinkPhoto(
   slug: string,
   drink?: { hero_image?: string; hero_alt?: string } | null
 ): DrinkImage | null {
   if (drink?.hero_image && existsInPublic(drink.hero_image)) {
     return { src: drink.hero_image, alt: drink.hero_alt, canonical: false }
+  }
+  const drawing = `/images/cards/${slug}.webp`
+  if (existsInPublic(drawing)) {
+    return { src: drawing, alt: DRINK_VISUALS[slug]?.drawingAlt, canonical: true, drawing: true }
   }
   return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
 }
