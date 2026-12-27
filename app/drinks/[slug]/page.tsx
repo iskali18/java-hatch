@@ -53,7 +53,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
   const faqItems = Array.isArray(drink.faq) ? drink.faq : []
   const tryNextSlugs = Array.isArray(drink.try_next) ? drink.try_next : []
 
-  // Real photo first, generated photo only if there is none; labeled diagram first, else the SVG
+  // Real photo first, then the drink's drawing, then a generated photo; labeled diagram first, else the SVG
   const photo = getDrinkPhoto(slug, drink)
   const ratio = getRatioDiagram(slug, drink)
 
@@ -148,6 +148,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
           heroAlt={photo?.alt || title}
           heroCaption={drink.hero_caption}
           heroCredit={photo?.canonical ? undefined : drink.hero_credit}
+          heroIsDrawing={photo?.drawing}
           heroIsCutout={photo?.canonical}
         />
 

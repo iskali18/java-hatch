@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from './LevelBadge'
+import DrinkDrawing from './DrinkDrawing'
 
 interface DrinkCardProps {
   slug: string
@@ -8,10 +9,15 @@ interface DrinkCardProps {
   summary_one_liner: string
   level: 'seeker' | 'navigator' | 'adventurer'
   ratio_image?: string
+  card_image?: string
   strength: string
   served: string
   base: string
 }
+
+// Makes a tall glass match the height of the tall glass in the ratio SVGs.
+// It applies to every card drawing, so glass sizes stay relative.
+const CARD_DRAWING_SCALE = 1.6
 
 export default function DrinkCard({
   slug,
@@ -19,6 +25,7 @@ export default function DrinkCard({
   summary_one_liner,
   level,
   ratio_image,
+  card_image,
   strength,
   served,
   base
@@ -36,7 +43,11 @@ export default function DrinkCard({
             </h3>
             <LevelBadge level={level} size="sm" />
           </div>
-          {ratio_image && (
+          {card_image ? (
+            <div className="relative ml-4 flex-shrink-0 w-24 h-24 overflow-clip">
+              <DrinkDrawing src={card_image} alt={title} scale={CARD_DRAWING_SCALE} />
+            </div>
+          ) : ratio_image && (
             <div className="ml-4 flex-shrink-0 w-16 h-24">
               <Image
                 src={ratio_image}

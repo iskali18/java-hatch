@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import LevelBadge from './LevelBadge'
+import { DrinkDrawingFrame } from './DrinkDrawing'
 import { getLadderLevel, type LadderLevel } from '@/lib/ladder'
 
 interface DrinkQuickFactsProps {
@@ -12,6 +13,7 @@ interface DrinkQuickFactsProps {
   heroAlt?: string
   heroCaption?: string
   heroCredit?: string
+  heroIsDrawing?: boolean // drawing on the shared card canvas
   heroIsCutout?: boolean  // square image on a transparent background: show it whole, never crop it
 }
 
@@ -25,6 +27,7 @@ export default function DrinkQuickFacts({
   heroAlt = '',
   heroCaption,
   heroCredit,
+  heroIsDrawing = false,
   heroIsCutout = false
 }: DrinkQuickFactsProps) {
 
@@ -36,16 +39,20 @@ export default function DrinkQuickFacts({
       {/* Drink photo — omitted when the drink has no photo; quick facts then span the full width */}
       {heroImage && (
         <div className="self-start">
-          <div className={`relative ${heroIsCutout ? 'aspect-square' : 'aspect-[3/4]'} rounded-xl overflow-hidden bg-stone-100`}>
-            <Image
-              src={heroImage}
-              alt={heroAlt}
-              fill
-              loading="eager"
-              className={heroIsCutout ? 'object-contain' : 'object-cover'}
-              sizes="(max-width: 768px) 100vw, 256px"
-            />
-          </div>
+          {heroIsDrawing ? (
+            <DrinkDrawingFrame src={heroImage} alt={heroAlt} eager />
+          ) : (
+            <div className={`relative ${heroIsCutout ? 'aspect-square' : 'aspect-[3/4]'} rounded-xl overflow-hidden bg-stone-100`}>
+              <Image
+                src={heroImage}
+                alt={heroAlt}
+                fill
+                loading="eager"
+                className={heroIsCutout ? 'object-contain' : 'object-cover'}
+                sizes="(max-width: 768px) 100vw, 256px"
+              />
+            </div>
+          )}
           {(heroCaption || heroCredit) && (
             <div className="mt-2 text-xs text-stone-500 leading-snug">
               {heroCaption && <p className="italic">{heroCaption}</p>}

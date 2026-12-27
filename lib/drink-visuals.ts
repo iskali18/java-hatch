@@ -12,10 +12,12 @@
 //                      unchanged.
 // status: 'approved'   shown everywhere.
 //
-// A real photo always wins: the generated photo is used only when the drink's
-// hero_image file doesn't exist. Ratio diagrams replace the SVG, which stays as
-// the fallback for drinks without an entry or whose file is missing. Small card thumbnails always use the SVG, because the
-// labels in the ratio diagrams cannot be read at that size.
+// A real photo (hero_image) always wins. Without one, guides and comparisons show
+// the drink's drawing (public/images/cards/<slug>.webp, alt text in drawingAlt),
+// and only then the generated photo. On guides and comparisons, a new ratio diagram
+// replaces the drink's SVG: save the WebP and add an 'approved' entry below.
+// Keep the SVG, because drink cards use it until the drink has its own card
+// image (public/images/cards/<slug>.webp).
 //
 // Server-only: uses fs, so do not import it from a client component.
 
@@ -27,11 +29,161 @@ interface CanonicalImage {
   alt: string
 }
 
-const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage }> = {
+const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage; drawingAlt?: string }> = {
+  'affogato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated affogato ratio diagram with labeled layers, top to bottom: espresso, vanilla gelato.',
+    },
+  },
+  'americano': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated americano ratio diagram with labeled layers, top to bottom: hot water, espresso.',
+    },
+  },
+  'babyccino': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated babyccino ratio diagram with labeled layers, top to bottom: cocoa dusting, milk foam, steamed milk.',
+    },
+  },
+  'bubble-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated bubble tea ratio diagram with labeled layers, top to bottom: milk, tea, with tapioca pearls at the bottom.',
+    },
+  },
+  'cafe-au-lait': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated café au lait ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, drip coffee.',
+    },
+  },
   'cappuccino': {
     ratio: {
-      status: 'candidate',
+      status: 'approved',
       alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+    },
+  },
+  'caramel-macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, vanilla-flavored steamed milk, espresso.',
+    },
+  },
+  'cascara-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass filled with deep red cascara tea.',
+    },
+  },
+  'chai-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
+    },
+  },
+  'cold-brew': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of cold brew with ice cubes throughout.',
+    },
+  },
+  'cortado': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated cortado ratio diagram with labeled layers, top to bottom: steamed milk, espresso.',
+    },
+  },
+  'dirty-chai': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated dirty chai ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate, espresso.',
+    },
+  },
+  'drip-coffee': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass mug of brewed drip coffee.',
+    },
+  },
+  'english-breakfast-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass mug of amber-red English breakfast tea, labeled black tea.',
+    },
+  },
+  'espresso': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated espresso ratio diagram with labeled layers, top to bottom: crema, espresso.',
+    },
+  },
+  'espresso-tonic': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated espresso tonic ratio diagram with labeled layers, top to bottom: espresso, tonic water, with ice in the tonic water.',
+    },
+  },
+  'flat-white': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated flat white ratio diagram with labeled layers, top to bottom: microfoam, steamed milk, espresso.',
+    },
+  },
+  'hojicha-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated hojicha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, hojicha.',
+    },
+  },
+  'hot-chocolate': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated hot chocolate ratio diagram with labeled layers, top to bottom: steamed milk, chocolate.',
+    },
+  },
+  'iced-coffee': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of brewed coffee with ice cubes throughout.',
+    },
+  },
+  'iced-matcha-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated iced matcha latte ratio diagram with labeled layers, top to bottom: cold milk with ice cubes, matcha.',
+    },
+  },
+  'iced-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of brewed tea with ice cubes throughout.',
+    },
+  },
+  'latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+    },
+  },
+  'latte-macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated latte macchiato ratio diagram with labeled layers, top to bottom: milk foam, espresso, steamed milk.',
+    },
+  },
+  'lavender-steamer': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated lavender steamer ratio diagram with labeled layers, top to bottom: steamed milk, lavender syrup.',
+    },
+  },
+  'london-fog': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated London Fog ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, Earl Grey tea with vanilla.',
     },
   },
   'matcha-latte': {
@@ -40,14 +192,18 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       alt: 'Illustrated matcha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, matcha.',
     },
   },
-  'vietnamese-iced-coffee': {
-    photo: {
-      status: 'candidate',
-      alt: 'Vietnamese iced coffee in a tall glass, with dark coffee over ice and a layer of condensed milk at the bottom.',
-    },
+  'vietnamese-egg-coffee': {
+    drawingAlt: 'Illustration of Vietnamese egg coffee in a small glass, with golden whipped egg cream over dark coffee.',
     ratio: {
-      status: 'candidate',
-      alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: ice, Vietnamese coffee, condensed milk.',
+      status: 'approved',
+      alt: 'Illustrated Vietnamese egg coffee ratio diagram with labeled layers, top to bottom: whipped egg cream, strong coffee.',
+    },
+  },
+  'vietnamese-iced-coffee': {
+    drawingAlt: 'Illustration of Vietnamese iced coffee in a tall glass, creamy brown coffee with ice cubes.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: strong Vietnamese coffee with ice, sweetened condensed milk.',
     },
   },
 }
@@ -60,6 +216,7 @@ export interface DrinkImage {
   src: string
   alt?: string        // undefined when the drink has no alt text of its own
   canonical: boolean  // true for Visual Standard artwork, false for the existing image
+  drawing?: boolean   // true for a card drawing, which needs DrinkDrawingFrame
 }
 
 const existsInPublic = (src: string) =>
@@ -71,13 +228,17 @@ function resolveCanonical(image: CanonicalImage | undefined, src: string): Drink
   return existsInPublic(src) ? { src, alt: image.alt, canonical: true } : null
 }
 
-/** Finished-drink image: the real photo (hero_image) if the file exists, else the generated WebP, else null. */
+/** Finished-drink image: the real photo (hero_image) if the file exists, else the drawing, else the generated WebP, else null. */
 export function getDrinkPhoto(
   slug: string,
   drink?: { hero_image?: string; hero_alt?: string } | null
 ): DrinkImage | null {
   if (drink?.hero_image && existsInPublic(drink.hero_image)) {
     return { src: drink.hero_image, alt: drink.hero_alt, canonical: false }
+  }
+  const drawing = `/images/cards/${slug}.webp`
+  if (existsInPublic(drawing)) {
+    return { src: drawing, alt: DRINK_VISUALS[slug]?.drawingAlt, canonical: true, drawing: true }
   }
   return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
 }
