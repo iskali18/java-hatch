@@ -79,18 +79,21 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'chai-latte': {
+    drawingAlt: 'Illustration of a chai latte in a glass mug, light brown spiced tea with milk and a thin layer of foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
     },
   },
   'cold-brew': {
+    drawingAlt: 'Illustration of cold brew in a tall glass, dark coffee with ice cubes.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass of cold brew with ice cubes throughout.',
     },
   },
   'cortado': {
+    drawingAlt: 'Illustration of a cortado in a small glass, espresso with milk and a thin layer of foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated cortado ratio diagram with labeled layers, top to bottom: steamed milk, espresso.',

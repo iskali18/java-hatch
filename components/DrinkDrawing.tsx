@@ -34,7 +34,7 @@ export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDr
   )
 }
 
-/** Drawing in the spot of a drink photo, on guides and comparisons. */
+/** Drawing in the spot of a drink photo, on guides and comparisons. Sized so the tallest glass (Cold Brew) fits. */
 export function DrinkDrawingFrame({
   src,
   alt,
@@ -48,8 +48,8 @@ export function DrinkDrawingFrame({
 }) {
   return (
     <div className={`relative rounded-xl overflow-clip bg-stone-100 ${className}`}>
-      <div className="absolute inset-x-0 bottom-[10%] aspect-square">
-        <DrinkDrawing src={src} alt={alt} scale={1.35} eager={eager} />
+      <div className="absolute inset-x-0 bottom-[7%] aspect-square">
+        <DrinkDrawing src={src} alt={alt} scale={1.18} eager={eager} />
       </div>
     </div>
   )

@@ -15,9 +15,9 @@ interface DrinkCardProps {
   base: string
 }
 
-// Makes a tall glass match the height of the tall glass in the ratio SVGs.
+// The largest size at which the tallest glass (Cold Brew) fits the card's image slot.
 // It applies to every card drawing, so glass sizes stay relative.
-const CARD_DRAWING_SCALE = 1.6
+const CARD_DRAWING_SCALE = 1.35
 
 export default function DrinkCard({
   slug,
