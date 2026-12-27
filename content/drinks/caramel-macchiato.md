@@ -7,7 +7,7 @@ summary_one_liner: "A vanilla-forward milk drink finished with espresso and cara
 seo_title: "What Is a Caramel Macchiato? Taste, Ingredients, and How to Order"
 seo_description: "Learn what a caramel macchiato is, how it differs from a latte, and what to expect when ordering one."
 try_next: [vanilla-latte, latte]
-ratio_caption: "Caramel Macchiato proportions (top to bottom: caramel drizzle, milk foam, milk, espresso)"
+ratio_caption: "Caramel Macchiato proportions (top to bottom: caramel drizzle, milk foam, espresso, vanilla-flavored steamed milk)"
 ---
 
 ## What It Tastes Like

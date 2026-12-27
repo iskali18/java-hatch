@@ -74,7 +74,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     drawingAlt: 'Illustration of a caramel macchiato in a tall glass mug, with milk, a layer of espresso, foam and a caramel drizzle on top.',
     ratio: {
       status: 'approved',
-      alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, vanilla-flavored steamed milk, espresso.',
+      alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, espresso, vanilla-flavored steamed milk.',
     },
   },
   'cascara-tea': {
