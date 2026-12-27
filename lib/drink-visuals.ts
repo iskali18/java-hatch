@@ -201,10 +201,6 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'vietnamese-iced-coffee': {
     drawingAlt: 'Illustration of Vietnamese iced coffee in a tall glass, creamy brown coffee with ice cubes.',
-    photo: {
-      status: 'candidate',
-      alt: 'Vietnamese iced coffee in a tall glass, with dark coffee over ice and a layer of condensed milk at the bottom.',
-    },
     ratio: {
       status: 'approved',
       alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: strong Vietnamese coffee with ice, sweetened condensed milk.',
