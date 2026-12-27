@@ -31,18 +31,21 @@ interface CanonicalImage {
 
 const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalImage; drawingAlt?: string }> = {
   'affogato': {
+    drawingAlt: 'Illustration of an affogato in a glass bowl, a scoop of vanilla ice cream in espresso.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated affogato ratio diagram with labeled layers, top to bottom: espresso, vanilla gelato.',
     },
   },
   'americano': {
+    drawingAlt: 'Illustration of an americano in a wide cream-colored cup, dark coffee with a thin ring of crema.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated americano ratio diagram with labeled layers, top to bottom: hot water, espresso.',
     },
   },
   'babyccino': {
+    drawingAlt: 'Illustration of a babyccino in a small glass, steamed milk and foam with a dusting of cocoa.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated babyccino ratio diagram with labeled layers, top to bottom: cocoa dusting, milk foam, steamed milk.',
@@ -61,36 +64,42 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'cappuccino': {
+    drawingAlt: 'Illustration of a cappuccino in a cream-colored cup, topped with thick white foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated cappuccino ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
     },
   },
   'caramel-macchiato': {
+    drawingAlt: 'Illustration of a caramel macchiato in a tall glass mug, with milk, a layer of espresso, foam and a caramel drizzle on top.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated caramel macchiato ratio diagram with labeled layers, top to bottom: caramel drizzle, milk foam, vanilla-flavored steamed milk, espresso.',
     },
   },
   'cascara-tea': {
+    drawingAlt: 'Illustration of cascara tea in a glass cup, clear reddish brown tea.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass filled with deep red cascara tea.',
     },
   },
   'chai-latte': {
+    drawingAlt: 'Illustration of a chai latte in a glass mug, light brown spiced tea with milk and a thin layer of foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
     },
   },
   'cold-brew': {
+    drawingAlt: 'Illustration of cold brew in a tall glass, dark coffee with ice cubes.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass of cold brew with ice cubes throughout.',
     },
   },
   'cortado': {
+    drawingAlt: 'Illustration of a cortado in a small glass, espresso with milk and a thin layer of foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated cortado ratio diagram with labeled layers, top to bottom: steamed milk, espresso.',
