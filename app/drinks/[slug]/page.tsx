@@ -1,11 +1,10 @@
 import { getDrinkBySlug, getDrinkBySlugOptional, getAllDrinks } from '@/lib/content'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import Image from 'next/image'
-import fs from 'fs'
-import path from 'path'
 import DrinkQuickFacts from '@/components/DrinkQuickFacts'
 import RatioGraphic from '@/components/RatioGraphic'
+import LabeledRatioDiagram from '@/components/LabeledRatioDiagram'
+import { getDrinkPhoto, getRatioDiagram } from '@/lib/drink-visuals'
 import TryNextLinks from '@/components/TryNextLinks'
 import CalloutBox from '@/components/CalloutBox'
 
@@ -54,17 +53,16 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
   const faqItems = Array.isArray(drink.faq) ? drink.faq : []
   const tryNextSlugs = Array.isArray(drink.try_next) ? drink.try_next : []
 
-  // Only show hero if the image file actually exists on disk
-  const heroImageExists = drink.hero_image
-    ? fs.existsSync(path.join(process.cwd(), 'public', drink.hero_image))
-    : false
+  // Real photo first, generated photo only if there is none; labeled diagram first, else the SVG
+  const photo = getDrinkPhoto(slug, drink)
+  const ratio = getRatioDiagram(slug, drink)
 
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: drink.seo_title || title,
     description: drink.seo_description || drink.summary_one_liner,
-    image: heroImageExists ? `https://javahatch.com${drink.hero_image}` : undefined,
+    image: photo ? `https://javahatch.com${photo.src}` : undefined,
     author: {
       '@type': 'Organization',
       name: 'JavaHatch',
@@ -146,20 +144,30 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
           level={drink.level}
           served={drink.served}
           base={drink.base}
-          heroImage={heroImageExists ? drink.hero_image : undefined}
-          heroAlt={drink.hero_alt || title}
+          heroImage={photo?.src}
+          heroAlt={photo?.alt || title}
           heroCaption={drink.hero_caption}
-          heroCredit={drink.hero_credit}
+          heroCredit={photo?.canonical ? undefined : drink.hero_credit}
+          heroIsCutout={photo?.canonical}
         />
 
         {/* Ratio diagram — floats right inside article on desktop, full-width above article on mobile.
             No top margin on desktop: the quick facts block's bottom margin already aligns it with the article. */}
-        <div className="mt-10 md:mt-0 md:float-right md:ml-8 md:mb-4 md:w-64 bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center">
-          <RatioGraphic drink={slug} alt={drink.ratio_alt} size="md" />
-          <p className="mt-3 text-sm text-stone-500 italic text-center">
-            {drink.ratio_caption ?? `${title} proportions`}
-          </p>
-        </div>
+        {ratio?.canonical ? (
+          <div className="mt-10 md:mt-0 max-w-sm mx-auto md:mx-0 md:float-right md:ml-8 md:mb-4 md:w-80">
+            <LabeledRatioDiagram src={ratio.src} alt={ratio.alt ?? `${title} ratio diagram`} />
+            <p className="mt-3 text-sm text-stone-500 italic text-center">
+              {drink.ratio_caption ?? `${title} proportions`}
+            </p>
+          </div>
+        ) : (
+          <div className="mt-10 md:mt-0 md:float-right md:ml-8 md:mb-4 md:w-64 bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center">
+            <RatioGraphic drink={slug} alt={drink.ratio_alt} size="md" />
+            <p className="mt-3 text-sm text-stone-500 italic text-center">
+              {drink.ratio_caption ?? `${title} proportions`}
+            </p>
+          </div>
+        )}
 
         {/* Main article content
             - prose-stone handles color

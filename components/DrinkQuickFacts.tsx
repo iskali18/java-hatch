@@ -12,6 +12,7 @@ interface DrinkQuickFactsProps {
   heroAlt?: string
   heroCaption?: string
   heroCredit?: string
+  heroIsCutout?: boolean  // square image on a transparent background: show it whole, never crop it
 }
 
 export default function DrinkQuickFacts({
@@ -23,7 +24,8 @@ export default function DrinkQuickFacts({
   heroImage,
   heroAlt = '',
   heroCaption,
-  heroCredit
+  heroCredit,
+  heroIsCutout = false
 }: DrinkQuickFactsProps) {
 
   const ladderInfo = getLadderLevel(level)
@@ -34,13 +36,13 @@ export default function DrinkQuickFacts({
       {/* Drink photo — omitted when the drink has no photo; quick facts then span the full width */}
       {heroImage && (
         <div className="self-start">
-          <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-stone-100">
+          <div className={`relative ${heroIsCutout ? 'aspect-square' : 'aspect-[3/4]'} rounded-xl overflow-hidden bg-stone-100`}>
             <Image
               src={heroImage}
               alt={heroAlt}
               fill
               loading="eager"
-              className="object-cover"
+              className={heroIsCutout ? 'object-contain' : 'object-cover'}
               sizes="(max-width: 768px) 100vw, 256px"
             />
           </div>
