@@ -191,14 +191,20 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       alt: 'Illustrated matcha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, matcha.',
     },
   },
+  'vietnamese-egg-coffee': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated Vietnamese egg coffee ratio diagram with labeled layers, top to bottom: whipped egg cream, strong coffee.',
+    },
+  },
   'vietnamese-iced-coffee': {
     photo: {
       status: 'candidate',
       alt: 'Vietnamese iced coffee in a tall glass, with dark coffee over ice and a layer of condensed milk at the bottom.',
     },
     ratio: {
-      status: 'candidate',
-      alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: ice, Vietnamese coffee, condensed milk.',
+      status: 'approved',
+      alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: strong Vietnamese coffee with ice, sweetened condensed milk.',
     },
   },
 }

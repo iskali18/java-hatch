@@ -35,6 +35,8 @@ export function getDrinkMetaBySlug(drinkSlug: string) {
 // level, strength, texture, served, base, ratio_image
 // Illustration for drink cards. Picked up automatically once the file exists;
 // until then the card shows the drink's simple ratio SVG.
+// The drawings share one square canvas so glass sizes compare across drinks:
+// never crop or scale one on its own.
 function getCardImage(drinkSlug: string) {
   const src = `/images/cards/${drinkSlug}.webp`
   return fs.existsSync(path.join(process.cwd(), 'public', src)) ? src : undefined
