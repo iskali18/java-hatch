@@ -12,31 +12,37 @@ export default function LevelBadge({ level, size = 'md' }: LevelBadgeProps) {
   const ref = useRef<HTMLSpanElement>(null)
 
   const sizeClasses = {
-    sm: 'text-xs px-2 py-1',
-    md: 'text-sm px-3 py-1',
-    lg: 'text-base px-4 py-2',
+    sm: 'w-20 text-xs',
+    md: 'w-[88px] text-sm',
+    lg: 'w-24 text-base',
   }
 
   const levelConfig = {
     seeker: {
       label: 'Seeker',
-      bg: 'bg-seeker-light',
+      stop: 0,
+      dot: 'bg-seeker',
+      halo: 'bg-seeker-light',
       text: 'text-seeker-dark',
-      border: 'border-seeker',
+      align: 'text-left',
       tooltip: 'Comfortable, approachable drinks that build confidence ordering at cafés.',
     },
     navigator: {
       label: 'Navigator',
-      bg: 'bg-navigator-light',
+      stop: 1,
+      dot: 'bg-navigator',
+      halo: 'bg-navigator-light',
       text: 'text-navigator-dark',
-      border: 'border-navigator',
+      align: 'text-center',
       tooltip: 'Balanced drinks where ratio, preparation, and texture become easier to recognize.',
     },
     adventurer: {
       label: 'Adventurer',
-      bg: 'bg-adventurer-light',
+      stop: 2,
+      dot: 'bg-adventurer',
+      halo: 'bg-adventurer-light',
       text: 'text-adventurer-dark',
-      border: 'border-adventurer',
+      align: 'text-right',
       tooltip: 'Bold or distinctive drinks that highlight brewing methods or intensity.',
     },
   }
@@ -62,13 +68,21 @@ export default function LevelBadge({ level, size = 'md' }: LevelBadgeProps) {
         ref={ref}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className={`
-          inline-flex items-center font-semibold rounded-full border cursor-default
-          ${sizeClasses[size]}
-          ${config.bg} ${config.text} ${config.border}
-        `}
+        className={`inline-block shrink-0 align-middle font-semibold cursor-default ${sizeClasses[size]} ${config.text}`}
       >
-        {config.label}
+        {/* Three stops: the current level's stop is larger, colored, and has a soft halo */}
+        <span aria-hidden="true" className="relative flex h-4 items-center justify-between">
+          <span className="absolute inset-x-2 top-1/2 h-0.5 -translate-y-1/2 rounded-full bg-stone-200" />
+          {[0, 1, 2].map((stop) => (
+            <span
+              key={stop}
+              className={`relative flex h-4 w-4 items-center justify-center rounded-full ${stop === config.stop ? config.halo : ''}`}
+            >
+              <span className={`rounded-full ${stop === config.stop ? `h-2.5 w-2.5 ${config.dot}` : 'h-1.5 w-1.5 bg-stone-300'}`} />
+            </span>
+          ))}
+        </span>
+        <span className={`mt-1 block leading-tight ${config.align}`}>{config.label}</span>
       </span>
 
       {pos && (
