@@ -10,7 +10,7 @@ ratio_alt: "Diagram of an iced matcha latte showing whisked matcha at the base, 
 summary_one_liner: "A cold version of the matcha latte — whisked green tea powder combined with cold milk and served over ice."
 seo_description: "An iced matcha latte is whisked matcha combined with cold milk over ice. Learn what it tastes like, how much caffeine it has, and how to order it."
 try_next: [matcha-latte, iced-latte, hojicha-latte]
-ratio_caption: "Iced Matcha Latte proportions (top to bottom: ice, cold milk, matcha)"
+ratio_caption: "Iced Matcha Latte proportions (top to bottom: cold milk, matcha; ice throughout)"
 last_updated: 2026-08-09
 faq:
   - question: "What is an iced matcha latte?"
