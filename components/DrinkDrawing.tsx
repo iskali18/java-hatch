@@ -10,6 +10,7 @@ const BASELINE = 0.86
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
 const TALL_GLASS_FACTOR: Record<string, number> = {
+  'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
 }
 

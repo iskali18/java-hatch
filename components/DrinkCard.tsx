@@ -44,8 +44,13 @@ export default function DrinkCard({
             <LevelBadge level={level} size="sm" />
           </div>
           {card_image ? (
-            <div className="relative ml-4 flex-shrink-0 w-24 h-24 overflow-clip">
-              <DrinkDrawing src={card_image} alt={title} scale={CARD_DRAWING_SCALE} />
+            <div className="relative ml-4 flex-shrink-0 w-24 h-24">
+              {/* Clips 8px outside the slot, so the widest cups can reach into the card's padding */}
+              <div className="absolute -inset-2 overflow-clip pointer-events-none">
+                <div className="absolute inset-2">
+                  <DrinkDrawing src={card_image} alt={title} scale={CARD_DRAWING_SCALE} />
+                </div>
+              </div>
             </div>
           ) : ratio_image && (
             <div className="ml-4 flex-shrink-0 w-16 h-24">
