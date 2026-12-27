@@ -101,6 +101,90 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       alt: 'Illustrated dirty chai ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate, espresso.',
     },
   },
+  'drip-coffee': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass mug of brewed drip coffee.',
+    },
+  },
+  'english-breakfast-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass mug of amber-red English breakfast tea, labeled black tea.',
+    },
+  },
+  'espresso': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated espresso ratio diagram with labeled layers, top to bottom: crema, espresso.',
+    },
+  },
+  'espresso-tonic': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated espresso tonic ratio diagram with labeled layers, top to bottom: espresso, tonic water, with ice in the tonic water.',
+    },
+  },
+  'flat-white': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated flat white ratio diagram with labeled layers, top to bottom: microfoam, steamed milk, espresso.',
+    },
+  },
+  'hojicha-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated hojicha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, hojicha.',
+    },
+  },
+  'hot-chocolate': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated hot chocolate ratio diagram with labeled layers, top to bottom: steamed milk, chocolate.',
+    },
+  },
+  'iced-coffee': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of brewed coffee with ice cubes throughout.',
+    },
+  },
+  'iced-matcha-latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated iced matcha latte ratio diagram with labeled layers, top to bottom: cold milk with ice cubes, matcha.',
+    },
+  },
+  'iced-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a glass of brewed tea with ice cubes throughout.',
+    },
+  },
+  'latte': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
+    },
+  },
+  'latte-macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated latte macchiato ratio diagram with labeled layers, top to bottom: milk foam, espresso, steamed milk.',
+    },
+  },
+  'lavender-steamer': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated lavender steamer ratio diagram with labeled layers, top to bottom: steamed milk, lavender syrup.',
+    },
+  },
+  'london-fog': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated London Fog ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, Earl Grey tea with vanilla.',
+    },
+  },
   'matcha-latte': {
     ratio: {
       status: 'candidate',

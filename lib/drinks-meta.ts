@@ -869,7 +869,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot',
     base:        'Coffee',
-    ratio_image: '/images/ratios/latte-macchiato-ratio-diagram.svg',
+    ratio_image: '/images/ratios/latte-macchiato-ratio-diagram.webp',
     has_page:    false,
   },
   {
