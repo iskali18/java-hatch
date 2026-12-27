@@ -1,11 +1,17 @@
 import Image from 'next/image'
 
 // Every drink drawing sits on the same square canvas, so glass sizes compare across
-// drinks. Each place that shows drawings enlarges all of them by the same amount:
-// never crop or scale one drawing on its own.
+// drinks. Each place that shows drawings enlarges all of them by the same amount.
+// The one exception is tall glasses, which are all shown at the same height.
 
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
+
+// Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
+// factor that brings them to its height (59% of the canvas). Add new ones by file name.
+const TALL_GLASS_FACTOR: Record<string, number> = {
+  'cold-brew': 0.83,
+}
 
 interface DrinkDrawingProps {
   src: string
@@ -16,6 +22,9 @@ interface DrinkDrawingProps {
 
 /** Stands the glass on the bottom edge of the parent, which must be positioned and clip its overflow. */
 export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDrawingProps) {
+  const slug = src.split('/').pop()?.replace('.webp', '') ?? ''
+  const size = scale * (TALL_GLASS_FACTOR[slug] ?? 1)
+
   return (
     <Image
       src={src}
@@ -25,16 +34,16 @@ export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDr
       loading={eager ? 'eager' : 'lazy'}
       className="absolute h-auto pointer-events-none"
       style={{
-        width: `${scale * 100}%`,
+        width: `${size * 100}%`,
         maxWidth: 'none',
-        left: `${((1 - scale) / 2) * 100}%`,
-        bottom: `${-(1 - BASELINE) * scale * 100}%`,
+        left: `${((1 - size) / 2) * 100}%`,
+        bottom: `${-(1 - BASELINE) * size * 100}%`,
       }}
     />
   )
 }
 
-/** Drawing in the spot of a drink photo, on guides and comparisons. Sized so the tallest glass (Cold Brew) fits. */
+/** Drawing in the spot of a drink photo, on guides and comparisons. */
 export function DrinkDrawingFrame({
   src,
   alt,
@@ -48,8 +57,8 @@ export function DrinkDrawingFrame({
 }) {
   return (
     <div className={`relative rounded-xl overflow-clip bg-stone-100 ${className}`}>
-      <div className="absolute inset-x-0 bottom-[7%] aspect-square">
-        <DrinkDrawing src={src} alt={alt} scale={1.18} eager={eager} />
+      <div className="absolute inset-x-0 bottom-[10%] aspect-square">
+        <DrinkDrawing src={src} alt={alt} scale={1.35} eager={eager} />
       </div>
     </div>
   )
