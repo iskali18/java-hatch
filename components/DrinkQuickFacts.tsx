@@ -33,16 +33,22 @@ export default function DrinkQuickFacts({
 
   const ladderInfo = getLadderLevel(level)
 
+  // From md up the image sits beside the quick facts and takes its height from that box.
+  // Drawings get a wider column than photos, so the glass grows along with its frame.
+  const columns = heroIsDrawing ? 'md:grid-cols-5' : 'md:grid-cols-3'
+  const imageSpan = heroIsDrawing ? 'md:col-span-2' : 'md:col-span-1'
+  const factsSpan = !heroImage || heroIsDrawing ? 'md:col-span-3' : 'md:col-span-2'
+
   return (
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+    <div className={`grid grid-cols-1 ${columns} gap-6 mb-12`}>
 
       {/* Drink photo — omitted when the drink has no photo; quick facts then span the full width */}
       {heroImage && (
-        <div className="self-start">
+        <div className={imageSpan}>
           {heroIsDrawing ? (
-            <DrinkDrawingFrame src={heroImage} alt={heroAlt} eager />
+            <DrinkDrawingFrame src={heroImage} alt={heroAlt} className="aspect-square md:aspect-auto md:h-full" eager />
           ) : (
-            <div className={`relative ${heroIsCutout ? 'aspect-square' : 'aspect-[3/4]'} rounded-xl overflow-hidden bg-stone-100`}>
+            <div className={`relative ${heroIsCutout ? 'aspect-square' : 'aspect-[3/4]'} md:aspect-auto md:h-full rounded-xl overflow-hidden bg-stone-100`}>
               <Image
                 src={heroImage}
                 alt={heroAlt}
@@ -53,19 +59,21 @@ export default function DrinkQuickFacts({
               />
             </div>
           )}
-          {(heroCaption || heroCredit) && (
-            <div className="mt-2 text-xs text-stone-500 leading-snug">
-              {heroCaption && <p className="italic">{heroCaption}</p>}
-              {heroCredit && (
-                <p className={heroCaption ? 'mt-1' : ''}>Photo: {heroCredit}</p>
-              )}
-            </div>
+        </div>
+      )}
+
+      {/* Caption: right under the image on mobile, on its own row below both boxes from md up */}
+      {heroImage && (heroCaption || heroCredit) && (
+        <div className="-mt-4 md:row-start-2 md:col-span-full text-xs text-stone-500 leading-snug">
+          {heroCaption && <p className="italic">{heroCaption}</p>}
+          {heroCredit && (
+            <p className={heroCaption ? 'mt-1' : ''}>Photo: {heroCredit}</p>
           )}
         </div>
       )}
 
       {/* Quick facts */}
-      <div className={`${heroImage ? 'md:col-span-2' : 'md:col-span-3'} bg-stone-50 rounded-xl p-6 border border-stone-200`}>
+      <div className={`${factsSpan} bg-stone-50 rounded-xl p-6 border border-stone-200`}>
         <h3 className="font-semibold text-espresso mb-4">Quick Facts</h3>
 
         <div className="grid grid-cols-2 gap-4">
