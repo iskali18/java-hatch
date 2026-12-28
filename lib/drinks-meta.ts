@@ -892,7 +892,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     texture:     'creamy',
     served:      'hot or iced',
     base:        'Tea',
-    ratio_image: '/images/ratios/milk-tea-ratio-diagram.svg',
+    ratio_image: '/images/ratios/milk-tea-ratio-diagram.webp',
     has_page:    false,
   },
   {

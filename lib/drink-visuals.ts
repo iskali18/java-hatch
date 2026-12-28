@@ -192,13 +192,43 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   'london-fog': {
     ratio: {
       status: 'approved',
-      alt: 'Illustrated London Fog ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, Earl Grey tea with vanilla.',
+      alt: 'Illustrated London Fog ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, Earl Grey tea with vanilla syrup.',
+    },
+  },
+  'macchiato': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated macchiato ratio diagram with labeled layers, top to bottom: milk foam, espresso.',
+    },
+  },
+  'masala-chai': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated masala chai ratio diagram with labeled layers, top to bottom: milk, brewed black tea, spice blend.',
     },
   },
   'matcha-latte': {
     ratio: {
-      status: 'candidate',
+      status: 'approved',
       alt: 'Illustrated matcha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, matcha.',
+    },
+  },
+  'mazagran': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated mazagran ratio diagram with labeled layers, top to bottom: lemon juice, coffee with ice.',
+    },
+  },
+  'milk-tea': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated milk tea ratio diagram with labeled layers, top to bottom: milk, black tea.',
+    },
+  },
+  'mocha': {
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated mocha ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chocolate, espresso.',
     },
   },
   'vietnamese-egg-coffee': {
