@@ -85,7 +85,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'chai-latte': {
-    drawingAlt: 'Illustration of a chai latte in a glass mug, light brown spiced tea with milk and a thin layer of foam.',
+    drawingAlt: 'Illustration of a chai latte in a cream-colored mug, light brown spiced tea with milk and a little foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated chai latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate.',
@@ -106,6 +106,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'dirty-chai': {
+    drawingAlt: 'Illustration of a dirty chai in a cream-colored mug, darker brown spiced tea with milk and espresso.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated dirty chai ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chai concentrate, espresso.',
