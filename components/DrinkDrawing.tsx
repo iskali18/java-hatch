@@ -7,11 +7,25 @@ import Image from 'next/image'
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
 
+// Drawings whose glass sits higher or lower on the canvas, so that all of them stand on
+// the same line. By file name: the bottom of the drawing's shadow plus 0.008.
+const OTHER_BASELINES: Record<string, number> = {
+  'espresso': 0.824,
+  'iced-matcha-latte': 0.887,
+  'iced-oat-latte': 0.836,
+  'iced-tea': 0.818,
+  'london-fog': 0.823,
+  'ristretto': 0.82,
+}
+
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
 const TALL_GLASS_FACTOR: Record<string, number> = {
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
+  'iced-coffee': 0.83,
+  'iced-matcha-latte': 0.81,
+  'iced-tea': 0.93,
 }
 
 interface DrinkDrawingProps {
@@ -25,6 +39,7 @@ interface DrinkDrawingProps {
 export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDrawingProps) {
   const slug = src.split('/').pop()?.replace('.webp', '') ?? ''
   const size = scale * (TALL_GLASS_FACTOR[slug] ?? 1)
+  const baseline = OTHER_BASELINES[slug] ?? BASELINE
 
   return (
     <Image
@@ -38,7 +53,7 @@ export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDr
         width: `${size * 100}%`,
         maxWidth: 'none',
         left: `${((1 - size) / 2) * 100}%`,
-        bottom: `${-(1 - BASELINE) * size * 100}%`,
+        bottom: `${-(1 - baseline) * size * 100}%`,
       }}
     />
   )

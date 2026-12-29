@@ -113,18 +113,21 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'drip-coffee': {
+    drawingAlt: 'Illustration of drip coffee in a cream-colored mug, dark black coffee.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass mug of brewed drip coffee.',
     },
   },
   'english-breakfast-tea': {
+    drawingAlt: 'Illustration of English breakfast tea in a white teacup with a gold rim, reddish brown tea without milk.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass mug of amber-red English breakfast tea, labeled black tea.',
     },
   },
   'espresso': {
+    drawingAlt: 'Illustration of an espresso in a small white cup on a saucer, with golden crema on top.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated espresso ratio diagram with labeled layers, top to bottom: crema, espresso.',
@@ -143,6 +146,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'hojicha-latte': {
+    drawingAlt: 'Illustration of a hojicha latte in a brown ceramic mug, light brown tea with swirled milk foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated hojicha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, hojicha.',
@@ -155,18 +159,24 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'iced-coffee': {
+    drawingAlt: 'Illustration of iced coffee in a tall glass, dark coffee with ice cubes.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass of brewed coffee with ice cubes throughout.',
     },
   },
   'iced-matcha-latte': {
+    drawingAlt: 'Illustration of an iced matcha latte in a tall glass, green matcha blending into milk over ice.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated iced matcha latte ratio diagram with labeled layers, top to bottom: cold milk with ice cubes, matcha.',
     },
   },
+  'iced-oat-latte': {
+    drawingAlt: 'Illustration of an iced oat latte in a tall glass, espresso swirling into oat milk over ice.',
+  },
   'iced-tea': {
+    drawingAlt: 'Illustration of iced tea in a tall glass, amber tea with ice cubes.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated diagram of a glass of brewed tea with ice cubes throughout.',
@@ -185,12 +195,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'lavender-steamer': {
+    drawingAlt: 'Illustration of a lavender steamer in a cream-colored mug, steamed milk topped with lavender buds.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated lavender steamer ratio diagram with labeled layers, top to bottom: steamed milk, lavender syrup.',
     },
   },
   'london-fog': {
+    drawingAlt: 'Illustration of a London Fog in a wide blue cup, creamy light brown tea with a little foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated London Fog ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, Earl Grey tea with vanilla syrup.',
@@ -231,6 +243,27 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       status: 'approved',
       alt: 'Illustrated mocha ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chocolate, espresso.',
     },
+  },
+  'oat-latte': {
+    drawingAlt: 'Illustration of an oat latte in a speckled stoneware mug, light brown with a thin layer of foam.',
+  },
+  'pistachio-latte': {
+    drawingAlt: 'Illustration of a pistachio latte in a green mug, topped with foam and chopped pistachios.',
+  },
+  'pour-over': {
+    drawingAlt: 'Illustration of pour over coffee in a speckled ceramic mug, dark black coffee.',
+  },
+  'red-eye': {
+    drawingAlt: 'Illustration of a red eye in a glass mug, dark coffee with a thin ring of crema.',
+  },
+  'ristretto': {
+    drawingAlt: 'Illustration of a ristretto in a small blue cup on a saucer, a short shot with golden crema.',
+  },
+  'rooibos-latte': {
+    drawingAlt: 'Illustration of a rooibos latte in a ribbed coral mug, with light foam and a dusting of spice.',
+  },
+  'steamer': {
+    drawingAlt: 'Illustration of a steamer in a glass mug, steamed milk with a layer of foam.',
   },
   'vietnamese-egg-coffee': {
     drawingAlt: 'Illustration of Vietnamese egg coffee in a small glass, with golden whipped egg cream over dark coffee.',
