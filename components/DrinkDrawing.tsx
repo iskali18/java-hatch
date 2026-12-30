@@ -3,7 +3,7 @@ import Image from 'next/image'
 // Every drink drawing sits on the same square canvas, so glass sizes compare across
 // drinks. Each place that shows drawings enlarges all of them by the same amount.
 // The exceptions are tall glasses, which are all shown at the same height, and the
-// americano mug, which was drawn larger than the other mugs.
+// americano and cappuccino, which were drawn larger and smaller than the other cups.
 
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
@@ -23,9 +23,10 @@ const OTHER_BASELINES: Record<string, number> = {
 
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
-// The americano factor brings its mug to the size of the latte cup, the closest in shape.
+// The americano and cappuccino factors bring their cups to the height of the latte cup.
 const SIZE_FACTOR: Record<string, number> = {
   'americano': 0.92,
+  'cappuccino': 1.1,
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
   'iced-coffee': 0.83,
