@@ -134,12 +134,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'espresso-tonic': {
+    drawingAlt: 'Illustration of an espresso tonic in a tall glass, espresso floating over clear sparkling tonic water and ice.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated espresso tonic ratio diagram with labeled layers, top to bottom: espresso, tonic water, with ice in the tonic water.',
     },
   },
   'flat-white': {
+    drawingAlt: 'Illustration of a flat white in a green cup on a saucer, with latte art in smooth microfoam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated flat white ratio diagram with labeled layers, top to bottom: microfoam, steamed milk, espresso.',
@@ -153,6 +155,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'hot-chocolate': {
+    drawingAlt: 'Illustration of hot chocolate in a ribbed pink mug, topped with whipped cream and a dusting of cocoa.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated hot chocolate ratio diagram with labeled layers, top to bottom: steamed milk, chocolate.',
@@ -164,6 +167,9 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       status: 'approved',
       alt: 'Illustrated diagram of a glass of brewed coffee with ice cubes throughout.',
     },
+  },
+  'iced-latte': {
+    drawingAlt: 'Illustration of an iced latte in a tall glass, espresso swirling into milk over ice.',
   },
   'iced-matcha-latte': {
     drawingAlt: 'Illustration of an iced matcha latte in a tall glass, green matcha blending into milk over ice.',
@@ -183,6 +189,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'latte': {
+    drawingAlt: 'Illustration of a latte in a wide speckled cup, with latte art in the milk foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso.',
@@ -221,12 +228,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'matcha-latte': {
+    drawingAlt: 'Illustration of a matcha latte in a glass mug, bright green with light foam and a dusting of matcha.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated matcha latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, matcha.',
     },
   },
   'mazagran': {
+    drawingAlt: 'Illustration of a mazagran in a stemmed glass, dark coffee over ice with a slice of lemon on the rim.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated mazagran ratio diagram with labeled layers, top to bottom: lemon juice, coffee with ice.',
@@ -239,6 +248,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'mocha': {
+    drawingAlt: 'Illustration of a mocha in a blue mug, topped with foam and a chocolate drizzle.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated mocha ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chocolate, espresso.',
@@ -253,6 +263,9 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   'pour-over': {
     drawingAlt: 'Illustration of pour over coffee in a speckled ceramic mug, dark black coffee.',
   },
+  'protein-coffee': {
+    drawingAlt: 'Illustration of protein coffee in a tall glass, dark iced coffee under a thick layer of protein cold foam.',
+  },
   'red-eye': {
     drawingAlt: 'Illustration of a red eye in a glass mug, dark coffee with a thin ring of crema.',
   },
@@ -262,8 +275,26 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   'rooibos-latte': {
     drawingAlt: 'Illustration of a rooibos latte in a ribbed coral mug, with light foam and a dusting of spice.',
   },
+  'spanish-latte': {
+    drawingAlt: 'Illustration of a Spanish latte in a glass mug, creamy light brown coffee with a thin layer of foam.',
+  },
   'steamer': {
     drawingAlt: 'Illustration of a steamer in a glass mug, steamed milk with a layer of foam.',
+  },
+  'thai-iced-tea': {
+    drawingAlt: 'Illustration of Thai iced tea in a tall glass with a straw, bright orange tea with milk swirling over ice.',
+  },
+  'turkish-coffee': {
+    drawingAlt: 'Illustration of Turkish coffee in a small patterned cup on a matching saucer, dark coffee with a thin foam.',
+  },
+  'turmeric-latte': {
+    drawingAlt: 'Illustration of a turmeric latte in a speckled stoneware mug, golden yellow with a dusting of spice.',
+  },
+  'ube-latte': {
+    drawingAlt: 'Illustration of an ube latte in a glass, purple ube and milk topped with light foam.',
+  },
+  'vanilla-latte': {
+    drawingAlt: 'Illustration of a vanilla latte in a cream-colored mug, with a heart in the milk foam.',
   },
   'vietnamese-egg-coffee': {
     drawingAlt: 'Illustration of Vietnamese egg coffee in a small glass, with golden whipped egg cream over dark coffee.',
@@ -278,6 +309,9 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       status: 'approved',
       alt: 'Illustrated Vietnamese iced coffee ratio diagram with labeled layers, top to bottom: strong Vietnamese coffee with ice, sweetened condensed milk.',
     },
+  },
+  'yerba-mate': {
+    drawingAlt: 'Illustration of yerba mate in a clear glass teacup, olive green brewed tea.',
   },
 }
 

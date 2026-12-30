@@ -16,6 +16,8 @@ const OTHER_BASELINES: Record<string, number> = {
   'iced-tea': 0.818,
   'london-fog': 0.823,
   'ristretto': 0.82,
+  'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
+  'turkish-coffee': 0.821,
 }
 
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
@@ -24,8 +26,10 @@ const TALL_GLASS_FACTOR: Record<string, number> = {
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
   'iced-coffee': 0.83,
+  'iced-latte': 0.81,
   'iced-matcha-latte': 0.81,
   'iced-tea': 0.93,
+  'protein-coffee': 0.97,
 }
 
 interface DrinkDrawingProps {
