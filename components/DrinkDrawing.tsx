@@ -23,9 +23,9 @@ const OTHER_BASELINES: Record<string, number> = {
 
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
-// The americano factor brings its mug to the width of the other wide cups.
+// The americano factor brings its mug to the size of the latte cup, the closest in shape.
 const SIZE_FACTOR: Record<string, number> = {
-  'americano': 0.84,
+  'americano': 0.92,
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
   'iced-coffee': 0.83,
