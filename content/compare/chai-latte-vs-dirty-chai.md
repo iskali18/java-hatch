@@ -2,6 +2,7 @@
 title: "Chai Latte vs Dirty Chai: What's the Difference?"
 seo_title: "Chai Latte vs Dirty Chai: Taste, Caffeine, and How to Order"
 slug: chai-latte-vs-dirty-chai
+card_description: "A chai latte is spiced tea with milk. A dirty chai adds a shot or two of espresso."
 seo_description: |
   A dirty chai is a chai latte with a shot of espresso. Learn how it changes the flavor and caffeine — and which one to order at the café.
 left_drink_slug: chai-latte

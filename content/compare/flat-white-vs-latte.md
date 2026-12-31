@@ -2,6 +2,7 @@
 title: "Flat White vs Latte: What's the Difference?"
 seo_title: "Flat White vs Latte: What's the Difference? Side-by-Side Guide"
 slug: flat-white-vs-latte
+card_description: "A flat white is smaller and stronger. A latte is larger and milder, with more milk."
 seo_description: |
   Flat white vs latte — both use espresso and steamed milk, but in different ratios. Compare size, strength, milk texture, and which to order at a café.
 left_drink_slug: flat-white
