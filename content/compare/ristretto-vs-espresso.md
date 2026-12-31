@@ -1,6 +1,7 @@
 ---
 title: "Ristretto vs Espresso: What's the Difference?"
 slug: ristretto-vs-espresso
+card_description: "A ristretto uses half the water for a sweeter, smoother shot. Espresso tastes stronger."
 seo_description: |
   A ristretto uses less water than an espresso — same grounds, shorter extraction, completely different flavor. Here's what that means and when to order each.
 left_drink_slug: ristretto

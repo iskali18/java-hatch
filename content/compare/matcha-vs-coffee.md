@@ -1,6 +1,7 @@
 ---
 title: "Matcha vs Coffee: What's the Difference?"
 slug: matcha-vs-coffee
+card_description: "Matcha is earthy green tea. Coffee is roasted and delivers its caffeine more quickly."
 seo_description: |
   Compare the caffeine, flavor, and energy effects of matcha vs coffee. Learn why L-theanine makes matcha a popular alternative to a traditional latte.
 left_drink_slug: matcha-latte

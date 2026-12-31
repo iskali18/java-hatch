@@ -1,6 +1,7 @@
 ---
 title: "Vietnamese Iced Coffee vs Thai Iced Tea: What's the Difference?"
 slug: vietnamese-iced-coffee-vs-thai-iced-tea
+card_description: "Both are served over ice with condensed milk. One is strong coffee, the other spiced black tea."
 seo_title: "Vietnamese Iced Coffee vs Thai Iced Tea: Taste and Caffeine"
 seo_description: |
   Vietnamese iced coffee and Thai iced tea both use sweetened condensed milk over ice, but one is bold coffee and the other is spiced tea. Compare them here.

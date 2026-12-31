@@ -1,6 +1,7 @@
 ---
 title: "Macchiato vs Latte Macchiato: What's the Difference?"
 slug: macchiato-vs-latte-macchiato
+card_description: "A macchiato is espresso marked with milk. A latte macchiato is milk marked with espresso."
 seo_description: |
   Understand the difference between a traditional espresso macchiato and a latte macchiato. Compare sizes, milk ratios, and which coffee is stronger.
 left_drink_slug: espresso-macchiato

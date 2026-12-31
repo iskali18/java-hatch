@@ -2,6 +2,7 @@
 title: "Mocha vs Hot Chocolate: What's the Difference?"
 seo_title: "Mocha vs Hot Chocolate: What's the Difference? Side-by-Side Guide"
 slug: mocha-vs-hot-chocolate
+card_description: "A mocha combines espresso, chocolate, and milk. Hot chocolate has no coffee."
 seo_description: |
   A mocha adds espresso to chocolate and milk, while hot chocolate has no coffee. Compare their differences in caffeine, sweetness, and texture here.
 left_drink_slug: mocha

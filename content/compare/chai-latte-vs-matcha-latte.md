@@ -2,6 +2,7 @@
 title: "Chai Latte vs Matcha Latte: What's the Difference?"
 seo_title: "Chai Latte vs Matcha Latte: What's the Difference? Side-by-Side Guide"
 slug: chai-latte-vs-matcha-latte
+card_description: "Chai is warm, spiced black tea. Matcha is earthy, grassy green tea. Both come with milk."
 seo_description: |
   Chai latte vs matcha latte — compare flavor, caffeine, and tea traditions. Learn how spiced black tea and powdered green tea create two very different drinks.
 left_drink_slug: chai-latte
