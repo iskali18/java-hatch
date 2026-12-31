@@ -170,6 +170,10 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'iced-latte': {
     drawingAlt: 'Illustration of an iced latte in a tall glass, espresso swirling into milk over ice.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated iced latte ratio diagram with labeled layers, top to bottom: cold milk with ice, espresso.',
+    },
   },
   'iced-matcha-latte': {
     drawingAlt: 'Illustration of an iced matcha latte in a tall glass, green matcha blending into milk over ice.',
@@ -180,6 +184,10 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'iced-oat-latte': {
     drawingAlt: 'Illustration of an iced oat latte in a tall glass, espresso swirling into oat milk over ice.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated iced oat latte ratio diagram with labeled layers, top to bottom: cold oat milk with ice, espresso.',
+    },
   },
   'iced-tea': {
     drawingAlt: 'Illustration of iced tea in a tall glass, amber tea with ice cubes.',
@@ -258,12 +266,24 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'nitro-cold-brew': {
     drawingAlt: 'Illustration of nitro cold brew in a tall glass, dark coffee cascading under a thick layer of tan foam.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated nitro cold brew ratio diagram with labeled layers, top to bottom: nitrogen foam, nitro cold brew.',
+    },
   },
   'oat-latte': {
     drawingAlt: 'Illustration of an oat latte in a speckled stoneware mug, light brown with a thin layer of foam.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated oat latte ratio diagram with labeled layers, top to bottom: oat milk foam, steamed oat milk, espresso.',
+    },
   },
   'pistachio-latte': {
     drawingAlt: 'Illustration of a pistachio latte in a green mug, topped with foam and chopped pistachios.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated pistachio latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso, pistachio syrup.',
+    },
   },
   'pour-over': {
     drawingAlt: 'Illustration of pour over coffee in a speckled ceramic mug, dark black coffee.',
