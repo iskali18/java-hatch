@@ -62,14 +62,19 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
     tryNextDrinks.push({ slug: comparison.right_drink_slug, title: rightTitle })
   }
 
-  // Same images as the drink guides, picked by the same rules.
   // The SVG renders even if the drink page hasn't been authored yet.
   const leftRatio = getRatioDiagram(comparison.left_drink_slug, leftDrink)
   const rightRatio = getRatioDiagram(comparison.right_drink_slug, rightDrink)
-  const leftPhoto = getDrinkPhoto(comparison.left_drink_slug, leftDrink)
-  const rightPhoto = getDrinkPhoto(comparison.right_drink_slug, rightDrink)
-  // Two drawings get square frames; next to a photo, a drawing takes the photo's shape.
-  // Bubble tea needs the taller frame too, or its straw would be cut off.
+  // Two photos if both drinks have one, otherwise two drawings, never one of each.
+  // Leaving out the drink skips its photo, so getDrinkPhoto returns the drawing.
+  let leftPhoto = getDrinkPhoto(comparison.left_drink_slug, leftDrink)
+  let rightPhoto = getDrinkPhoto(comparison.right_drink_slug, rightDrink)
+  if (!leftPhoto || !rightPhoto || leftPhoto.drawing || rightPhoto.drawing) {
+    leftPhoto = getDrinkPhoto(comparison.left_drink_slug)
+    rightPhoto = getDrinkPhoto(comparison.right_drink_slug)
+  }
+  // Two drawings get square frames, two photos get tall ones.
+  // Bubble tea needs the taller frame, or its straw would be cut off.
   const hasTallStraw = [comparison.left_drink_slug, comparison.right_drink_slug].includes('bubble-tea')
   const drawingFrame = leftPhoto?.drawing && rightPhoto?.drawing && !hasTallStraw ? 'aspect-square' : 'aspect-[3/4]'
   const showPhotosAtTop = Boolean(leftPhoto && rightPhoto)
