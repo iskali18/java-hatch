@@ -36,6 +36,7 @@ export interface DrinkMeta {
   served:        Served
   base:          Base
   ratio_image?:  string         // path to the ratio diagram, e.g. "/images/ratios/latte-ratio-diagram.svg"
+  ratio_caption?: string        // only for drinks without a page; the others set it in their .md file
   has_page:      boolean        // false = drink exists in compare data only; no /drinks/ page yet
   variant_of?:   string         // slug of parent drink, e.g. 'latte' for vanilla-latte
 
@@ -846,6 +847,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     served:      'iced',
     base:        'Tea',
     ratio_image: '/images/ratios/bubble-tea-ratio-diagram.webp',
+    ratio_caption: 'Bubble Tea proportions (top to bottom: milk, tea, tapioca pearls)',
     has_page:    false,
   },
   {
@@ -858,6 +860,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/cafe-au-lait-ratio-diagram.webp',
+    ratio_caption: 'Café au Lait proportions (top to bottom: milk foam, milk, drip coffee)',
     has_page:    false,
   },
   {
@@ -870,6 +873,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/macchiato-ratio-diagram.svg',
+    ratio_caption: 'Espresso Macchiato proportions (top to bottom: milk foam, espresso)',
     has_page:    false,
   },
   {
@@ -882,6 +886,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     served:      'hot',
     base:        'Coffee',
     ratio_image: '/images/ratios/latte-macchiato-ratio-diagram.webp',
+    ratio_caption: 'Latte Macchiato proportions (top to bottom: milk foam, espresso, milk)',
     has_page:    false,
   },
   {
@@ -893,6 +898,7 @@ const DRINKS_NO_PAGE: DrinkMeta[] = [
     served:      'hot or iced',
     base:        'Tea',
     ratio_image: '/images/ratios/milk-tea-ratio-diagram.webp',
+    ratio_caption: 'Milk Tea proportions (top to bottom: milk, black tea)',
     has_page:    false,
   },
   {

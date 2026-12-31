@@ -2,6 +2,7 @@
 title: "Milk Tea vs Bubble Tea: What's the Difference?"
 seo_title: "Milk Tea vs Bubble Tea: What's the Difference? (Including Boba)"
 slug: milk-tea-vs-bubble-tea
+card_description: "Milk tea is simply tea with milk. Bubble tea adds chewy toppings like tapioca pearls."
 seo_description: |
   Milk tea is tea with milk; bubble tea is a tea-based drink with chewy tapioca pearls and other toppings. Learn the key differences, caffeine content, and how to order each one.
 left_drink_slug: milk-tea

@@ -2,6 +2,7 @@
 title: "Cold Brew vs Iced Coffee: What's the Difference?"
 seo_title: "Cold Brew vs Iced Coffee: What's the Difference? Caffeine, Acidity, Taste"
 slug: cold-brew-vs-iced-coffee
+card_description: "Cold brew steeps in cold water for hours. Iced coffee is brewed hot, then served cold."
 seo_description: |
   Cold brew vs iced coffee — understand the difference in flavor, caffeine, and acidity. Find out which cold coffee is best for a sensitive stomach.
 left_drink_slug: cold-brew

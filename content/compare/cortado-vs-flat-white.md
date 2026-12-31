@@ -1,6 +1,7 @@
 ---
 title: "Cortado vs Flat White: What's the Difference?"
 slug: cortado-vs-flat-white
+card_description: "A cortado is equal parts espresso and milk. A flat white is slightly larger and creamier."
 seo_description: |
   Compare the cortado vs flat white. Learn the differences in espresso-to-milk ratios, milk texture, and drink size to find your preferred coffee strength.
 left_drink_slug: cortado

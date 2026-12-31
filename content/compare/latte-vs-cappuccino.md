@@ -1,6 +1,7 @@
 ---
 title: "Latte vs Cappuccino: What's the Difference?"
 slug: latte-vs-cappuccino
+card_description: "A latte is creamy and mild. A cappuccino has less milk and a thick layer of foam."
 seo_description: |
   Lattes and cappuccinos use the same ingredients—espresso and milk—but differ in ratio and texture. Learn which is creamier and which is foamier.
 left_drink_slug: latte

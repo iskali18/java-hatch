@@ -2,6 +2,7 @@
 title: "Iced Latte vs Iced Coffee: What's the Difference?"
 seo_title: "Iced Latte vs Iced Coffee: What's the Difference? Side-by-Side Guide"
 slug: iced-latte-vs-iced-coffee
+card_description: "An iced latte is espresso with cold milk. Iced coffee is brewed coffee over ice."
 seo_description: |
   Iced latte vs iced coffee — what's the difference? Compare the espresso vs drip coffee bases, milk content, caffeine, and which to order at a café.
 left_drink_slug: iced-latte

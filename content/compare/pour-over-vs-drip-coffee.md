@@ -1,6 +1,7 @@
 ---
 title: "Pour Over vs Drip Coffee: What's the Difference?"
 slug: pour-over-vs-drip-coffee
+card_description: "Pour over is brewed by hand, one cup at a time. Drip coffee is brewed by machine in batches."
 seo_description: |
   Pour over and drip coffee use similar brewing methods, but control and flavor differences set them apart. Learn how to choose between them.
 left_drink_slug: pour-over

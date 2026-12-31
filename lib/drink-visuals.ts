@@ -52,12 +52,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'bubble-tea': {
+    drawingAlt: 'Illustration of bubble tea in a tall glass, iced milk tea with dark tapioca pearls at the bottom and a wide straw.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated bubble tea ratio diagram with labeled layers, top to bottom: milk, tea, with tapioca pearls at the bottom.',
     },
   },
   'cafe-au-lait': {
+    drawingAlt: 'Illustration of a café au lait in a wide cream-colored cup, light brown coffee with milk and a little foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated café au lait ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, drip coffee.',
@@ -204,6 +206,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'latte-macchiato': {
+    drawingAlt: 'Illustration of a latte macchiato in a tall glass mug, with layers of milk, espresso and white foam on top.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated latte macchiato ratio diagram with labeled layers, top to bottom: milk foam, espresso, steamed milk.',
@@ -252,6 +255,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'milk-tea': {
+    drawingAlt: 'Illustration of milk tea in a glass cup on a glass saucer, light brown tea with milk.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated milk tea ratio diagram with labeled layers, top to bottom: milk, black tea.',
@@ -360,6 +364,11 @@ function resolveCanonical(image: CanonicalImage | undefined, src: string): Drink
   return existsInPublic(src) ? { src, alt: image.alt, canonical: true } : null
 }
 
+// Comparison-only names for a drink that has its own guide: they share its ratio diagram and drawing.
+const SAME_DRINK_AS: Record<string, string> = {
+  'espresso-macchiato': 'macchiato',
+}
+
 /** Finished-drink image: the real photo (hero_image) if the file exists, else the drawing, else the generated WebP, else null. */
 export function getDrinkPhoto(
   slug: string,
@@ -368,16 +377,11 @@ export function getDrinkPhoto(
   if (drink?.hero_image && existsInPublic(drink.hero_image)) {
     return { src: drink.hero_image, alt: drink.hero_alt, canonical: false }
   }
-  const drawing = `/images/cards/${slug}.webp`
-  if (existsInPublic(drawing)) {
-    return { src: drawing, alt: DRINK_VISUALS[slug]?.drawingAlt, canonical: true, drawing: true }
+  const drawing = getDrinkDrawing(slug)
+  if (drawing) {
+    return { src: drawing, alt: DRINK_VISUALS[SAME_DRINK_AS[slug] ?? slug]?.drawingAlt, canonical: true, drawing: true }
   }
   return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
-}
-
-// Comparison-only names for a drink that has its own guide: they share its ratio diagram.
-const SAME_RATIO_AS: Record<string, string> = {
-  'espresso-macchiato': 'macchiato',
 }
 
 /** Ratio diagram: canonical WebP, else the existing SVG, else null. */
@@ -385,10 +389,16 @@ export function getRatioDiagram(
   slug: string,
   drink?: { ratio_image?: string; ratio_alt?: string } | null
 ): DrinkImage | null {
-  const ratioSlug = SAME_RATIO_AS[slug] ?? slug
+  const ratioSlug = SAME_DRINK_AS[slug] ?? slug
   const canonical = resolveCanonical(DRINK_VISUALS[ratioSlug]?.ratio, `/images/ratios/${ratioSlug}-ratio-diagram.webp`)
   if (canonical) return canonical
   const svg = `/images/ratios/${slug}-ratio-diagram.svg`
   const src = drink?.ratio_image ?? (existsInPublic(svg) ? svg : null)
   return src ? { src, alt: drink?.ratio_alt, canonical: false } : null
+}
+
+/** The drink's drawing, or null while there is no file for it in public/images/cards. */
+export function getDrinkDrawing(slug: string): string | null {
+  const src = `/images/cards/${SAME_DRINK_AS[slug] ?? slug}.webp`
+  return existsInPublic(src) ? src : null
 }

@@ -1,6 +1,7 @@
 ---
 title: "Americano vs Drip Coffee: What's the Difference?"
 slug: americano-vs-drip-coffee
+card_description: "An Americano is espresso with hot water. Drip coffee is filtered, with a lighter texture."
 seo_description: |
   An Americano is diluted espresso, while drip coffee is brewed by gravity. Learn the differences in body, flavor, and how to choose between them.
 left_drink_slug: americano
