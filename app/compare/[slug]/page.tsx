@@ -53,6 +53,7 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
 
   // Try Next — auto-render the two drinks being compared.
   // Uses existing left_drink_slug / right_drink_slug; no per-page frontmatter needed.
+  // Optional try_next slugs in the comparison's frontmatter are added after them.
   // Only includes a drink if its page actually exists on disk (skips broken links).
   const tryNextDrinks: Array<{ slug: string; title: string }> = []
   if (leftDrinkFromMd) {
@@ -60,6 +61,10 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
   }
   if (rightDrinkFromMd) {
     tryNextDrinks.push({ slug: comparison.right_drink_slug, title: rightTitle })
+  }
+  for (const extraSlug of comparison.try_next ?? []) {
+    const extraDrink = (await getDrinkBySlugOptional(extraSlug)) as any | null
+    if (extraDrink) tryNextDrinks.push({ slug: extraSlug, title: extraDrink.title })
   }
 
   // The SVG renders even if the drink page hasn't been authored yet.
