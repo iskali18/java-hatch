@@ -199,29 +199,27 @@ export default async function ComparePage() {
               <div className="w-12 h-0.5 bg-roasted-gold mb-3" />
               <p className="text-base text-stone-500 mb-6">{section.helper}</p>
 
-              {/* Comparison cards: 1, 2, 3, then 4 columns. Each card spans two grid rows, drawings and
-                  text, so the drawings of a row share one height and its titles line up. */}
+              {/* Comparison cards: 1, 2, 3, then 4 columns. Each card spans three grid rows, drawings,
+                  title and description, so each of them lines up across a row of cards. */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 -mb-6">
                 {section.comparisons.map((comp: any) => (
                   <Link
                     key={comp.slug}
                     href={`/compare/${comp.slug}`}
-                    className="group row-span-2 grid grid-cols-1 grid-rows-subgrid mb-6 bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
+                    className="group row-span-3 grid grid-cols-1 grid-rows-subgrid mb-6 bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
                   >
                     {/* The title names both drinks, so the drawings need no alt text */}
-                    <div className={comp.drawings ? 'flex items-end justify-center gap-10 -mx-2.5 pt-2.5 pb-5' : ''}>
+                    <div className={comp.drawings ? 'flex items-end justify-center gap-[31px] -mx-2.5 pt-2.5 pb-5' : ''}>
                       {comp.drawings?.map((src: string) => (
                         <FittedDrinkDrawing key={src} src={src} alt="" canvas={CARD_DRAWING_SIZE} />
                       ))}
                     </div>
-                    <div>
-                      <h3 className="font-display text-xl font-semibold text-espresso group-hover:text-roasted-gold transition-colors mb-2">
-                        {comp.title.replace(/: What's the Difference\?.*$/, '')}
-                      </h3>
-                      <p className="text-sm text-stone-600 line-clamp-3 leading-relaxed">
-                        {comp.card_description || comp.key_difference || comp.seo_description}
-                      </p>
-                    </div>
+                    <h3 className="font-display text-xl font-semibold text-espresso group-hover:text-roasted-gold transition-colors mb-2">
+                      {comp.title.replace(/: What's the Difference\?.*$/, '')}
+                    </h3>
+                    <p className="text-sm text-stone-600 line-clamp-3 leading-relaxed">
+                      {comp.card_description || comp.key_difference || comp.seo_description}
+                    </p>
                   </Link>
                 ))}
               </div>
