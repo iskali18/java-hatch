@@ -216,12 +216,14 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'macchiato': {
+    drawingAlt: 'Illustration of a macchiato in a small white cup, espresso marked with a spot of white milk foam.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated macchiato ratio diagram with labeled layers, top to bottom: milk foam, espresso.',
     },
   },
   'masala-chai': {
+    drawingAlt: 'Illustration of masala chai in a small ribbed glass, light brown spiced milk tea.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated masala chai ratio diagram with labeled layers, top to bottom: milk, brewed black tea, spice blend.',
@@ -253,6 +255,9 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
       status: 'approved',
       alt: 'Illustrated mocha ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chocolate, espresso.',
     },
+  },
+  'nitro-cold-brew': {
+    drawingAlt: 'Illustration of nitro cold brew in a tall glass, dark coffee cascading under a thick layer of tan foam.',
   },
   'oat-latte': {
     drawingAlt: 'Illustration of an oat latte in a speckled stoneware mug, light brown with a thin layer of foam.',
@@ -350,12 +355,18 @@ export function getDrinkPhoto(
   return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
 }
 
+// Comparison-only names for a drink that has its own guide: they share its ratio diagram.
+const SAME_RATIO_AS: Record<string, string> = {
+  'espresso-macchiato': 'macchiato',
+}
+
 /** Ratio diagram: canonical WebP, else the existing SVG, else null. */
 export function getRatioDiagram(
   slug: string,
   drink?: { ratio_image?: string; ratio_alt?: string } | null
 ): DrinkImage | null {
-  const canonical = resolveCanonical(DRINK_VISUALS[slug]?.ratio, `/images/ratios/${slug}-ratio-diagram.webp`)
+  const ratioSlug = SAME_RATIO_AS[slug] ?? slug
+  const canonical = resolveCanonical(DRINK_VISUALS[ratioSlug]?.ratio, `/images/ratios/${ratioSlug}-ratio-diagram.webp`)
   if (canonical) return canonical
   const svg = `/images/ratios/${slug}-ratio-diagram.svg`
   const src = drink?.ratio_image ?? (existsInPublic(svg) ? svg : null)
