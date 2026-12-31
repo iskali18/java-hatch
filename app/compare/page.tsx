@@ -211,7 +211,7 @@ export default async function ComparePage() {
                     {comp.drawings && (
                       <div className="flex justify-around mb-5">
                         {comp.drawings.map((src: string) => (
-                          <div key={src} className="relative w-32 h-32">
+                          <div key={src} className="relative w-32 h-36">
                             <DrinkDrawing src={src} alt="" scale={CARD_DRAWING_SCALE} />
                           </div>
                         ))}

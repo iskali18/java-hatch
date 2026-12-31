@@ -2,8 +2,8 @@ import Image from 'next/image'
 
 // Every drink drawing sits on the same square canvas, so glass sizes compare across
 // drinks. Each place that shows drawings enlarges all of them by the same amount.
-// The exceptions are tall glasses, which are all shown at the same height, and the
-// americano and cappuccino, which were drawn larger and smaller than the other cups.
+// The exceptions are tall glasses, which are all shown at the same height, and a few
+// cups that were drawn larger or smaller than the others.
 
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
@@ -11,13 +11,17 @@ const BASELINE = 0.86
 // Drawings whose glass sits higher or lower on the canvas, so that all of them stand on
 // the same line. By file name: the bottom of the drawing's shadow plus 0.008.
 const OTHER_BASELINES: Record<string, number> = {
+  'bubble-tea': 0.934,
+  'cafe-au-lait': 0.775,
   'espresso': 0.824,
   'iced-matcha-latte': 0.887,
   'iced-oat-latte': 0.836,
   'iced-tea': 0.818,
+  'latte-macchiato': 0.876,
   'london-fog': 0.823,
   'macchiato': 0.817,
   'masala-chai': 0.769,
+  'milk-tea': 0.75,
   'ristretto': 0.82,
   'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
   'turkish-coffee': 0.821,
@@ -25,9 +29,12 @@ const OTHER_BASELINES: Record<string, number> = {
 
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
-// The americano and cappuccino factors bring their cups to the height of the latte cup.
+// The americano, café au lait and cappuccino factors bring their cups to the height of
+// the latte cup, and the milk tea factor brings its cup close to it.
 const SIZE_FACTOR: Record<string, number> = {
   'americano': 0.92,
+  'bubble-tea': 0.8, // from the glass, not its straw
+  'cafe-au-lait': 0.8,
   'cappuccino': 1.1,
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
@@ -35,6 +42,8 @@ const SIZE_FACTOR: Record<string, number> = {
   'iced-latte': 0.81,
   'iced-matcha-latte': 0.81,
   'iced-tea': 0.93,
+  'latte-macchiato': 0.78,
+  'milk-tea': 0.75,
   'nitro-cold-brew': 0.84,
   'protein-coffee': 0.97,
 }

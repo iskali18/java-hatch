@@ -69,7 +69,9 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
   const leftPhoto = getDrinkPhoto(comparison.left_drink_slug, leftDrink)
   const rightPhoto = getDrinkPhoto(comparison.right_drink_slug, rightDrink)
   // Two drawings get square frames; next to a photo, a drawing takes the photo's shape.
-  const drawingFrame = leftPhoto?.drawing && rightPhoto?.drawing ? 'aspect-square' : 'aspect-[3/4]'
+  // Bubble tea needs the taller frame too, or its straw would be cut off.
+  const hasTallStraw = [comparison.left_drink_slug, comparison.right_drink_slug].includes('bubble-tea')
+  const drawingFrame = leftPhoto?.drawing && rightPhoto?.drawing && !hasTallStraw ? 'aspect-square' : 'aspect-[3/4]'
   const showPhotosAtTop = Boolean(leftPhoto && rightPhoto)
 
   // Labeled diagrams can't be read inside a table cell, so they get their own larger block.
