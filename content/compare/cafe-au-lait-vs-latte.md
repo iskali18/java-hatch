@@ -1,6 +1,7 @@
 ---
 title: "Café au Lait vs Latte: What's the Difference?"
 slug: cafe-au-lait-vs-latte
+card_description: "A café au lait is brewed coffee with hot milk. A latte is espresso with steamed milk."
 seo_description: |
   Café au lait and latte both combine coffee and milk, but the coffee base is completely different. Learn why one uses drip coffee and the other uses espresso.
 left_drink_slug: cafe-au-lait

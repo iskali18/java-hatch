@@ -2,6 +2,7 @@
 title: "Matcha Latte vs Hojicha Latte: What's the Difference?"
 seo_title: "Matcha Latte vs Hojicha Latte: What's the Difference? Side-by-Side Guide"
 slug: matcha-latte-vs-hojicha-latte
+card_description: "Matcha is earthy and green. Hojicha is toasty and nutty, with much less caffeine."
 seo_description: |
   Understand the difference between a matcha latte and a hojicha latte. Compare flavor profiles, caffeine levels, and the effect of roasting on green tea.
 left_drink_slug: matcha-latte

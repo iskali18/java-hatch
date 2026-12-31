@@ -1,6 +1,7 @@
 ---
 title: "Spanish Latte vs Vietnamese Iced Coffee: What's the Difference?"
 slug: spanish-latte-vs-vietnamese-iced-coffee
+card_description: "Both use condensed milk. One is a creamy espresso drink, the other a bold iced coffee."
 seo_title: "Spanish Latte vs Vietnamese Coffee: Taste and Caffeine"
 seo_description: |
   Spanish latte and Vietnamese coffee both use sweetened condensed milk, but they taste very different. Compare the coffee base, sweetness, and caffeine.

@@ -2,6 +2,7 @@
 title: "Turkish Coffee vs Espresso: What's the Difference?"
 seo_title: "Turkish Coffee vs Espresso: What's the Difference? Brewing, Caffeine, Taste"
 slug: turkish-coffee-vs-espresso
+card_description: "Turkish coffee is thick and unfiltered. Espresso is a quick, smooth shot with crema."
 seo_description: |
   Turkish coffee and espresso are both small, strong, and intensely flavored — but they're made by different brewing methods and have distinct textures, flavors, and caffeine levels.
 left_drink_slug: turkish-coffee

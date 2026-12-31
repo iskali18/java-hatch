@@ -104,6 +104,7 @@ export interface ComparisonFrontmatter {
   title: string
   slug: string
   seo_description: string
+  card_description?: string // compare hub card only: complete sentences, about 95 characters at most
   left_drink_slug: string
   right_drink_slug: string
   intro?: string
