@@ -3,7 +3,7 @@ import Image from 'next/image'
 // Every drink drawing sits on the same square canvas, so glass sizes compare across
 // drinks. Each place that shows drawings enlarges all of them by the same amount.
 // The exceptions are tall glasses, which are all shown at the same height, and the
-// americano and cappuccino, which were drawn larger and smaller than the other cups.
+// americano, cappuccino and mocha, which were drawn larger or smaller than the other cups.
 
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
@@ -18,6 +18,7 @@ const OTHER_BASELINES: Record<string, number> = {
   'london-fog': 0.823,
   'macchiato': 0.817,
   'masala-chai': 0.769,
+  'mocha': 0.868,
   'ristretto': 0.82,
   'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
   'turkish-coffee': 0.821,
@@ -26,6 +27,7 @@ const OTHER_BASELINES: Record<string, number> = {
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
 // The americano and cappuccino factors bring their cups to the height of the latte cup.
+// The mocha factor brings its mug in line with the other mugs.
 const SIZE_FACTOR: Record<string, number> = {
   'americano': 0.92,
   'cappuccino': 1.1,
@@ -35,6 +37,7 @@ const SIZE_FACTOR: Record<string, number> = {
   'iced-latte': 0.81,
   'iced-matcha-latte': 0.81,
   'iced-tea': 0.93,
+  'mocha': 0.94,
   'nitro-cold-brew': 0.84,
   'protein-coffee': 0.97,
 }
