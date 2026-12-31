@@ -22,6 +22,7 @@ const OTHER_BASELINES: Record<string, number> = {
   'macchiato': 0.817,
   'masala-chai': 0.769,
   'milk-tea': 0.75,
+  'mocha': 0.868,
   'ristretto': 0.82,
   'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
   'turkish-coffee': 0.821,
@@ -31,6 +32,7 @@ const OTHER_BASELINES: Record<string, number> = {
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
 // The americano, café au lait and cappuccino factors bring their cups to the height of
 // the latte cup, and the milk tea factor brings its cup close to it.
+// The mocha factor brings its mug in line with the other mugs.
 const SIZE_FACTOR: Record<string, number> = {
   'americano': 0.92,
   'bubble-tea': 0.8, // from the glass, not its straw
@@ -44,6 +46,7 @@ const SIZE_FACTOR: Record<string, number> = {
   'iced-tea': 0.93,
   'latte-macchiato': 0.78,
   'milk-tea': 0.75,
+  'mocha': 0.94,
   'nitro-cold-brew': 0.84,
   'protein-coffee': 0.97,
 }

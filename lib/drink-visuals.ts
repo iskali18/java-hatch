@@ -254,7 +254,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     },
   },
   'mocha': {
-    drawingAlt: 'Illustration of a mocha in a blue mug, topped with foam and a chocolate drizzle.',
+    drawingAlt: 'Illustration of a mocha in a gray-blue mug, topped with whipped cream, a chocolate drizzle and chocolate shavings.',
     ratio: {
       status: 'approved',
       alt: 'Illustrated mocha ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, chocolate, espresso.',
