@@ -66,3 +66,19 @@ a.link-jh:hover,
     @apply text-xs text-stone-400;
   }
 }
+
+/* Drawings placed inside an article, with an italic caption on the next line */
+.prose img[src^="/images/illustrations/"] {
+  width: 20rem;
+  margin-bottom: 0.75rem;
+  background: #f5f5f4;
+}
+
+.prose img[src^="/images/illustrations/"] + em {
+  display: block;
+  max-width: 28rem;
+  margin: 0 auto 2rem;
+  text-align: center;
+  font-size: 0.875rem;
+  color: #78716c;
+}

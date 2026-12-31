@@ -26,6 +26,9 @@ Yerba mate comes from the leaves of *Ilex paraguariensis*, a plant in the holly 
 
 Traditionally, yerba mate is prepared in a hollow cup called a **gourd** *(a small drinking vessel originally made from a dried squash)* and sipped through a **bombilla** *(bom-BEE-yah)* — a metal straw with a built-in filter that keeps the leaves out while drinking.
 
+![Illustration of a round yerba mate gourd with a metal rim, filled with green mate leaves, with a metal bombilla straw.](/images/illustrations/yerba-mate-gourd.webp)
+*Traditional yerba mate is served in a gourd and sipped through a bombilla, a metal straw with a built-in filter that strains the leaves.*
+
 Unlike most teas, the same leaves are refilled with water multiple times. The first pours tend to taste stronger, while later refills become smoother and softer in flavor. Repeated refilling is part of the experience rather than a sign the drink is weakening.
 
 Many people allow the drink to cool slightly before the first sip, as traditional mate is often served quite warm.

@@ -2,16 +2,41 @@ import Image from 'next/image'
 
 // Every drink drawing sits on the same square canvas, so glass sizes compare across
 // drinks. Each place that shows drawings enlarges all of them by the same amount.
-// The one exception is tall glasses, which are all shown at the same height.
+// The exceptions are tall glasses, which are all shown at the same height, and the
+// americano and cappuccino, which were drawn larger and smaller than the other cups.
 
 // Where the bottom of the glass sits on the canvas, as a fraction from the top.
 const BASELINE = 0.86
 
+// Drawings whose glass sits higher or lower on the canvas, so that all of them stand on
+// the same line. By file name: the bottom of the drawing's shadow plus 0.008.
+const OTHER_BASELINES: Record<string, number> = {
+  'espresso': 0.824,
+  'iced-matcha-latte': 0.887,
+  'iced-oat-latte': 0.836,
+  'iced-tea': 0.818,
+  'london-fog': 0.823,
+  'macchiato': 0.817,
+  'masala-chai': 0.769,
+  'ristretto': 0.82,
+  'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
+  'turkish-coffee': 0.821,
+}
+
 // Tall glasses drawn at another size than the Vietnamese iced coffee glass, with the
 // factor that brings them to its height (59% of the canvas). Add new ones by file name.
-const TALL_GLASS_FACTOR: Record<string, number> = {
+// The americano and cappuccino factors bring their cups to the height of the latte cup.
+const SIZE_FACTOR: Record<string, number> = {
+  'americano': 0.92,
+  'cappuccino': 1.1,
   'caramel-macchiato': 0.95,
   'cold-brew': 0.83,
+  'iced-coffee': 0.83,
+  'iced-latte': 0.81,
+  'iced-matcha-latte': 0.81,
+  'iced-tea': 0.93,
+  'nitro-cold-brew': 0.84,
+  'protein-coffee': 0.97,
 }
 
 interface DrinkDrawingProps {
@@ -24,7 +49,8 @@ interface DrinkDrawingProps {
 /** Stands the glass on the bottom edge of the parent, which must be positioned and clip its overflow. */
 export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDrawingProps) {
   const slug = src.split('/').pop()?.replace('.webp', '') ?? ''
-  const size = scale * (TALL_GLASS_FACTOR[slug] ?? 1)
+  const size = scale * (SIZE_FACTOR[slug] ?? 1)
+  const baseline = OTHER_BASELINES[slug] ?? BASELINE
 
   return (
     <Image
@@ -38,7 +64,7 @@ export default function DrinkDrawing({ src, alt, scale, eager = false }: DrinkDr
         width: `${size * 100}%`,
         maxWidth: 'none',
         left: `${((1 - size) / 2) * 100}%`,
-        bottom: `${-(1 - BASELINE) * size * 100}%`,
+        bottom: `${-(1 - baseline) * size * 100}%`,
       }}
     />
   )
