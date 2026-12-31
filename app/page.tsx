@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { getDrinkBySlug, getComparisonBySlug } from '@/lib/content'
+import ComparisonCard from '@/components/ComparisonCard'
 import DrinkCard from '@/components/DrinkCard'
 
 // ─── FAQ schema — kept from previous homepage, refreshed content ─────────
@@ -185,23 +186,9 @@ export default async function HomePage() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 -mb-6">
           {popularComparisons.map((comp) => (
-            <Link
-              key={comp.slug}
-              href={`/compare/${comp.slug}`}
-              className="group block bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
-            >
-              <p className="text-xs text-roasted-gold font-medium mb-2 uppercase tracking-wider">
-                Comparison
-              </p>
-              <h3 className="font-display text-lg text-stone-900 group-hover:text-roasted-gold transition-colors mb-2">
-                {comp.title.replace(/: What's the Difference\?.*$/, '')}
-              </h3>
-              <p className="text-sm text-stone-600 line-clamp-2 leading-relaxed">
-                {comp.key_difference || comp.seo_description}
-              </p>
-            </Link>
+            <ComparisonCard key={comp.slug} comparison={comp} />
           ))}
         </div>
 

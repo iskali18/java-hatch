@@ -2,9 +2,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { getComparisonBySlug } from '@/lib/content'
-import { getDrinkDrawing } from '@/lib/drink-visuals'
 import BottomCTA from '@/components/BottomCTA'
-import { FittedDrinkDrawing } from '@/components/DrinkDrawing'
+import ComparisonCard from '@/components/ComparisonCard'
 
 export const metadata: Metadata = {
   title: 'Compare Café Drinks',
@@ -87,21 +86,6 @@ const jumpLinks = [
   { href: '#coffee-vs-tea', label: 'Coffee vs Tea' },
 ]
 
-// Cards that show another drink than the one their comparison page uses.
-const CARD_DRINKS: Record<string, [string, string]> = {
-  'matcha-vs-coffee': ['matcha-latte', 'drip-coffee'],
-}
-
-// Canvas width in pixels, the same for every drawing, so glass sizes stay relative across cards.
-const CARD_DRAWING_SIZE = 205
-
-/** Drawings of the two drinks, or null until both exist. */
-function getCardDrawings(comp: { slug: string; left_drink_slug: string; right_drink_slug: string }) {
-  const [left, right] = CARD_DRINKS[comp.slug] ?? [comp.left_drink_slug, comp.right_drink_slug]
-  const drawings = [getDrinkDrawing(left), getDrinkDrawing(right)]
-  return drawings.every(Boolean) ? (drawings as string[]) : null
-}
-
 /**
  * Server-side: fetch all comparisons for each section.
  * Silently skips any slug that fails to load (missing file, etc).
@@ -113,8 +97,7 @@ async function loadSections() {
         await Promise.all(
           section.slugs.map(async (slug) => {
             try {
-              const comparison = await getComparisonBySlug(slug)
-              return { ...comparison, drawings: getCardDrawings(comparison) }
+              return await getComparisonBySlug(slug)
             } catch {
               return null
             }
@@ -199,28 +182,10 @@ export default async function ComparePage() {
               <div className="w-12 h-0.5 bg-roasted-gold mb-3" />
               <p className="text-base text-stone-500 mb-6">{section.helper}</p>
 
-              {/* Comparison cards: 1, 2, 3, then 4 columns. Each card spans three grid rows, drawings,
-                  title and description, so each of them lines up across a row of cards. */}
+              {/* Comparison cards: 1, 2, 3, then 4 columns */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-6 -mb-6">
                 {section.comparisons.map((comp: any) => (
-                  <Link
-                    key={comp.slug}
-                    href={`/compare/${comp.slug}`}
-                    className="group row-span-3 grid grid-cols-1 grid-rows-subgrid mb-6 bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
-                  >
-                    {/* The title names both drinks, so the drawings need no alt text */}
-                    <div className={comp.drawings ? 'flex items-end justify-center gap-[31px] -mx-2.5 pt-2.5 pb-5' : ''}>
-                      {comp.drawings?.map((src: string) => (
-                        <FittedDrinkDrawing key={src} src={src} alt="" canvas={CARD_DRAWING_SIZE} />
-                      ))}
-                    </div>
-                    <h3 className="font-display text-xl font-semibold text-espresso group-hover:text-roasted-gold transition-colors mb-2">
-                      {comp.title.replace(/: What's the Difference\?.*$/, '')}
-                    </h3>
-                    <p className="text-sm text-stone-600 line-clamp-3 leading-relaxed">
-                      {comp.card_description || comp.key_difference || comp.seo_description}
-                    </p>
-                  </Link>
+                  <ComparisonCard key={comp.slug} comparison={comp} />
                 ))}
               </div>
             </div>
