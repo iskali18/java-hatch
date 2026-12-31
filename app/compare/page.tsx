@@ -2,7 +2,9 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { getComparisonBySlug } from '@/lib/content'
+import { getDrinkDrawing } from '@/lib/drink-visuals'
 import BottomCTA from '@/components/BottomCTA'
+import DrinkDrawing from '@/components/DrinkDrawing'
 
 export const metadata: Metadata = {
   title: 'Compare Café Drinks',
@@ -85,6 +87,21 @@ const jumpLinks = [
   { href: '#coffee-vs-tea', label: 'Coffee vs Tea' },
 ]
 
+// Cards that show another drink than the one their comparison page uses.
+const CARD_DRINKS: Record<string, [string, string]> = {
+  'matcha-vs-coffee': ['matcha-latte', 'drip-coffee'],
+}
+
+// Same enlargement for every drawing, so glass sizes stay relative across cards.
+const CARD_DRAWING_SCALE = 1.6
+
+/** Drawings of the two drinks, or null until both exist. */
+function getCardDrawings(comp: { slug: string; left_drink_slug: string; right_drink_slug: string }) {
+  const [left, right] = CARD_DRINKS[comp.slug] ?? [comp.left_drink_slug, comp.right_drink_slug]
+  const drawings = [getDrinkDrawing(left), getDrinkDrawing(right)]
+  return drawings.every(Boolean) ? (drawings as string[]) : null
+}
+
 /**
  * Server-side: fetch all comparisons for each section.
  * Silently skips any slug that fails to load (missing file, etc).
@@ -96,7 +113,8 @@ async function loadSections() {
         await Promise.all(
           section.slugs.map(async (slug) => {
             try {
-              return await getComparisonBySlug(slug)
+              const comparison = await getComparisonBySlug(slug)
+              return { ...comparison, drawings: getCardDrawings(comparison) }
             } catch {
               return null
             }
@@ -189,6 +207,16 @@ export default async function ComparePage() {
                     href={`/compare/${comp.slug}`}
                     className="group block bg-white rounded-lg overflow-hidden border border-stone-200 hover:border-roasted-gold hover:shadow-md transition-all p-5"
                   >
+                    {/* The title names both drinks, so the drawings need no alt text */}
+                    {comp.drawings && (
+                      <div className="flex justify-around mb-5">
+                        {comp.drawings.map((src: string) => (
+                          <div key={src} className="relative w-32 h-32">
+                            <DrinkDrawing src={src} alt="" scale={CARD_DRAWING_SCALE} />
+                          </div>
+                        ))}
+                      </div>
+                    )}
                     <h3 className="font-display text-xl font-semibold text-espresso group-hover:text-roasted-gold transition-colors mb-2">
                       {comp.title.replace(/: What's the Difference\?.*$/, '')}
                     </h3>

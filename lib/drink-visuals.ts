@@ -355,8 +355,8 @@ export function getDrinkPhoto(
   return resolveCanonical(DRINK_VISUALS[slug]?.photo, `/images/drinks/${slug}.webp`)
 }
 
-// Comparison-only names for a drink that has its own guide: they share its ratio diagram.
-const SAME_RATIO_AS: Record<string, string> = {
+// Comparison-only names for a drink that has its own guide: they share its ratio diagram and card drawing.
+const SAME_DRINK_AS: Record<string, string> = {
   'espresso-macchiato': 'macchiato',
 }
 
@@ -365,10 +365,16 @@ export function getRatioDiagram(
   slug: string,
   drink?: { ratio_image?: string; ratio_alt?: string } | null
 ): DrinkImage | null {
-  const ratioSlug = SAME_RATIO_AS[slug] ?? slug
+  const ratioSlug = SAME_DRINK_AS[slug] ?? slug
   const canonical = resolveCanonical(DRINK_VISUALS[ratioSlug]?.ratio, `/images/ratios/${ratioSlug}-ratio-diagram.webp`)
   if (canonical) return canonical
   const svg = `/images/ratios/${slug}-ratio-diagram.svg`
   const src = drink?.ratio_image ?? (existsInPublic(svg) ? svg : null)
   return src ? { src, alt: drink?.ratio_alt, canonical: false } : null
+}
+
+/** The drink's drawing, or null while there is no file for it in public/images/cards. */
+export function getDrinkDrawing(slug: string): string | null {
+  const src = `/images/cards/${SAME_DRINK_AS[slug] ?? slug}.webp`
+  return existsInPublic(src) ? src : null
 }
