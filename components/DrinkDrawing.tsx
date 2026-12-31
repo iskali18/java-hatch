@@ -17,8 +17,7 @@ const OTHER_BASELINES: Record<string, number> = {
   'iced-tea': 0.818,
   'london-fog': 0.823,
   'macchiato': 0.817,
-  'masala-chai': 0.813,
-  'nitro-cold-brew': 0.896,
+  'masala-chai': 0.769,
   'ristretto': 0.82,
   'thai-iced-tea': 0.794, // from the glass, not its soft shadow, so the straw fits
   'turkish-coffee': 0.821,
@@ -36,7 +35,7 @@ const SIZE_FACTOR: Record<string, number> = {
   'iced-latte': 0.81,
   'iced-matcha-latte': 0.81,
   'iced-tea': 0.93,
-  'nitro-cold-brew': 0.76,
+  'nitro-cold-brew': 0.84,
   'protein-coffee': 0.97,
 }
 
