@@ -6,6 +6,7 @@ seo_description: |
   Vietnamese egg coffee has a whipped egg cream; Vietnamese iced coffee mixes coffee with condensed milk over ice. Compare taste, texture, and caffeine.
 left_drink_slug: vietnamese-egg-coffee
 right_drink_slug: vietnamese-iced-coffee
+try_next: [affogato]
 last_updated: 2026-12-23
 intro: |
   Vietnamese egg coffee and Vietnamese iced coffee share a love of strong coffee balanced with sweetness. One has a thick, custard-like topping made with egg yolks, while the other blends sweetened condensed milk into coffee served over ice. The difference is more about texture and preparation than the type of coffee itself.
