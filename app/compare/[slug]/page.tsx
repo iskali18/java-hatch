@@ -48,8 +48,8 @@ export default async function ComparisonPage({ params }: { params: Promise<{ slu
       .map((w) => (w ? w[0].toUpperCase() + w.slice(1) : w))
       .join(' ')
 
-  const leftTitle = leftDrink?.title ?? formatTitleFromSlug(comparison.left_drink_slug)
-  const rightTitle = rightDrink?.title ?? formatTitleFromSlug(comparison.right_drink_slug)
+  const leftTitle = leftDrink?.title ?? leftDrink?.name ?? formatTitleFromSlug(comparison.left_drink_slug)
+  const rightTitle = rightDrink?.title ?? rightDrink?.name ?? formatTitleFromSlug(comparison.right_drink_slug)
 
   // Try Next — auto-render the two drinks being compared.
   // Uses existing left_drink_slug / right_drink_slug; no per-page frontmatter needed.
