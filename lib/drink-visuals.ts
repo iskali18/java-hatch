@@ -291,15 +291,31 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'pour-over': {
     drawingAlt: 'Illustration of pour over coffee in a speckled ceramic mug, dark black coffee.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated diagram of a cup filled with brewed coffee.',
+    },
   },
   'protein-coffee': {
     drawingAlt: 'Illustration of protein coffee in a tall glass, dark iced coffee under a thick layer of protein cold foam.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated protein coffee ratio diagram with labeled layers, top to bottom: protein cold foam, cold milk with ice, espresso.',
+    },
   },
   'red-eye': {
     drawingAlt: 'Illustration of a red eye in a glass mug, dark coffee with a thin ring of crema.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated red eye ratio diagram with labeled layers, top to bottom: espresso, drip coffee.',
+    },
   },
   'ristretto': {
     drawingAlt: 'Illustration of a ristretto in a small blue cup on a saucer, a short shot with golden crema.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated ristretto ratio diagram with labeled layers, top to bottom: crema, ristretto.',
+    },
   },
   'rooibos-latte': {
     drawingAlt: 'Illustration of a rooibos latte in a ribbed coral mug, with light foam and a dusting of spice.',
