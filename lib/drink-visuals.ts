@@ -300,7 +300,7 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
     drawingAlt: 'Illustration of protein coffee in a tall glass, dark iced coffee under a thick layer of protein cold foam.',
     ratio: {
       status: 'approved',
-      alt: 'Illustrated protein coffee ratio diagram with labeled layers, top to bottom: protein cold foam, cold milk with ice, espresso.',
+      alt: 'Illustrated protein coffee ratio diagram with labeled layers, top to bottom: protein cold foam, cold brew coffee with ice.',
     },
   },
   'red-eye': {

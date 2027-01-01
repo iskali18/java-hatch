@@ -6,7 +6,7 @@ ratio_alt: 'Diagram showing protein coffee: espresso or cold brew as the base, t
 summary_one_liner: Coffee with added protein—usually as a cold foam topping or blended into the drink.
 seo_description: Learn what protein coffee is, how it's made at cafés, and how to order your own version with cold foam or blended protein.
 try_next: [cold-brew, latte]
-ratio_caption: "Protein Coffee proportions (top to bottom: protein foam, milk, espresso; ice throughout)"
+ratio_caption: "Protein Coffee proportions (top to bottom: protein foam, cold brew; ice throughout)"
 ---
 
 ## What It Tastes Like
