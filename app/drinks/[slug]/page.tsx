@@ -153,6 +153,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
         />
 
         {/* Ratio diagram — floats right inside article on desktop, full-width above article on mobile.
+            Left out when the drink has no diagram yet.
             No top margin on desktop: the quick facts block's bottom margin already aligns it with the article. */}
         {ratio?.canonical ? (
           <div className="mt-10 md:mt-0 max-w-sm mx-auto md:mx-0 md:float-right md:ml-8 md:mb-4 md:w-80">
@@ -161,7 +162,7 @@ export default async function DrinkPage({ params }: { params: Promise<{ slug: st
               {drink.ratio_caption ?? `${title} proportions`}
             </p>
           </div>
-        ) : (
+        ) : ratio && (
           <div className="mt-10 md:mt-0 md:float-right md:ml-8 md:mb-4 md:w-64 bg-white rounded-xl border border-stone-200 p-6 flex flex-col items-center">
             <RatioGraphic drink={slug} alt={drink.ratio_alt} size="md" />
             <p className="mt-3 text-sm text-stone-500 italic text-center">
