@@ -319,15 +319,31 @@ const DRINK_VISUALS: Record<string, { photo?: CanonicalImage; ratio?: CanonicalI
   },
   'rooibos-latte': {
     drawingAlt: 'Illustration of a rooibos latte in a ribbed coral mug, with light foam and a dusting of spice.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated rooibos latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, rooibos.',
+    },
   },
   'spanish-latte': {
     drawingAlt: 'Illustration of a Spanish latte in a glass mug, creamy light brown coffee with a thin layer of foam.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated Spanish latte ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, espresso, sweetened condensed milk.',
+    },
   },
   'steamer': {
     drawingAlt: 'Illustration of a steamer in a glass mug, steamed milk with a layer of foam.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated steamer ratio diagram with labeled layers, top to bottom: milk foam, steamed milk, flavored syrup.',
+    },
   },
   'thai-iced-tea': {
     drawingAlt: 'Illustration of Thai iced tea in a tall glass with a straw, bright orange tea with milk swirling over ice.',
+    ratio: {
+      status: 'approved',
+      alt: 'Illustrated Thai iced tea ratio diagram with labeled layers, top to bottom: evaporated milk, Thai tea with ice.',
+    },
   },
   'turkish-coffee': {
     drawingAlt: 'Illustration of Turkish coffee in a small patterned cup on a matching saucer, dark coffee with a thin foam.',
