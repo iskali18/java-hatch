@@ -3,85 +3,70 @@ title: Cookie Butter Latte
 seo_title: "What Is a Cookie Butter Latte? Taste, Ingredients, and Ordering"
 slug: cookie-butter-latte
 variant_of: latte
-# Proposed asset path. Add or verify the image before publishing.
 hero_image: /images/drinks/cookie-butter-latte.jpg
 hero_alt: "Cookie butter latte in a glass mug, topped with foam and crushed caramelized cookies."
 hero_caption: "A cookie butter latte blends espresso and milk with the flavor of caramelized, spiced cookies."
 ratio_alt: "Diagram of a cookie butter latte with cookie crumbs on top, then milk foam, milk, espresso, and cookie butter."
-summary_one_liner: "A latte flavored with cookie butter, a sweet spread made from caramelized, lightly spiced cookies."
-seo_description: "A cookie butter latte mixes espresso and milk with a sweet spread made from caramelized cookies. Learn about its taste, allergens, caffeine, and ordering."
+summary_one_liner: "Espresso and milk flavored with caramelized cookie spread or syrup, with notes of brown sugar and cinnamon."
+seo_description: "What does a cookie butter latte taste like? Learn how cookie butter spread and syrup differ, which ingredients to check for allergens, and how to order one."
 try_next: [caramel-macchiato, pistachio-latte, latte]
 ratio_caption: "Cookie Butter Latte build (top to bottom: cookie crumbs, milk foam, milk, espresso, cookie butter)"
 last_updated: 2027-01-02
 faq:
   - question: "What is a cookie butter latte?"
-    answer: "A cookie butter latte is a latte flavored with cookie butter, a smooth spread made from crushed caramelized cookies known as speculoos. Cafés either stir the spread into hot espresso or use a cookie butter syrup."
+    answer: "A cookie butter latte is an espresso drink flavored with caramelized, lightly spiced cookies called speculoos. Cafés use a spread made from the cookies or a syrup that mimics their flavor."
   - question: "What does a cookie butter latte taste like?"
-    answer: "It tastes sweet and toasty, with notes of caramel, brown sugar, and cinnamon. Versions made with the actual spread are thicker and taste more like cookies than versions made with syrup."
+    answer: "It tastes sweet and toasty, with notes of caramel, brown sugar, and cinnamon. A spoonful of cookie butter can give the drink a thicker texture than syrup does."
   - question: "Is there butter in cookie butter?"
     answer: "Usually not. The name describes its spreadable texture, as with peanut butter. Popular brands are made mainly from cookies, vegetable oil, and sugar."
   - question: "Does a cookie butter latte contain nuts or gluten?"
-    answer: "Cookie butter is made from wheat cookies, so the spread contains gluten. It often contains soy as well. Nuts are not a standard ingredient, but recipes and shared equipment vary, so ask the café if you have an allergy."
+    answer: "Lotus Biscoff spread contains wheat and soy. Some cookie butter syrups are gluten-free. Nuts are uncommon in traditional speculoos, but recipes vary. If you have an allergy, ask about the spread, syrup, toppings, and shared equipment."
   - question: "How much caffeine is in a cookie butter latte?"
-    answer: "A cookie butter latte made with one shot of espresso typically contains about 60–80 mg of caffeine. Two shots contain roughly twice that. Cookie butter does not add caffeine."
+    answer: "A cookie butter latte made with one shot of espresso typically contains about 60–80 mg of caffeine. With two shots, that rises to roughly 120–160 mg. Traditional speculoos spread adds no caffeine."
   - question: "Is a cookie butter latte vegan?"
     answer: "It can be, but not by default. Some cookie butter spreads are made without animal ingredients. A latte with plant-based milk and no dairy topping could then be vegan. Ask about the syrup, foam, and crumbs."
 ---
 
 ## What Is a Cookie Butter Latte? {#what-is-a-cookie-butter-latte}
 
-A cookie butter latte is a [latte](/drinks/latte) flavored with **cookie butter**, a smooth, sweet spread made from crushed caramelized cookies. The cookies are called *speculoos* *(SPEK-yoo-lohss)* and are best known through the Lotus Biscoff brand.
+A cookie butter latte is a hot or iced [latte](/drinks/latte) with the flavor of **speculoos**, the crisp, caramelized cookies sold by brands such as Lotus Biscoff.
 
-The base is the same as any latte: espresso and milk. Cafés add the cookie flavor by melting the spread into the espresso or by using a cookie butter syrup. Crushed cookies or flavored foam often go on top.
-
-The drink can be hot or iced. Despite the name, it usually contains no dairy butter.
+Some cafés stir a spoonful of cookie butter into hot espresso. Others use a syrup flavored to taste like the cookies. Either version may come topped with cold foam and a scattering of cookie crumbs.
 
 ## What Does a Cookie Butter Latte Taste Like? {#taste}
 
-A cookie butter latte is sweet, toasty, and gently spiced. The main flavors are caramel and brown sugar, with cinnamon in the background.
+The flavor is a little like a crisp cookie dipped in coffee. Caramel and brown sugar come through first, followed by a hint of cinnamon and the roasted flavor of espresso.
 
-It tastes more baked than a caramel or vanilla latte. The flavor is similar to a crisp cookie dipped into coffee, which is also a classic way to eat speculoos.
-
-Versions made with the real spread are thicker and richer. Syrup versions are smoother and lighter, and their cookie flavor can be subtle enough to resemble a vanilla latte.
+The spread can give the drink a richer texture and a more pronounced toasted cookie flavor. A syrup-based latte usually has the familiar texture of espresso and milk.
 
 ## Where Does the Cookie Butter Latte Come From? {#origin}
 
-The cookies come first. Speculoos is a traditional cookie from Belgium and the Netherlands, long associated with the winter feast of Saint Nicholas.
+Speculoos is a traditional Belgian caramelized cookie closely related to Dutch speculaas, a more heavily spiced cookie. Both have long been associated with the feast of Saint Nicholas.
 
-The spread is a modern invention. It appeared in **Belgium in the late 2000s**, and several companies began selling their own versions. People there already had the habit of putting the cookies between slices of buttered bread, where they softened into something close to a spread.
+Cookie butter became commercially popular in Belgium in the late 2000s. Lotus Bakeries introduced its Biscoff spread there in 2008.
 
-The first cookie butter latte is not documented. In the US, the flavor has become a popular choice for holiday menus. Dunkin' turned a fan-made variation on its cookie butter cold brew into an official latte in 2025, and McDonald's introduced its own Cookie Butter Latte in November 2026.
+In the US, the flavor has become a popular choice for holiday menus. Dunkin' turned a fan-made variation on its cookie butter cold brew into an official latte in 2025, and McDonald's introduced its own Cookie Butter Latte in November 2026.
 
 ## How Is a Cookie Butter Latte Made? {#preparation}
 
-There are two common methods:
+- **With cookie butter spread.** The barista stirs the spread into hot espresso until smooth, then adds steamed milk or cold milk and ice.
+- **With cookie butter syrup.** The barista adds syrup to the espresso before pouring in the milk. The number of pumps determines how much cookie flavor and sweetness go into the drink.
 
-- **With the spread.** A spoonful of cookie butter is stirred into hot espresso until it melts. Steamed milk, or cold milk and ice, is added afterward.
-- **With syrup.** Cookie butter syrup is mixed with the espresso, just like vanilla or caramel syrup. This is quicker, so it is the more practical choice for busy cafés.
-
-Common toppings include milk foam, cookie butter cold foam, whipped cream, and crushed cookies.
+Whipped cream, cookie butter cold foam, and crushed cookies are common toppings.
 
 ### 💡 Behind the Cup {#melting-cookie-butter}
 
-Cookie butter is rich in fat, and fat does not mix easily into cold liquid. If the spread goes straight into iced milk, it stays in clumps.
+Cookie butter can clump when stirred straight into cold milk. The heat from freshly brewed espresso softens the spread, helping it blend more evenly into the drink.
 
-Hot espresso solves the problem. The heat softens the spread so it can be stirred smooth before anything cold is added. This matters most for iced versions. If you find lumps at the bottom of your glass, the spread probably was not fully melted first.
+For an iced latte, stir the cookie butter into the espresso until smooth before adding cold milk and ice.
 
 ## How Much Caffeine Is in a Cookie Butter Latte? {#caffeine-content}
 
-A cookie butter latte made with one shot of espresso typically contains **about 60–80 mg of caffeine**, similar to a regular latte made with one shot. Two shots contain roughly twice that.
+A cookie butter latte typically has **60–80 mg of caffeine** with one espresso shot or **120–160 mg** with two. Traditional speculoos spread adds no caffeine.
 
-The caffeine content depends on:
-
-- The number of espresso shots.
-- Whether the drink is made with espresso or cold brew.
-- The size of the drink, since larger sizes often include more shots.
-
-Cookie butter does not add caffeine. For a broader comparison of café drinks, see the [Caffeine Guide](/caffeine).
+A larger cup may simply have more milk. Ask how many shots come in each size, or see the [Caffeine Guide](/caffeine) for other espresso drinks.
 
 ## Cookie Butter Latte vs Caramel Macchiato {#vs-caramel-macchiato}
-
-Both are sweet espresso drinks with caramel notes, so they appeal to many of the same people.
 
 | Feature | Cookie Butter Latte | Caramel Macchiato |
 | --- | --- | --- |
@@ -90,7 +75,7 @@ Both are sweet espresso drinks with caramel notes, so they appeal to many of the
 | Spice | Light cinnamon notes | None |
 | Texture | Smooth, thicker when made with the spread | Smooth and milky, often layered |
 
-Choose a [caramel macchiato](/drinks/caramel-macchiato) for a cleaner caramel flavor. Choose a cookie butter latte for something closer to a baked treat.
+Both drinks have caramel notes. The vanilla syrup in a [caramel macchiato](/drinks/caramel-macchiato) gives it a softer sweetness, while cinnamon and toasted sugar give a cookie butter latte its spiced cookie flavor.
 
 ## How to Order {#how-to-order}
 
@@ -109,7 +94,7 @@ Some cafés call it a **Biscoff latte** or **speculoos latte**. At large chains 
 
 **Sweetness**
 
-Cookie butter is sweet on its own, so you rarely need another syrup. Ask for less spread or fewer pumps if you want more coffee flavor. See the [sweetness guide](/make-it-yours/sweetness).
+Ask for half the usual amount of spread or fewer pumps of syrup. If you like the cookie flavor but want less sweetness, try skipping the sweetened foam first. See the [sweetness guide](/make-it-yours/sweetness).
 
 **Milk**
 
@@ -139,7 +124,7 @@ No. Gingerbread lattes lean on ginger, clove, and molasses-like flavors. A cooki
 
 ### Is it gluten-free? {#gluten}
 
-Not when it is made with standard cookie butter, which contains wheat. A syrup may have different ingredients, but cookie crumbs on top would still contain wheat. Ask to see the ingredients if you need to avoid gluten.
+Standard Biscoff spread and cookie crumbs contain wheat. Some cookie butter syrups are gluten-free. If you need to avoid gluten, check the ingredients in the flavoring and toppings and ask about shared equipment.
 
 ## 📌 Good to Know {#stir-before-drinking}
 

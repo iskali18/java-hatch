@@ -3,7 +3,6 @@ title: Tiramisu Latte
 seo_title: "What Is a Tiramisu Latte? Taste, Ingredients, and Alcohol"
 slug: tiramisu-latte
 variant_of: latte
-# Proposed asset path. Add or verify the image before publishing.
 hero_image: /images/drinks/tiramisu-latte.jpg
 hero_alt: "Tiramisu latte in a clear glass, topped with thick mascarpone-style cream and a dusting of cocoa."
 hero_caption: "A tiramisu latte borrows the coffee, cream, and cocoa flavors of the Italian dessert."
@@ -17,58 +16,52 @@ faq:
   - question: "What is a tiramisu latte?"
     answer: "A tiramisu latte is a latte flavored to taste like tiramisu, the Italian dessert made with coffee-soaked ladyfingers, mascarpone, and cocoa. It usually combines espresso and milk with tiramisu syrup, a mascarpone-style cream or foam, or both, and is often finished with cocoa."
   - question: "What does a tiramisu latte taste like?"
-    answer: "It tastes like a sweet, creamy latte with notes of cocoa, vanilla, and mild, tangy cream. Cocoa on top adds a slight bitterness that balances the sweetness."
+    answer: "A tiramisu latte often tastes of sweet cream, coffee, and vanilla. Mascarpone gives the topping a rich, buttery flavor, while a dusting of cocoa adds a hint of bitterness."
   - question: "Is there alcohol in a tiramisu latte?"
     answer: "Café versions are usually made without alcohol. The dessert is sometimes made with Marsala wine, rum, or coffee liqueur, so some syrups imitate that flavor, and bars may serve a version that does contain alcohol. Ask if you avoid it."
   - question: "How much caffeine is in a tiramisu latte?"
-    answer: "A tiramisu latte made with one shot of espresso typically contains about 60–80 mg of caffeine. Two shots contain roughly twice that. Cocoa can add a small amount more."
-  - question: "Does a tiramisu latte contain eggs?"
-    answer: "Most café versions do not need eggs, even though the traditional dessert is made with egg yolks. Recipes vary, and ladyfinger garnishes normally contain egg and wheat, so ask if you have an allergy."
+    answer: "A tiramisu latte made with one shot of espresso typically contains about 60–80 mg of caffeine. With two shots, that rises to roughly 120–160 mg. A dusting of cocoa can add a little more."
+  - question: "Does a tiramisu latte contain eggs or gluten?"
+    answer: "It depends on the recipe. A simple topping of mascarpone, cream, and sugar can be made without eggs or wheat. Ladyfingers typically contain egg and wheat, and even flavored foams and cocoa toppings can contain wheat. If you have an allergy, ask about each part of the drink."
   - question: "Is a tiramisu latte the same as a mocha?"
     answer: "No. A mocha is built around chocolate mixed into the drink. A tiramisu latte uses less chocolate flavor, often only a dusting of cocoa, and is defined by its creamy, mascarpone-style character."
 ---
 
 ## What Is a Tiramisu Latte? {#what-is-a-tiramisu-latte}
 
-A tiramisu latte is a [latte](/drinks/latte) made to taste like **tiramisu**, the Italian dessert of coffee-soaked ladyfingers, mascarpone cream, and cocoa.
+A tiramisu latte takes its flavor from **tiramisu**, the Italian dessert made with coffee-soaked ladyfingers, mascarpone cream, and cocoa.
 
-The match is a natural one, because coffee is already part of the dessert. Espresso and milk form the base. The tiramisu character comes from a flavored syrup, a mascarpone-style cream or foam on top, or both. Many cafés finish the drink with cocoa powder.
-
-It can be served hot or iced, and the ingredients vary considerably from one café to another.
+Cafés give a hot or iced [latte](/drinks/latte) that dessert flavor with tiramisu syrup, a layer of mascarpone cream or flavored foam, or both. A dusting of cocoa often goes on last.
 
 ## What Does a Tiramisu Latte Taste Like? {#taste}
 
-A tiramisu latte tastes like a sweet, creamy latte with notes of cocoa and vanilla. Versions made with real mascarpone also have a mild tang, a little like lightly sweetened cream cheese.
+In a cream-topped tiramisu latte, the first sip takes you through a fine layer of bitter cocoa and sweet cream to the espresso underneath. Real mascarpone gives the topping a mild, buttery richness.
 
-The topping shapes the experience. Sipping through it gives you cool or airy cream first, then the coffee underneath. The cocoa adds a touch of bitterness that keeps the drink from tasting flat.
-
-Syrup-only versions are simpler. They tend to taste like a sweet vanilla and cocoa latte, sometimes with a hint of rum flavor, and lack the thick, creamy layer.
+A syrup-only version tends to taste more like a vanilla latte with hints of cocoa. Some syrups also have a rum-like flavor.
 
 ## Where Does the Tiramisu Latte Come From? {#origin}
 
 The dessert comes from northeastern Italy. It is most often credited to the restaurant **Le Beccherie** in Treviso, which added it to the menu in 1972, although other restaurants and regions have made competing claims.
 
-The name comes from the Italian *tirami su*, which means "pick me up." It is a fitting name for a dessert made with coffee, and even more so for a latte.
+The name comes from the Italian *tirami su*, which means "pick me up."
 
-The origin of the drink is much less clear. No single café is reliably credited with it, and turning a coffee dessert into a coffee drink is an idea that many people could have had. In 2026, several US chains, including Starbucks and Dunkin', offered tiramisu-flavored drinks.
+Starbucks introduced a tiramisu latte in the United States in 2015. In 2026, the flavor returned to major US coffee shop menus with the Starbucks Tiramisu Velvet Latte and several tiramisu drinks from Dunkin'.
 
 ## How Is a Tiramisu Latte Made? {#preparation}
 
-A tiramisu latte usually includes:
+The base is espresso with steamed milk for a hot latte or cold milk and ice for an iced one. From there, the recipe depends on where the café puts the tiramisu flavor.
 
-- **Espresso.** One or two shots form the coffee base.
-- **Milk.** It is steamed for a hot latte or poured cold over ice.
-- **Tiramisu flavor.** This is often a syrup with coffee, cocoa, vanilla, or rum-like notes.
-- **Mascarpone-style cream.** Mascarpone is whisked with cream and a little sugar, or a flavored cold foam is used in its place.
-- **Cocoa powder.** A light dusting goes on last.
+- **In the coffee.** A barista stirs tiramisu syrup into the espresso before adding milk.
+- **In the topping.** A layer of lightly sweetened mascarpone cream or flavored foam sits above the coffee.
+- **In both.** Some cafés use a flavored syrup in the latte and add a creamy topping.
 
-Some cafés add a ladyfinger on the side or crumble one over the top.
+A sprinkle of cocoa or a few ladyfinger crumbs can add the finishing touch.
 
 ### 💡 Behind the Cup {#mascarpone}
 
-**Mascarpone** *(mas-kar-POH-neh)* is a soft Italian cheese made from cream. It is rich and mild, with far less tang than cream cheese.
+**Mascarpone** *(mas-kar-POH-neh)* is a soft Italian cheese made from cream. It has a delicate flavor and much less tang than cream cheese.
 
-On its own, it is too thick to float neatly on a drink. Whisking it with cream or milk loosens it and adds air, so it can sit on top of the latte as a smooth layer instead of sinking in lumps.
+Whisking mascarpone with a little cream loosens its dense texture. Once the mixture is light and airy, a barista can spoon it over the latte in a smooth layer.
 
 ## Hot vs Iced Tiramisu Latte {#hot-vs-iced}
 
@@ -78,19 +71,13 @@ On its own, it is too thick to float neatly on a drink. Whisking it with cream o
 
 ## How Much Caffeine Is in a Tiramisu Latte? {#caffeine-content}
 
-A tiramisu latte made with one shot of espresso typically contains **about 60–80 mg of caffeine**, similar to a regular latte made with one shot. Two shots contain roughly twice that.
+The espresso in a tiramisu latte contributes about **60–80 mg of caffeine** for one shot or **120–160 mg** for two. A light dusting of cocoa adds a little more.
 
-The caffeine content depends on:
-
-- The number of espresso shots.
-- Whether the café builds it on espresso or cold brew.
-- How much cocoa or chocolate is used, which adds only a small amount.
-
-For a broader comparison of café drinks, see the [Caffeine Guide](/caffeine).
+See the [Caffeine Guide](/caffeine) for a comparison with other café drinks.
 
 ## Tiramisu Latte vs Mocha {#vs-mocha}
 
-Both drinks combine espresso, milk, and a chocolate note, but chocolate plays a different role in each.
+In a [mocha](/drinks/mocha), chocolate flavors the coffee from the first sip to the last. In a tiramisu latte, the chocolate flavor may come entirely from the cocoa on top.
 
 | Feature | Tiramisu Latte | Mocha |
 | --- | --- | --- |
@@ -98,8 +85,6 @@ Both drinks combine espresso, milk, and a chocolate note, but chocolate plays a 
 | Chocolate | Often a dusting on top | Mixed into the drink |
 | Topping | Mascarpone-style cream or foam | Milk foam or whipped cream |
 | Best for | People who like creamy, layered desserts | People who want a clear chocolate flavor |
-
-Choose a [mocha](/drinks/mocha) if chocolate is what you are after. Choose a tiramisu latte if you would rather taste cream and coffee first.
 
 ## How to Order {#how-to-order}
 
@@ -148,8 +133,8 @@ No. Many versions, especially at large chains, use flavored syrup or foam. The w
 
 ### Should you stir it? {#should-you-stir}
 
-Try a few sips through the cream first. After that, stirring is a matter of taste. It makes the drink sweeter and creamier throughout, but the layers disappear.
+Try a few sips through the cream first. After that, stirring is a matter of taste. It distributes the sweetness and cream more evenly.
 
 ## 📌 Good to Know {#cocoa-dusting}
 
-Dry cocoa powder can catch in your throat if you breathe in as you take the first sip. Tilt the cup gently, or stir the cocoa into the cream before you start.
+A tiramisu latte can have several sources of sweetness. Even if you order fewer pumps of syrup, the cream topping and cocoa mixture may already be sweetened.

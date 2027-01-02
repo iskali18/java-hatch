@@ -2,12 +2,11 @@
 title: Horchata Latte
 seo_title: "What Is a Horchata Latte? Taste, Ingredients, and How to Order"
 slug: horchata-latte
-# Proposed asset path. Add or verify the image before publishing.
 hero_image: /images/drinks/horchata-latte.jpg
 hero_alt: "Iced horchata latte in a clear glass, with espresso over creamy white horchata and a dusting of cinnamon."
 hero_caption: "A horchata latte combines espresso with horchata, a sweet rice and cinnamon drink."
 ratio_alt: "Diagram of an iced horchata latte with espresso above horchata and ice, finished with cinnamon."
-summary_one_liner: "Espresso combined with horchata, a sweet rice and cinnamon drink best known in the US from Mexico."
+summary_one_liner: "Espresso poured over Mexican-style horchata, a sweet rice drink flavored with cinnamon."
 seo_description: "A horchata latte combines espresso with horchata, a sweet rice and cinnamon drink. Learn how it tastes, whether it has dairy, and how to order one."
 try_next: [dirty-chai, chai-latte, iced-latte]
 ratio_caption: "Horchata Latte build (top to bottom: espresso, horchata; ice throughout)"
@@ -18,11 +17,11 @@ faq:
   - question: "What does a horchata latte taste like?"
     answer: "It tastes sweet and creamy with a clear cinnamon flavor, similar to rice pudding or the milk left in a bowl of cinnamon cereal. Espresso adds a roasted, slightly bitter contrast."
   - question: "Is a horchata latte the same as a dirty horchata?"
-    answer: "Often, yes. Dirty horchata means horchata with coffee or espresso added, and many cafés use the two names for the same drink. A drink called a horchata latte is more likely to include milk as well."
+    answer: "Often, yes. Dirty horchata generally means horchata with coffee or espresso added. A horchata latte may follow the same recipe or use milk and horchata-flavored syrup. Names vary by café."
   - question: "Is a horchata latte dairy-free?"
     answer: "Not always. Traditional Mexican rice horchata can be made without dairy, but some recipes and packaged mixes include milk. Cafés may also add milk to the finished drink, so ask about both the horchata and the milk."
   - question: "How much caffeine is in a horchata latte?"
-    answer: "A horchata latte made with one shot of espresso typically contains about 60–80 mg of caffeine. Two shots contain roughly twice that. Rice horchata itself is naturally caffeine-free."
+    answer: "A horchata latte made with one shot of espresso typically contains about 60–80 mg of caffeine. With two shots, that rises to roughly 120–160 mg. Plain rice horchata is naturally caffeine-free."
   - question: "Does horchata contain nuts?"
     answer: "Some recipes do. Almonds are a common addition to rice horchata, and some cafés use an almond milk base. If you have a nut allergy, ask how the café makes its horchata."
 ---
@@ -37,21 +36,19 @@ It is most often served iced, although hot versions exist.
 
 ## What Does a Horchata Latte Taste Like? {#taste}
 
-A horchata latte is sweet, smooth, and full of cinnamon. Many people compare the flavor to rice pudding or to the milk left at the bottom of a bowl of cinnamon cereal.
+A horchata latte is sweet and creamy, with a distinct cinnamon flavor. It can taste a little like rice pudding or the milk left at the bottom of a bowl of cinnamon cereal.
 
-The coffee adds a roasted edge that keeps the sweetness in check. Cinnamon and espresso suit each other well, much like the spices in a [dirty chai](/drinks/dirty-chai), but the flavor is gentler and has no black tea in it.
+Espresso gives the sweet rice drink a roasted edge. If you enjoy the coffee and spice in a [dirty chai](/drinks/dirty-chai), you’ll recognize that contrast here, with cinnamon taking the lead.
 
-Texture depends on the recipe. Traditional rice horchata is light and can feel slightly grainy. Versions made with milk or coconut milk are thicker and smoother.
+Some rice horchatas are light and slightly grainy. Milk or coconut milk can give the drink a silkier texture.
 
 ## Where Does Horchata Come From? {#origin}
 
-Horchata has a long history that crosses several countries. Its name is traced to a Latin word for barley, the grain used in much older versions of the drink.
+Horchata has a long history in Spain and Latin America. In **Valencia, Spain**, traditional horchata is made from *chufas*, or tiger nuts, small edible tubers with a naturally sweet, nutty flavor.
 
-In **Valencia, Spain**, horchata is made from *chufas*, or tiger nuts, which are small edible tubers rather than true nuts. A related recipe appears in a Catalan manuscript from the 1300s.
+In **Mexico**, rice became the foundation of the drink, often flavored with cinnamon and sweetened with sugar. Today, horchata is one of Mexico's classic *aguas frescas*, the refreshing drinks sold at markets, street stands, and taquerías.
 
-Rice, sugarcane, and cinnamon reached **Mexico** through Spanish colonization in the 16th century, and rice became the main ingredient there. Today, rice horchata is one of Mexico's classic *aguas frescas*, the cold, refreshing drinks sold at markets, street stands, and taquerías.
-
-The first café to add espresso is not documented. Horchata lattes were already on the menu at several Los Angeles cafés by 2016, and larger chains have since introduced horchata-flavored drinks.
+By 2012, Tierra Mia Coffee was serving horchata lattes in Los Angeles. In 2016, *Time Out* highlighted six places around the city to try the drink, with versions ranging from espresso to cold brew.
 
 ## How Is a Horchata Latte Made? {#preparation}
 
@@ -74,19 +71,11 @@ Those particles slowly sink, which is why horchata needs a good stir. If your dr
 
 ## How Much Caffeine Is in a Horchata Latte? {#caffeine-content}
 
-A horchata latte made with one shot of espresso typically contains **about 60–80 mg of caffeine**. Two shots contain roughly twice that.
+Plain rice horchata is naturally caffeine-free. A shot of espresso adds about **60–80 mg of caffeine** to the drink, and two shots add roughly **120–160 mg**.
 
-The caffeine content depends on:
-
-- The number of espresso shots.
-- Whether the café uses espresso or cold brew, which can contain more caffeine per cup.
-- The size of the drink.
-
-Rice horchata is naturally caffeine-free, so without coffee the drink has no caffeine. For a broader comparison of café drinks, see the [Caffeine Guide](/caffeine).
+For a cold brew version, the amount depends on the strength of the brew and how much the café pours. See the [Caffeine Guide](/caffeine).
 
 ## Horchata Latte vs Chai Latte {#vs-chai-latte}
-
-Both are creamy, spiced drinks that often include cinnamon, so they are easy to mix up.
 
 | Feature | Horchata Latte | Chai Latte |
 | --- | --- | --- |
@@ -95,7 +84,7 @@ Both are creamy, spiced drinks that often include cinnamon, so they are easy to 
 | Flavor | Sweet, soft, like rice pudding | Warmer and spicier |
 | Contains coffee? | Yes | No, unless espresso is added |
 
-Choose a [chai latte](/drinks/chai-latte) for stronger spice and no coffee. Choose a horchata latte for a sweeter, milder cinnamon flavor with espresso.
+A [chai latte](/drinks/chai-latte) often has a peppery warmth from ginger and other spices. A rice-based horchata latte usually has a gentler cinnamon flavor.
 
 ## How to Order {#how-to-order}
 
@@ -122,13 +111,13 @@ For a creamier drink, add a splash of whole or oat milk. If you avoid dairy, ask
 
 **Coffee base**
 
-Cold brew makes a smoother, less sharp version. Espresso gives a stronger contrast to the cinnamon.
+Cold brew can give the drink a smoother, more mellow coffee flavor. Espresso adds a stronger roasted contrast to the sweet horchata.
 
 ## Common Confusion {#common-confusion}
 
 ### Is a horchata latte the same as a dirty horchata? {#dirty-horchata}
 
-Often, yes. "Dirty" means coffee has been added, as in a dirty chai. In practice, a dirty horchata is more likely to be just horchata and coffee, while a horchata latte may also contain milk.
+Often, yes. A café may call espresso poured over rice horchata a dirty horchata or a horchata latte. If you want that version, ask whether the barista starts with rice horchata or adds flavored syrup to milk.
 
 ### Is Mexican horchata the same as Spanish horchata? {#mexican-vs-spanish}
 
@@ -140,7 +129,7 @@ No. Traditional horchata contains no alcohol. Some brands sell horchata-flavored
 
 ### Is every horchata latte made with real horchata? {#real-horchata}
 
-No. Some use a horchata-flavored syrup, or simply add cinnamon notes inspired by the drink. These can still taste good, but they will not have the same rice flavor. Ask if you want the traditional drink.
+Some cafés use a flavored syrup or a cinnamon blend. For the subtle rice flavor of Mexican-style horchata, look for rice on the ingredient list.
 
 ## 📌 Good to Know {#allergies}
 
