@@ -32,7 +32,7 @@ A kkosup latte (꼬숩라떼) is a South Korean take on the [iced latte](/drinks
 
 The name comes from *kkosup* (꼬숩), a colloquial Korean expression related to *gosohada* (고소하다). It describes the rich, nutty flavor of foods such as toasted sesame seeds and roasted grains. In a latte, it can describe the richness of the milk itself.
 
-Here, “nutty” describes a flavor. The basic drink gets that character from milk and roasted coffee, though some variations use nuts.
+Here, “nutty” describes a flavor. The basic drink gets that character from milk and roasted coffee.
 
 ## What Does a Kkosup Latte Taste Like? {#taste}
 
