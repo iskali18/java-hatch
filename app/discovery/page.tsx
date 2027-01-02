@@ -3,6 +3,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import LevelBadge from '@/components/LevelBadge'
+import { FittedDrinkDrawing } from '@/components/DrinkDrawing'
 import PageHero from '@/components/PageHero'
 import PageIntro from '@/components/PageIntro'
 import BottomCTA from '@/components/BottomCTA'
@@ -44,7 +45,6 @@ const discoveries = [
 // Update monthly. Will eventually be pulled from /content/discover/passport/*.md
 
 const cafePassport = {
-  month: 'July 2026',
   country: 'Australia',
   flag: '🇦🇺',
   hero_image: '/images/passport/australia.jpg',
@@ -65,45 +65,48 @@ const cafePassport = {
 }
 
 // --- Global Search Data ---
-// Updated monthly. Source: Semrush (estimated global search volume).
-// As of: Feb 2026. Rising = month-over-month increase vs. January 2026.
+// Rankings only: the page shows no search volumes or dates.
+// Source: Semrush, as of Feb 2026. Rising = month-over-month increase vs. January 2026.
+
+// Canvas width in pixels, the same for every drawing, so glass sizes stay relative.
+const CARD_DRAWING_SIZE = 250
 
 const mostSearchedTop3 = [
-  { title: 'Latte', searches: '12.8M+', ratio_image: '/images/ratios/latte-ratio-diagram.svg', href: '/drinks/latte' },
-  { title: 'Iced Coffee', searches: '11.4M+', ratio_image: '/images/ratios/iced-coffee-ratio-diagram.svg', href: '/drinks/iced-coffee' },
-  { title: 'Espresso', searches: '9.7M+', ratio_image: '/images/ratios/espresso-ratio-diagram.svg', href: '/drinks/espresso' },
+  { title: 'Latte', drawing: '/images/cards/latte.webp', href: '/drinks/latte' },
+  { title: 'Iced Coffee', drawing: '/images/cards/iced-coffee.webp', href: '/drinks/iced-coffee' },
+  { title: 'Espresso', drawing: '/images/cards/espresso.webp', href: '/drinks/espresso' },
 ]
 
 const mostSearchedTable = [
-  { rank: 1, drink: 'Latte', level: 'Seeker', volume: '12.8M+', slug: 'latte', marketDriver: 'The universal standard; high search volume driven by oat/almond milk customization.' },
-  { rank: 2, drink: 'Iced Coffee', level: 'Seeker', volume: '11.4M+', slug: 'iced-coffee', marketDriver: 'Sustains dominance as a year-round staple, even in cooler February climates.' },
-  { rank: 3, drink: 'Espresso', level: 'Navigator', volume: '9.7M+', slug: 'espresso', marketDriver: 'Driven by the home barista movement and educational searches for technical brewing.' },
-  { rank: 4, drink: 'Cappuccino', level: 'Navigator', volume: '8.1M+', slug: 'cappuccino', marketDriver: 'A traditional benchmark for café quality and texture-focused espresso drinks.' },
-  { rank: 5, drink: 'Cold Brew', level: 'Adventurer', volume: '7.8M+', slug: 'cold-brew', marketDriver: 'Preferred for its smooth profile and frequent use as a base for functional boosters.' },
-  { rank: 6, drink: 'Matcha Latte', level: 'Navigator', volume: '7.3M+', slug: 'matcha-latte', marketDriver: 'Rapid growth continues; search fueled by wellness trends and visual social appeal.' },
-  { rank: 7, drink: 'Americano', level: 'Navigator', volume: '6.5M+', slug: 'americano', marketDriver: 'A steady, high-volume choice for those seeking a simple, low-calorie black coffee.' },
-  { rank: 8, drink: 'Hot Chocolate', level: 'Seeker', volume: '5.7M+', slug: 'hot-chocolate', marketDriver: "Retains a strong seasonal foothold in the Northern Hemisphere's late winter." },
-  { rank: 9, drink: 'Mocha', level: 'Seeker', volume: '5.2M+', slug: 'mocha', marketDriver: 'Functions as an affordable luxury, bridging the gap between coffee and dessert.' },
-  { rank: 10, drink: 'Flat White', level: 'Navigator', volume: '4.8M+', slug: 'flat-white', marketDriver: 'Gaining traction as consumers move toward more refined, smaller-format espresso drinks.' },
+  { rank: 1, drink: 'Latte', level: 'Seeker', slug: 'latte', marketDriver: 'The universal standard; popularity driven by oat/almond milk customization.' },
+  { rank: 2, drink: 'Iced Coffee', level: 'Seeker', slug: 'iced-coffee', marketDriver: 'Sustains dominance as a year-round staple, even in cooler climates.' },
+  { rank: 3, drink: 'Espresso', level: 'Navigator', slug: 'espresso', marketDriver: 'Driven by the home barista movement and educational searches for technical brewing.' },
+  { rank: 4, drink: 'Cappuccino', level: 'Navigator', slug: 'cappuccino', marketDriver: 'A traditional benchmark for café quality and texture-focused espresso drinks.' },
+  { rank: 5, drink: 'Cold Brew', level: 'Adventurer', slug: 'cold-brew', marketDriver: 'Preferred for its smooth profile and frequent use as a base for functional boosters.' },
+  { rank: 6, drink: 'Matcha Latte', level: 'Navigator', slug: 'matcha-latte', marketDriver: 'Rapid growth continues; search fueled by wellness trends and visual social appeal.' },
+  { rank: 7, drink: 'Americano', level: 'Navigator', slug: 'americano', marketDriver: 'A steady choice for those seeking a simple, low-calorie black coffee.' },
+  { rank: 8, drink: 'Hot Chocolate', level: 'Seeker', slug: 'hot-chocolate', marketDriver: "Retains a strong seasonal foothold in the Northern Hemisphere's winter." },
+  { rank: 9, drink: 'Mocha', level: 'Seeker', slug: 'mocha', marketDriver: 'Functions as an affordable luxury, bridging the gap between coffee and dessert.' },
+  { rank: 10, drink: 'Flat White', level: 'Navigator', slug: 'flat-white', marketDriver: 'Gaining traction as consumers move toward more refined, smaller-format espresso drinks.' },
 ]
 
 const risingTop3 = [
-  { title: 'Protein Coffee',  ratio_image: '/images/ratios/protein-coffee-ratio-diagram.svg',  href: '/drinks/protein-coffee',  meta: '+420K', level: 'Seeker' as const },
-  { title: 'Pistachio Latte', ratio_image: '/images/ratios/pistachio-latte-ratio-diagram.svg', href: '/drinks/pistachio-latte', meta: '+185K', level: 'Seeker' as const },
-  { title: 'Hojicha Latte',   ratio_image: '/images/ratios/hojicha-latte-ratio-diagram.svg',   href: '/drinks/hojicha-latte',   meta: '+155K', level: 'Navigator' as const },
+  { title: 'Protein Coffee',  drawing: '/images/cards/protein-coffee.webp',  href: '/drinks/protein-coffee',  level: 'Seeker' as const },
+  { title: 'Pistachio Latte', drawing: '/images/cards/pistachio-latte.webp', href: '/drinks/pistachio-latte', level: 'Seeker' as const },
+  { title: 'Hojicha Latte',   drawing: '/images/cards/hojicha-latte.webp',   href: '/drinks/hojicha-latte',   level: 'Navigator' as const },
 ]
 
 const risingTable = [
-  { rank: 1,  drink: 'Protein Coffee',     level: 'Seeker',    increase: '+420K', total: '2.7M',  slug: 'protein-coffee',  marketDriver: 'Driven by the \"Proffee\" trend and wellness-focused morning routines.' },
-  { rank: 2,  drink: 'Pistachio Latte',    level: 'Seeker',    increase: '+185K', total: '1.1M',  slug: 'pistachio-latte', marketDriver: 'Fueled by seasonal LTOs and the popularity of nutty, creamy profiles.' },
-  { rank: 3,  drink: 'Hojicha Latte',      level: 'Navigator', increase: '+155K', total: '950K',  slug: 'hojicha-latte',   marketDriver: 'Emerging as the preferred \"earthy\" alternative to matcha with lower caffeine.' },
-  { rank: 4,  drink: 'Lavender Latte',     level: 'Seeker',    increase: '+130K', total: '880K',  slug: null,              marketDriver: 'Popular for its floral profile and associations with \"calming\" café moments.' },
-  { rank: 5,  drink: 'Miso Caramel Latte', level: 'Navigator', increase: '+95K',  total: '440K',  slug: null,              marketDriver: 'Reflects the \"Global Flavor\" trend of adding umami depth to sweet drinks.' },
-  { rank: 6,  drink: 'Espresso Con Hielo', level: 'Navigator', increase: '+82K',  total: '310K',  slug: null,              marketDriver: 'A minimalist trend focusing on the texture of espresso shaken over ice.' },
-  { rank: 7,  drink: 'Salted Honey Latte', level: 'Seeker',    increase: '+75K',  total: '520K',  slug: null,              marketDriver: 'Driven by a move toward natural, botanical-based sweeteners.' },
-  { rank: 8,  drink: 'Dirty Chai',         level: 'Navigator', increase: '+72K',  total: '1.5M',  slug: 'dirty-chai',      marketDriver: 'A resurgence of interest in high-caffeine \"espresso-tea\" hybrids.' },
-  { rank: 9,  drink: 'Blue Pea Latte',     level: 'Seeker',    increase: '+68K',  total: '290K',  slug: null,              marketDriver: 'High visual appeal for social media and interest in caffeine-free herbals.' },
-  { rank: 10, drink: 'Spanish Latte',      level: 'Seeker',    increase: '+62K',  total: '880K',  slug: 'spanish-latte',   marketDriver: 'Growing global curiosity for creamy, condensed-milk based espresso.' },
+  { rank: 1,  drink: 'Protein Coffee',     level: 'Seeker',    slug: 'protein-coffee',  marketDriver: 'Driven by the \"Proffee\" trend and wellness-focused morning routines.' },
+  { rank: 2,  drink: 'Pistachio Latte',    level: 'Seeker',    slug: 'pistachio-latte', marketDriver: 'Fueled by seasonal LTOs and the popularity of nutty, creamy profiles.' },
+  { rank: 3,  drink: 'Hojicha Latte',      level: 'Navigator', slug: 'hojicha-latte',   marketDriver: 'Emerging as the preferred \"earthy\" alternative to matcha with lower caffeine.' },
+  { rank: 4,  drink: 'Lavender Latte',     level: 'Seeker',    slug: null,              marketDriver: 'Popular for its floral profile and associations with \"calming\" café moments.' },
+  { rank: 5,  drink: 'Miso Caramel Latte', level: 'Navigator', slug: null,              marketDriver: 'Reflects the \"Global Flavor\" trend of adding umami depth to sweet drinks.' },
+  { rank: 6,  drink: 'Espresso Con Hielo', level: 'Navigator', slug: null,              marketDriver: 'A minimalist trend focusing on the texture of espresso shaken over ice.' },
+  { rank: 7,  drink: 'Salted Honey Latte', level: 'Seeker',    slug: null,              marketDriver: 'Driven by a move toward natural, botanical-based sweeteners.' },
+  { rank: 8,  drink: 'Dirty Chai',         level: 'Navigator', slug: 'dirty-chai',      marketDriver: 'A resurgence of interest in high-caffeine \"espresso-tea\" hybrids.' },
+  { rank: 9,  drink: 'Blue Pea Latte',     level: 'Seeker',    slug: null,              marketDriver: 'High visual appeal for social media and interest in caffeine-free herbals.' },
+  { rank: 10, drink: 'Spanish Latte',      level: 'Seeker',    slug: 'spanish-latte',   marketDriver: 'Growing global curiosity for creamy, condensed-milk based espresso.' },
 ]
 
 // --- Tag color helper ---
@@ -214,7 +217,7 @@ export default function DiscoveryPage() {
       <section id="cafe-passport" className="scroll-mt-24 py-14 bg-cream/30">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold uppercase tracking-widest text-roasted-gold mb-5">
-            🌍 Cafe Passport &mdash; {cafePassport.month}
+            🌍 Cafe Passport
           </p>
           <div className="mb-8">
             <div className="relative w-full aspect-[3/2] rounded-2xl overflow-hidden bg-stone-200">
@@ -289,12 +292,12 @@ export default function DiscoveryPage() {
                   href={drink.href}
                   className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
                 >
-                  <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
-                    <Image src={drink.ratio_image} alt={drink.title} width={112} height={112} className="h-28 w-auto object-contain" />
+                  <div className="flex justify-center items-end bg-stone-100 pt-5 pb-5 h-52 border-b border-stone-200">
+                    {/* The title names the drink, so the drawing needs no alt text */}
+                    <FittedDrinkDrawing src={drink.drawing} alt="" canvas={CARD_DRAWING_SIZE} />
                   </div>
                   <div className="p-4">
-                    <h4 className="text-base font-semibold tracking-tight text-espresso mb-1">{drink.title}</h4>
-                    <p className="text-sm text-stone-500">{drink.searches} searches/mo</p>
+                    <h4 className="text-base font-semibold tracking-tight text-espresso">{drink.title}</h4>
                   </div>
                 </Link>
               ))}
@@ -307,7 +310,6 @@ export default function DiscoveryPage() {
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
-                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Est. Global Searches/mo</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -334,7 +336,6 @@ export default function DiscoveryPage() {
                       <td className="px-4 py-2.5">
                         <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
                       </td>
-                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.volume}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -342,10 +343,10 @@ export default function DiscoveryPage() {
             </div>
 
             <p className="text-sm text-stone-500 mt-5 leading-relaxed">
-              Search demand in February 2026 remains dominated by foundational espresso drinks such as Latte, Iced Coffee, and Espresso, with Matcha Latte continuing to grow as a tea-based alternative.
+              Search demand remains dominated by foundational espresso drinks such as Latte, Iced Coffee, and Espresso, with Matcha Latte continuing to grow as a tea-based alternative.
             </p>
             <p className="text-xs text-stone-400 mt-4">
-              Data source: Semrush keyword data (estimated global search volume, February 2026).
+              Data source: Semrush keyword data.
             </p>
           </div>
         </div>
@@ -386,7 +387,6 @@ export default function DiscoveryPage() {
                       Coffee blended with a protein shake or protein milk — a fast-growing café order that looks like an iced latte.
                     </p>
 
-                    <p className="text-sm text-stone-500 tabular-nums mb-4">+420K searches</p>
                     <span className="inline-flex items-center gap-1 text-sm font-semibold text-roasted-gold group-hover:text-espresso transition">Learn what it is →</span>
                   </div>
                 </div>
@@ -400,15 +400,15 @@ export default function DiscoveryPage() {
                   href={drink.href}
                   className="group bg-white border border-stone-200 rounded-xl overflow-hidden hover:border-roasted-gold hover:shadow-md transition"
                 >
-                  <div className="flex justify-center items-center bg-stone-100 py-5 border-b border-stone-200">
-                    <Image src={drink.ratio_image} alt={drink.title} width={112} height={112} className="h-28 w-auto object-contain" />
+                  <div className="flex justify-center items-end bg-stone-100 pt-5 pb-5 h-52 border-b border-stone-200">
+                    {/* The title names the drink, so the drawing needs no alt text */}
+                    <FittedDrinkDrawing src={drink.drawing} alt="" canvas={CARD_DRAWING_SIZE} />
                   </div>
                   <div className="p-4">
-                    <div className="flex items-start justify-between gap-2 mb-1">
+                    <div className="flex items-start justify-between gap-2">
                       <h4 className="text-base font-semibold tracking-tight text-espresso">{drink.title}</h4>
                       <LevelBadge level={drink.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
                     </div>
-                    <p className="text-sm text-stone-500">{drink.meta} searches</p>
                   </div>
                 </Link>
               ))}
@@ -421,10 +421,6 @@ export default function DiscoveryPage() {
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-10">#</th>
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide">Drink</th>
                     <th className="text-left px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-28">Level</th>
-                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32">Increase</th>
-                    <th className="text-right px-4 py-3 text-sm font-semibold text-stone-700 tracking-wide w-32 hidden md:table-cell">
-                      Est. Global Searches/mo
-                    </th>
                   </tr>
                 </thead>
                 <tbody>
@@ -451,8 +447,6 @@ export default function DiscoveryPage() {
                       <td className="px-4 py-2.5">
                         <LevelBadge level={row.level.toLowerCase() as 'seeker' | 'navigator' | 'adventurer'} size="sm" />
                       </td>
-                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums">{row.increase}</td>
-                      <td className="px-4 py-2.5 text-right text-stone-700 font-medium whitespace-nowrap tabular-nums hidden md:table-cell">{row.total}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -463,7 +457,7 @@ export default function DiscoveryPage() {
               The rising list points to growing interest in functional ingredients, global flavor influences, and more distinctive espresso-based drinks, with Protein Coffee and Pistachio Latte leading the strongest gains among drinks that fit clearly within café culture.
             </p>
             <p className="text-xs text-stone-400 mt-4">
-              Data source: Semrush keyword data (estimated month-over-month search growth, February 2026). &ldquo;Rising&rdquo; reflects the largest increase vs. January 2026.
+              Data source: Semrush keyword data. &ldquo;Rising&rdquo; reflects the largest month-over-month increase in searches.
             </p>
           </div>
         </div>

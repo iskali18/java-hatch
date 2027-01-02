@@ -106,7 +106,7 @@ export function DrinkDrawingFrame({
 }
 
 // Visible part of each drawing on its canvas, as fractions: [left, top, right].
-// Only drinks that appear on compare cards; others use the default below.
+// Only drinks that appear on compare cards or the Discover page; others use the default below.
 const VISIBLE_AREA: Record<string, [number, number, number]> = {
   'americano': [0.22, 0.447, 0.839],
   'bubble-tea': [0.3, 0.15, 0.695], // the straw reaches into the space above, so other cards in the row stay compact
@@ -129,7 +129,9 @@ const VISIBLE_AREA: Record<string, [number, number, number]> = {
   'matcha-latte': [0.266, 0.389, 0.733],
   'milk-tea': [0.175, 0.239, 0.828],
   'mocha': [0.259, 0.404, 0.787],
+  'pistachio-latte': [0.274, 0.4, 0.725],
   'pour-over': [0.299, 0.417, 0.73],
+  'protein-coffee': [0.318, 0.227, 0.682],
   'ristretto': [0.296, 0.491, 0.669],
   'spanish-latte': [0.285, 0.405, 0.714],
   'thai-iced-tea': [0.336, 0.17, 0.644], // same for this straw
